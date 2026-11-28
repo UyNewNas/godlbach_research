@@ -1,8 +1,8 @@
 # Route 3 — Chen 单侧奇偶缺口 / One-sided parity gap
 
-**研究归档：2026-11-26 至 2026-11-28，会话中 28 个连续研究回合。**
+**研究归档：2026-11-26 至 2026-11-29，会话中 29 个连续研究回合。**
 
-这些 `round_x.md` 是根据本次 ChatGPT 会话逐轮整理的**研究纪要（不是逐字转录）**。每轮按原始顺序记录关键定义、公式、常数、误差预算、后续修正及未解决步骤。较早回合提出的充分条件可能在后续回合被修改、削弱或撤换，不能把所有回合的结论不加核验地同时视为已证。外部数学论文中的定理仅作为引用输入；本仓库**没有**独立复现实验、计算证书或 Lean 形式化验证。
+这些 `round_x.md` 是根据本次 ChatGPT 会话逐轮整理的**研究纪要（不是逐字转录）**。每轮按原始顺序记录关键定义、公式、常数、误差预算、后续修正及未解决步骤。较早回合提出的充分条件可能在后续回合被修改、削弱或撤换，不能把所有回合的结论不加核验地同时视为已证。外部数学论文中的定理仅作为引用输入；本仓库**尚无**独立数学审稿或 Lean 形式化验证；第 29 轮附带有限实例与倒数质量核验脚本，但不能代替一般定理证明。
 
 ## 总体目标及最重要的未解问题
 
@@ -12,22 +12,35 @@
 
 ## 逐轮索引
 
-- [round_15.md](round_15.md) — 
-- [round_16.md](round_16.md) — 
-- [round_17.md](round_17.md) — 
-- [round_18.md](round_18.md) — 
-- [round_19.md](round_19.md) — 
-- [round_20.md](round_20.md) — 
-- [round_21.md](round_21.md) — 
-- [round_22.md](round_22.md) — 
-- [round_23.md](round_23.md) — 
-- [round_24.md](round_24.md) — 
-- [round_25.md](round_25.md) — 
-- [round_26.md](round_26.md) — 
-- [round_27.md](round_27.md) — 
-- [round_28.md](round_28.md) — 
-
-前半段：[round_1.md](round_1.md) · [round_2.md](round_2.md) · [round_3.md](round_3.md) · [round_4.md](round_4.md) · [round_5.md](round_5.md) · [round_6.md](round_6.md) · [round_7.md](round_7.md) · [round_8.md](round_8.md) · [round_9.md](round_9.md) · [round_10.md](round_10.md) · [round_11.md](round_11.md) · [round_12.md](round_12.md) · [round_13.md](round_13.md) · [round_14.md](round_14.md)。
+- [round_1.md](round_1.md) — Chen 单侧 Liouville 缺口的精确归约
+- [round_2.md](round_2.md) — Type I 主项与 Type II 单侧目标
+- [round_3.md](round_3.md) — 四次根截断及四类合数余项
+- [round_4.md](round_4.md) — 高奇数层、截断 Möbius L1 与混合边缘
+- [round_5.md](round_5.md) — 极小素因子带符号消去
+- [round_6.md](round_6.md) — 固定幂粗糙度与 Dickman 修正
+- [round_7.md](round_7.md) — 正正负块的定量界与参数平均障碍
+- [round_8.md](round_8.md) — 双负块、混合块与旧过强预算
+- [round_9.md](round_9.md) — F=0 层的完整分类与非粗糙双线性重组
+- [round_10.md](round_10.md) — level 0.59 与局部中心化非对角能量
+- [round_11.md](round_11.md) — 恢复正贡献，撤换过强的 -0.1068H 目标
+- [round_12.md](round_12.md) — Davenport Fourier 消去与几乎所有偶数
+- [round_13.md](round_13.md) — 精确 Chen 缺损及孤立峰值障碍
+- [round_14.md](round_14.md) — 高奇数缺损吸收的单侧改进
+- [round_15.md](round_15.md) — 双侧缺损界、七七薄层与合数正配对
+- [round_16.md](round_16.md) — E20×高奇数块上界与 J_a 有符号伴随
+- [round_17.md](round_17.md) — Buchstab 起点 N^(1/8) 与剩余窗口
+- [round_18.md](round_18.md) — 六七层剔除与预筛二阶模型归并
+- [round_19.md](round_19.md) — 强异常奇零条件检验与行二阶自然尺度
+- [round_20.md](round_20.md) — 异常零文献更新与实际 W_alpha 正下界
+- [round_21.md](round_21.md) — 高五素因子缺损的两素数表示与几乎所有偶数
+- [round_22.md](round_22.md) — 短窗口 47/60 与模型纤维误差 Xi_N
+- [round_23.md](round_23.md) — 更短局部窗口、共同短除数与奇偶余项
+- [round_24.md](round_24.md) — 实际 Vaughan Type I 主项及中央长度空档
+- [round_25.md](round_25.md) — 参数转移到 (U,E)=(0.18,0.14)
+- [round_26.md](round_26.md) — Poisson 相位分离、零频与低频删项
+- [round_27.md](round_27.md) — 极小 P−(j) 消去与 0.04 以上正部
+- [round_28.md](round_28.md) — 固定幂近小素因子 Dickman 中心及一小因子层
+- [round_29.md](round_29.md) — 固定窄盒的二维上筛绝对支付与两小因子精确符号
 
 ## 复核原则
 
@@ -37,6 +50,6 @@
 
 ## 来源与版本
 
-- 来源：当前会话中“主攻 3：Chen 单侧奇偶缺口”及其 27 次继续（按出现顺序编号为 Round 1–28）。
+- 来源：当前会话中“主攻 3：Chen 单侧奇偶缺口”及其 27 次继续（按出现顺序编号为 Round 1–29）。
 - 原始会话并未作为附件导出。此归档为**有损重构版**；若需逐字记录，须另提供会话导出以便校对。
 - 外部文献链接与具体适用条件需独立复核，不能仅凭会话中的引用认定定理可靠或已满足全部假设。
