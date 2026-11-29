@@ -52,12 +52,12 @@ $$P^+(G)<K^2L^3,\qquad G<K^3\exp(4L/\ell).$$
 
 - `round_01.md`：仅恢复早期轮次要点，非原文。
 - `round_02.md`–`round_34.md`：根据本研究会话目前可访问的助理回复重建要点、关键公式和开放问题，未复制完整长回复。
-- `round_35.md`–`round_37.md`：新增研究轮次，包含可直接证明的有限维/整数格引理，以及依赖前轮待验算术估计的条件性改进。
+- `round_35.md`–`round_38.md`：新增研究轮次，包含可直接证明的有限维/整数格引理，以及依赖前轮待验算术估计的条件性改进。
 - 没有把 Chen 单侧、Ratios 路线或 Lean 形式化工程混入该路线。
 - 修订时应追踪每项新增证明的原始来源与严格状态；如获取更完整的对话导出，可在不改轮次编号的前提下补充原文及审计记录。
 
 
-## Round 35–37：新增结构及证明状态
+## Round 35–38：新增结构及证明状态
 
 **Round 35 的直接可证引理**：若当前高谱投影为 $Q_p=I$ 或 $Q_p=I-uu^*$，则对任意 d，
 
@@ -103,3 +103,33 @@ E_{ij}=\det(v_i,v'_j)/p,\qquad E=M^TJM',\qquad \det E=gg'kk'.
 此外，物理列内容 $z_i=\gcd(|h_i|,D_i)$ 精确满足 $z_1z_2\mid gk$。除去内容后，本原交叉矩阵 $e$ 满足 $\det e=\kappa\kappa'$，以及模 $|\kappa|$ 的行比例、模 $|\kappa'|$ 的列比例同余，比例系数为单位。这些是下一轮可以直接施加的必要算术条件。
 
 **下轮优先级**：按 $(\kappa,\kappa',a,a')$ 和真实薄平行四边形分层；验证 $W_\alpha(t)$ 沿相应整数纤维的变差；重新验收 Round 34 的标记行界。不能将固定行列式候选数替代真实 Möbius 抵消。
+
+
+## Round 38：精确 SL₂ 正规形、gcd 筛选和真实逆元和
+
+**直接可证的代数事实**：对同一素数模 p、同一输出行 r 的两组**本原物理列**，令其列阵行列式分别为 $\kappa,\kappa'$，则存在单位斜率 $a\bmod|\kappa|,\ a'\bmod|\kappa'|$ 和 $F\in SL_2(\mathbb Z)$，使
+
+\[
+e=R_a^TF R_{a'},\qquad
+R_a=\begin{pmatrix}1&a\\0&\kappa\end{pmatrix},\quad
+R_{a'}=\begin{pmatrix}1&a'\\0&\kappa'\end{pmatrix}.
+\]
+
+写 $F=\begin{pmatrix}x&y\\z&t\end{pmatrix}$，有 $xt-yz=1$ 且 $x=e_{11}$。于是
+
+\[
+\gcd(e_{11},e_{12},e_{21},e_{22})=\gcd(e_{11},\kappa,\kappa'),
+\qquad yz\equiv-1\pmod{|x|}\quad(x\ne0).
+\]
+
+已证明固定单位斜率的完整充要整除条件，见 round_38.md。一个仅有正确 $\det e=\kappa\kappa'$、但整体内容错误的候选矩阵可被严格排除。有限枚举脚本 verify_round_38.py 已在当前环境运行，通过 16,704 组分解以及一个物理整数例子；测试仅验证代数。
+
+**后续数学任务**：明确真实 Poisson 权沿参数 $(y,z)$ 的变化、保留实际 $n_i$ 的 Möbius 因子，证明受真实物理盒约束的逆元曲线
+
+\[
+z\equiv-\bar y\pmod{|x|}
+\]
+
+上的带符号相关。普通 Weil–Estermann 完整 Kloosterman 界不足以直接处理这种非独立 Möbius 权。仅有频率方向 Schwartz 和时间 $C^1$ 上界，不能从逻辑上推出变量 n/D 方向的消去（详见 round_38.md 的反例审计）。
+
+**证明边界**：此正规形目前只处理谱展开中的同频率对角行和；如果舍弃 rank-one 低模相减项，则得到的是比 $\mathcal V$ 目标更强的充分条件，不能声称等价。Round 34 标记行界以及 $\mathcal V\ll XQ/(KL)$ 仍未证明，Goldbach 仍未解决。
