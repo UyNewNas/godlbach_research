@@ -1,0 +1,6 @@
+{
+  "status": "PASS_FINITE_RECIPROCITY_ONLY",
+  "cases": 17318,
+  "diagonal_exponent": "1/8+1/20-1=-33/40",
+  "limitations": "No actual correlation or analytic estimates independently certified."
+}
