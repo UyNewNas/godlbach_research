@@ -1,0 +1,8 @@
+{
+  "status": "PASS_FINITE_DIAGNOSTICS_ONLY",
+  "graph_cauchy_cases": 580,
+  "power_map_degree_cases": 2900,
+  "weighted_covariance_cases": 528,
+  "near_pair_cases": 9240,
+  "note": "Integer graph and surrogate weighted covariance checks; not independent verification of asymptotic estimates."
+}

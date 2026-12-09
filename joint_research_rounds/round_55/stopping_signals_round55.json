@@ -1,0 +1,58 @@
+{
+  "round": 55,
+  "status": "NOT_PROVED",
+  "parent": "3ce0eb635d532965ac9e37c3f92ade42753d4386",
+  "resource_priority": {
+    "spectral": 60,
+    "ratios": 40,
+    "meaning": "research emphasis; not measured compute"
+  },
+  "subrounds": [
+    {
+      "id": "55.1",
+      "route": "spectrum",
+      "results": [
+        "generic Jacobi bounded-degree pair subgraph: physical counting fourth O_eps((D1 D2)^2 X^(-3/10+eps)) via fixed common physical sequence large sieve",
+        "dense general sector OPEN; no claim of mass proportion"
+      ],
+      "scope": "R41 fixed p-independent complete canonical physical block, R42 recovered weight, Q correction separate; historical binding OPEN",
+      "open": [
+        "general natural frequency short-content and signed nonzero source",
+        "historical SOURCE and original external conditions"
+      ],
+      "stop": "retain R45–54; do not tune paid sparse character degree or prior cutoffs; no dense extrapolation",
+      "restart": "actual remaining signed nonzero physical estimates or verified historical mapping with remaining consumers"
+    },
+    {
+      "id": "55.2",
+      "route": "Ratios",
+      "results": [
+        "actual R54 normalized centered covariance diagonal and |r-s|<=sqrt(y) cost o(1) on typical histories; far correlations OPEN"
+      ],
+      "new_paid_original_ABS_obligations": 0,
+      "open": [
+        "original ABS, true B coverage, T4^sep/V^-",
+        "signed fiber energy"
+      ],
+      "stop": "retain R42–54; do not repeat mean or close-pair cutoff; no substitute targets; actual far centered arithmetic variance required",
+      "restart": "unchanged original fixed-N weighted arithmetic supply paying ABS or original deficit/correlation"
+    }
+  ],
+  "frozen": [
+    {
+      "id": "37.3",
+      "route": "conductor"
+    },
+    {
+      "id": "37.4",
+      "route": "P5/P7"
+    },
+    {
+      "id": "37.5",
+      "route": "quaternion/actual prime graph"
+    }
+  ],
+  "frozen_restart_file": "../round_37/stopping_signals_round37_3_5.json",
+  "verification": "Executed finite integer graph and surrogate covariance diagnostics; no Lean or independent review.",
+  "old_rounds_37_50": "cancelled history not inherited"
+}
