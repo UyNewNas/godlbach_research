@@ -493,6 +493,291 @@
           "sha256": "c281141a89db6279fd6d1be5e9a0b21e33969a91f81e76b1f492adb631e245fd"
         }
       ]
+    },
+    {
+      "round": 25,
+      "status": "NOT_PROVED",
+      "parent_round": 24,
+      "parent_directory": "round24",
+      "new_file_count": 46,
+      "files": [
+        {
+          "within_round_path": "Goldbach_Round25_20261208.md",
+          "archive_path": "joint_research_rounds/round_25/Goldbach_Round25_20261208.md",
+          "bytes": 26777,
+          "sha256": "4b924cbf31ab307d94120c2ab239a388684c9b6ce849f4298061f09aead854de"
+        },
+        {
+          "within_round_path": "README.md",
+          "archive_path": "joint_research_rounds/round_25/README.md",
+          "bytes": 2783,
+          "sha256": "ed272253ffdb59159fe5ea3ac3f6edc05ae92bec89c5d362380441c9bbfbaa62"
+        },
+        {
+          "within_round_path": "dependencies/conductor_round21.md",
+          "archive_path": "joint_research_rounds/round_25/dependencies/conductor_round21.md",
+          "bytes": 21338,
+          "sha256": "4529e91f4f07d0ecc98e803d5c1a7c884a3c72273942950e0a508a851dcbcf71"
+        },
+        {
+          "within_round_path": "dependencies/conductor_round22.md",
+          "archive_path": "joint_research_rounds/round_25/dependencies/conductor_round22.md",
+          "bytes": 19375,
+          "sha256": "45b84c6fd728c41187687e12be889e5090b291b19a9f7286472b56ac05ce391f"
+        },
+        {
+          "within_round_path": "dependencies/conductor_round23.md",
+          "archive_path": "joint_research_rounds/round_25/dependencies/conductor_round23.md",
+          "bytes": 31013,
+          "sha256": "13ef59b14f9480bb3278f76c4708852fb5b541bc67e653b3d501e51f69905df5"
+        },
+        {
+          "within_round_path": "dependencies/conductor_round6.md",
+          "archive_path": "joint_research_rounds/round_25/dependencies/conductor_round6.md",
+          "bytes": 37936,
+          "sha256": "d85a1738762a4a1f443415f325ad97eb46c375608e7c6f3f176124f29b3c2dab"
+        },
+        {
+          "within_round_path": "dependencies/conductor_round9.md",
+          "archive_path": "joint_research_rounds/round_25/dependencies/conductor_round9.md",
+          "bytes": 37172,
+          "sha256": "7099a6868ea20167aa36430c67772e5fe1f60785b8defb4837367b0e68f8ce83"
+        },
+        {
+          "within_round_path": "dependencies/spectral_cross_review_conductor_round23.md",
+          "archive_path": "joint_research_rounds/round_25/dependencies/spectral_cross_review_conductor_round23.md",
+          "bytes": 10239,
+          "sha256": "14546142cdd97ffffec25a30a9a80296b2d10c91d60c4bad94455217eb97a5d3"
+        },
+        {
+          "within_round_path": "dependencies/spectral_review_conductor_round21.md",
+          "archive_path": "joint_research_rounds/round_25/dependencies/spectral_review_conductor_round21.md",
+          "bytes": 7171,
+          "sha256": "e3ec6bc7cbeb3748db0f7a1801767a66fd9382cc131c798d5f3a0819c23e6525"
+        },
+        {
+          "within_round_path": "ledger_round25.json",
+          "archive_path": "joint_research_rounds/round_25/ledger_round25.json",
+          "bytes": 10219,
+          "sha256": "9796709dd200949adca05daaf9c52113617439813292c44408a407aa7acb4d63"
+        },
+        {
+          "within_round_path": "manifest_round25.json",
+          "archive_path": "joint_research_rounds/round_25/manifest_round25.json",
+          "bytes": 22736,
+          "sha256": "e4566b416546e7fd4ffc52233be1fc0f710063f7991db93b504fdcaf8ab3da82"
+        },
+        {
+          "within_round_path": "reproduce_round25.py",
+          "archive_path": "joint_research_rounds/round_25/reproduce_round25.py",
+          "bytes": 3740,
+          "sha256": "2e04976a03ac1686d67018b695c81442b7a331d7ae88baf3c14c77d4b09704f6"
+        },
+        {
+          "within_round_path": "review_root_round25.md",
+          "archive_path": "joint_research_rounds/round_25/review_root_round25.md",
+          "bytes": 3053,
+          "sha256": "9875deac81e1d5b4421d90e41a57e46f00a86d60b1af615a5b5019ffa54aa3f4"
+        },
+        {
+          "within_round_path": "route1/highmoment_audit.md",
+          "archive_path": "joint_research_rounds/round_25/route1/highmoment_audit.md",
+          "bytes": 13604,
+          "sha256": "5728360204a68d9977d1d1882b1ed6881dc7b41fb9d669fa3e90623172a311b6"
+        },
+        {
+          "within_round_path": "route1/highmoment_audit_certificate.json",
+          "archive_path": "joint_research_rounds/round_25/route1/highmoment_audit_certificate.json",
+          "bytes": 953,
+          "sha256": "cd046780e0e4c1f54d7ea31db135d26e7a5efcfc83dc02e980001d2242b83cbc"
+        },
+        {
+          "within_round_path": "route1/literature_admission_round25.md",
+          "archive_path": "joint_research_rounds/round_25/route1/literature_admission_round25.md",
+          "bytes": 8669,
+          "sha256": "414379f95a0b9a89a5c752c99bbd68db5df367a3326debf869ec14cc9269d808"
+        },
+        {
+          "within_round_path": "route1/spectral_round25.md",
+          "archive_path": "joint_research_rounds/round_25/route1/spectral_round25.md",
+          "bytes": 13109,
+          "sha256": "889f7577804d32387e8ea311ba76e5966d34732ff52f7405a4a66a7873dc910d"
+        },
+        {
+          "within_round_path": "route1/verification_results.json",
+          "archive_path": "joint_research_rounds/round_25/route1/verification_results.json",
+          "bytes": 798,
+          "sha256": "4098d6ed02d8a3a82e92ddd9bb93ebdfcd192477f7865dee1320b36043dfaa8d"
+        },
+        {
+          "within_round_path": "route1/verify_fibre_gate.py",
+          "archive_path": "joint_research_rounds/round_25/route1/verify_fibre_gate.py",
+          "bytes": 4551,
+          "sha256": "b0f5462e04c0c8ccfbae0f250bc2cf4c7f7b40cba1cf48efa822fde119263dbf"
+        },
+        {
+          "within_round_path": "route1/verify_highmoment_audit.py",
+          "archive_path": "joint_research_rounds/round_25/route1/verify_highmoment_audit.py",
+          "bytes": 3671,
+          "sha256": "b008942584c8c31458f3e3cdb3d57f1391243df784666bbf3f2958ddb278df34"
+        },
+        {
+          "within_round_path": "route2/ratios_round25.md",
+          "archive_path": "joint_research_rounds/round_25/route2/ratios_round25.md",
+          "bytes": 10465,
+          "sha256": "58f7cdfb073088b62fe173138769e821ffbcfe4d2fba5f34b4cc8f24d582c5d7"
+        },
+        {
+          "within_round_path": "route2/ratios_round25_certificate.json",
+          "archive_path": "joint_research_rounds/round_25/route2/ratios_round25_certificate.json",
+          "bytes": 820,
+          "sha256": "ce8d2e18b04820013c9020b39c2229179edaf6fbe0c801dfb219eebb73bd5747"
+        },
+        {
+          "within_round_path": "route2/ratios_round25_certificate.py",
+          "archive_path": "joint_research_rounds/round_25/route2/ratios_round25_certificate.py",
+          "bytes": 3376,
+          "sha256": "708d855c330ad9068eb47ba9845192cee19d4f05c0b213e17fefcf81c6e6acc9"
+        },
+        {
+          "within_round_path": "route2/rayleigh_obstruction_certificate.json",
+          "archive_path": "joint_research_rounds/round_25/route2/rayleigh_obstruction_certificate.json",
+          "bytes": 4052,
+          "sha256": "7931fb996ffc7ac342efb8e0a02a4d047dada185cbdf38ed406abec4af77263d"
+        },
+        {
+          "within_round_path": "route2/review_conductor_price_round25.md",
+          "archive_path": "joint_research_rounds/round_25/route2/review_conductor_price_round25.md",
+          "bytes": 3433,
+          "sha256": "1097b5ccd7eccbaab9a246e6490c3fac0cec6230cf225801431f96ac90c8567c"
+        },
+        {
+          "within_round_path": "route2/review_p7_round25.md",
+          "archive_path": "joint_research_rounds/round_25/route2/review_p7_round25.md",
+          "bytes": 7772,
+          "sha256": "0758700abe3b352f16a503dc4c9090666109c71c38e94927893f4de977cdbf7b"
+        },
+        {
+          "within_round_path": "route2/review_p7_round25_certificate.json",
+          "archive_path": "joint_research_rounds/round_25/route2/review_p7_round25_certificate.json",
+          "bytes": 510,
+          "sha256": "b291dd4036cfd27859382f8961a3d2b6e06514da40c6a4ecfc5fb462a693e922"
+        },
+        {
+          "within_round_path": "route2/review_p7_round25_certificate.py",
+          "archive_path": "joint_research_rounds/round_25/route2/review_p7_round25_certificate.py",
+          "bytes": 4949,
+          "sha256": "0986042c3d66c76ea482e8d5a2808a7b193d6b1d66b9ae2db3aa8fa8458a1989"
+        },
+        {
+          "within_round_path": "route2/review_quaternion_round25.md",
+          "archive_path": "joint_research_rounds/round_25/route2/review_quaternion_round25.md",
+          "bytes": 5126,
+          "sha256": "d045fe8a6a778bca5fb34ce89df1295d6f000d9c15f438905da4984ad4ac8bf4"
+        },
+        {
+          "within_round_path": "route2/review_quaternion_round25_certificate.json",
+          "archive_path": "joint_research_rounds/round_25/route2/review_quaternion_round25_certificate.json",
+          "bytes": 2592,
+          "sha256": "91d44ad2880b403ed843907c0e8d9f581eacecf3803bcc2042abde968062f0eb"
+        },
+        {
+          "within_round_path": "route2/review_quaternion_round25_certificate.py",
+          "archive_path": "joint_research_rounds/round_25/route2/review_quaternion_round25_certificate.py",
+          "bytes": 3219,
+          "sha256": "066b181f3693456bf2d5dc85be89e2c2436d5b564ccd5b2a7c649c0b8ec5de07"
+        },
+        {
+          "within_round_path": "route2/route2_continuation_20261208.md",
+          "archive_path": "joint_research_rounds/round_25/route2/route2_continuation_20261208.md",
+          "bytes": 10062,
+          "sha256": "f47b0b7bf45028bdd2b1f201bcd3dd26446d11dd68220ec3e5bb99c7e7e5242e"
+        },
+        {
+          "within_round_path": "route2/source_INDEX.md",
+          "archive_path": "joint_research_rounds/round_25/route2/source_INDEX.md",
+          "bytes": 4783,
+          "sha256": "6dba8a7bc8bfc8d8b7905cf52a81f9b71d8052429c424406ed567bd403f798df"
+        },
+        {
+          "within_round_path": "route2/source_round_30.md",
+          "archive_path": "joint_research_rounds/round_25/route2/source_round_30.md",
+          "bytes": 14033,
+          "sha256": "3d78e7e2c5c66a3ac5786a118feefcd59a5bc325ccebcf9c6baf8365888a5183"
+        },
+        {
+          "within_round_path": "route2/source_round_31.md",
+          "archive_path": "joint_research_rounds/round_25/route2/source_round_31.md",
+          "bytes": 11538,
+          "sha256": "dbc4567cd972ea9e266bdb3245dc97ac703dfa6da684b9c44b43177e20446a96"
+        },
+        {
+          "within_round_path": "route2/verify_rayleigh_obstruction.py",
+          "archive_path": "joint_research_rounds/round_25/route2/verify_rayleigh_obstruction.py",
+          "bytes": 4134,
+          "sha256": "906b1ba13e48bf152fd5b6af67c2d52aefd769041b2ae147e9eb45667dbf35ea"
+        },
+        {
+          "within_round_path": "route3/p7_round25.md",
+          "archive_path": "joint_research_rounds/round_25/route3/p7_round25.md",
+          "bytes": 8093,
+          "sha256": "40009a81f4734ba2713ec49b9cdfdf26baca6c3b99b472566e93e6b9855fc03b"
+        },
+        {
+          "within_round_path": "route3/q_p7_round25_certificate.json",
+          "archive_path": "joint_research_rounds/round_25/route3/q_p7_round25_certificate.json",
+          "bytes": 4052,
+          "sha256": "a2908ba2203202f3847eac9437b147cc2c17ed0a6f0ef947e69a911d0a1590ba"
+        },
+        {
+          "within_round_path": "route3/q_p7_round25_certificate.py",
+          "archive_path": "joint_research_rounds/round_25/route3/q_p7_round25_certificate.py",
+          "bytes": 9032,
+          "sha256": "51d69d995b9d59d8d2f3223a239f6398f3ec18daaae2cb69399728b08d95057b"
+        },
+        {
+          "within_round_path": "route3/quaternion_round25.md",
+          "archive_path": "joint_research_rounds/round_25/route3/quaternion_round25.md",
+          "bytes": 8170,
+          "sha256": "1cae996a1f387f16054e54a1e77c4325b8ece97d7f93cb0177a02a300b750a4c"
+        },
+        {
+          "within_round_path": "route3/review_ratios_round25.md",
+          "archive_path": "joint_research_rounds/round_25/route3/review_ratios_round25.md",
+          "bytes": 6516,
+          "sha256": "8b40add5911b92b2760e7d4067dc00e1aed109b711e6b3d2a092227136993cb3"
+        },
+        {
+          "within_round_path": "route3/review_ratios_round25_certificate.json",
+          "archive_path": "joint_research_rounds/round_25/route3/review_ratios_round25_certificate.json",
+          "bytes": 800,
+          "sha256": "9c8dd11fb0031668cf87c359405537da0945318f3c4c22450fb2bb4b349662ed"
+        },
+        {
+          "within_round_path": "route3/review_ratios_round25_certificate.py",
+          "archive_path": "joint_research_rounds/round_25/route3/review_ratios_round25_certificate.py",
+          "bytes": 2574,
+          "sha256": "b8990d76357bfc89bd34a468f540e3708eb0862cfcb911d2115e5067d3173945"
+        },
+        {
+          "within_round_path": "route3/route3_round25_manifest.json",
+          "archive_path": "joint_research_rounds/round_25/route3/route3_round25_manifest.json",
+          "bytes": 2600,
+          "sha256": "a71eeecb09b1391b36f59bea6b9771b3765c54094edbdb156970e52fc3b7303c"
+        },
+        {
+          "within_round_path": "verification_round25.json",
+          "archive_path": "joint_research_rounds/round_25/verification_round25.json",
+          "bytes": 2045,
+          "sha256": "478a4f55cdf0e7de537b4bdf417daa4c080de31ab430437f4c29b8b9bb53ff0c"
+        },
+        {
+          "within_round_path": "verify_manifest.py",
+          "archive_path": "joint_research_rounds/round_25/verify_manifest.py",
+          "bytes": 613,
+          "sha256": "fe86d3ff739cdaa0f883da089d00465e4f407cc31ee51cf42d0d3602f1b18dcc"
+        }
+      ]
     }
   ]
 }

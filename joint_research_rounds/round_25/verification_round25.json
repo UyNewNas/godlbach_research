@@ -1,0 +1,62 @@
+{
+  "status": "PASS_FINITE_CERTIFICATES_AND_DELIVERY_CONSISTENCY",
+  "scripts": [
+    {
+      "script": "route1/verify_highmoment_audit.py",
+      "status": "PASS"
+    },
+    {
+      "script": "route1/verify_fibre_gate.py",
+      "status": "PASS"
+    },
+    {
+      "script": "route2/ratios_round25_certificate.py",
+      "status": "PASS_FINITE_RATIONAL_IDENTITIES_ONLY"
+    },
+    {
+      "script": "route2/review_p7_round25_certificate.py",
+      "status": "PASS_INDEPENDENT_EXACT_FINITE_CHECKS"
+    },
+    {
+      "script": "route2/review_quaternion_round25_certificate.py",
+      "status": "PASS_INDEPENDENT_FINITE_IDENTITIES"
+    },
+    {
+      "script": "route2/verify_rayleigh_obstruction.py",
+      "status": "PASS_EXACT_FINITE_OBSTRUCTION_ONLY"
+    },
+    {
+      "script": "route3/q_p7_round25_certificate.py",
+      "status": "PASS_FINITE_DIAGNOSTICS"
+    },
+    {
+      "script": "route3/review_ratios_round25_certificate.py",
+      "status": "PASS_INDEPENDENT_FINITE_CHECKS"
+    }
+  ],
+  "independent_review_source_hashes": [
+    {
+      "source": "route3/p7_round25.md",
+      "sha256": "40009a81f4734ba2713ec49b9cdfdf26baca6c3b99b472566e93e6b9855fc03b"
+    },
+    {
+      "source": "route3/quaternion_round25.md",
+      "sha256": "1cae996a1f387f16054e54a1e77c4325b8ece97d7f93cb0177a02a300b750a4c"
+    },
+    {
+      "source": "route2/ratios_round25.md",
+      "sha256": "58f7cdfb073088b62fe173138769e821ffbcfe4d2fba5f34b4cc8f24d582c5d7"
+    }
+  ],
+  "root_exact_checks": {
+    "optimized_quotation_upper": "2584/644462973",
+    "chosen_strict_price": "401/100000000",
+    "remaining_unproved_target": "38267/200000000",
+    "explicit_fixed_rho": "87499/100000000",
+    "explicit_fixed_eta": "1/50000000",
+    "explicit_fixed_nonzero_exponent": "99999999/100000000"
+  },
+  "claims_unconditional_goldbach_proof": false,
+  "lean_kernel_run": false,
+  "scope": "Finite identities, exact rational inequalities, source hashes and ledger consistency only. Analytic statements depend on the proofs and inherited inputs in the reports."
+}

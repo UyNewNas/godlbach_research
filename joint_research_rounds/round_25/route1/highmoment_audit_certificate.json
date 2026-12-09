@@ -1,0 +1,19 @@
+{
+  "status": "PASS",
+  "finite_moment_corner_checks": 8192,
+  "all_integer_orders": "proved analytically in highmoment_audit.md; finite scan is regression only",
+  "bad_box_best_gate_infimum": "403/400",
+  "new_box_old_gate_infimum": "801/800",
+  "new_box_full_nonzero_gate_maximum": "7999/8000",
+  "new_box_K_exponent_maximum": "299/4000",
+  "log_product_strict_upper": "1/284474025",
+  "explicit_fixed_parameter_quotation_upper": "14216/3038182587",
+  "optimized_positive_quotation_strict_upper": "2584/644462973",
+  "optimization_order": "fixed rho and eta, then limsup in N, then infimum over fixed rho; never N-dependent parameters",
+  "negative_baseline_strict_upper": "40/5018121801",
+  "chosen_quotation": "401/100000000",
+  "strict_price_margin": "29652173/64446297300000000",
+  "remaining_conditional_ledger_target": "38267/200000000",
+  "goldbach_proved": false,
+  "scope": "exact rational exponents, source separation and quotation only"
+}

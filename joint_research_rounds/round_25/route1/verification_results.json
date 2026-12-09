@@ -1,0 +1,47 @@
+{
+  "status": "PASS",
+  "scope": "integer identities, CRT and interval gate only",
+  "counts": {
+    "unimodular_frames": 102,
+    "algebra_checks": 13464,
+    "prime_tag_fibres": 53856,
+    "nonempty_unit_fibres": 45832,
+    "degenerate_tag_instances": 736,
+    "singleton_checks": 83396
+  },
+  "one_example": {
+    "frame": [
+      -3,
+      -2,
+      -1,
+      -1
+    ],
+    "c": 1,
+    "d": -4,
+    "content": 1,
+    "prime": 11,
+    "B": 12,
+    "j": 3,
+    "denominator": 22,
+    "span": "4"
+  },
+  "explicit_example": {
+    "frame": [
+      3,
+      2,
+      1,
+      1
+    ],
+    "c": 5,
+    "d": 2,
+    "content": 1,
+    "prime": 13,
+    "B": 50,
+    "legal_j": [
+      -6
+    ],
+    "Dprime": 91
+  },
+  "global_goldbach_proof": false,
+  "asymptotic_weighted_cancellation_proved": false
+}

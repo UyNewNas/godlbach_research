@@ -1,0 +1,257 @@
+{
+  "round": 25,
+  "date": "2026-12-08",
+  "timezone": "Asia/Shanghai",
+  "baseline": "round24/Goldbach_Round24_20261208.md",
+  "claims_unconditional_goldbach_proof": false,
+  "final_status": "NOT_PROVED",
+  "unproved_conjectures_admitted_as_proven_inputs": [],
+  "lean_kernel_run": false,
+  "abc_engineering_modified": false,
+  "remote_git_written": false,
+  "old_rounds_modified": false,
+  "conductor_budget": {
+    "scope": "Inherited local sufficient budget only; global source obligations remain open",
+    "before": "0.000195345",
+    "new_source": "1_B25 E25",
+    "source_subtraction": "F25(p,r;t)=F23(p,r;t)-1_B25(p,r)E25(t)>=0",
+    "new_source_deduction_count": 1,
+    "initial_conservative_price_superseded": "0.00002813",
+    "final_strict_local_price": "0.00000401",
+    "optimized_rational_upper": "2584/644462973",
+    "negative_baseline_rational_upper": "40/5018121801",
+    "remaining_target": "0.000191335",
+    "remaining_target_fraction": "38267/200000000",
+    "remaining_budget_is_proven": false,
+    "source_windows": {
+      "p": [
+        "0.18",
+        "0.182"
+      ],
+      "r": [
+        "0.33",
+        "0.332"
+      ],
+      "ell1": [
+        "0.258",
+        "0.260"
+      ],
+      "ell2": [
+        "0.297",
+        "0.299"
+      ],
+      "endpoints": "lower open, upper closed; all four variables are true primes; t=ell1*ell2*m in (x/2,x]"
+    },
+    "auxiliary_parameters": {
+      "simple_rho": "3/4000",
+      "simple_eta": "1/4000",
+      "simple_full_exponent": "7999/8000",
+      "simple_frequency_exponent": "299/4000",
+      "limsup_optimization": "Each rho and eta fixed before N tends to infinity, then infimum over fixed rho<7/8000. No N-dependent boundary parameters.",
+      "explicit_final_price_rho": "87499/100000000",
+      "explicit_final_price_eta": "1/50000000",
+      "explicit_final_price_exponent": "99999999/100000000"
+    },
+    "dependencies": [
+      "dependencies/conductor_round6.md",
+      "dependencies/conductor_round9.md",
+      "dependencies/conductor_round21.md",
+      "dependencies/conductor_round22.md",
+      "round24/conductor_round24.md"
+    ]
+  },
+  "claims": [
+    {
+      "id": "C25_ONE_SIDED",
+      "status": "proved_local_with_frozen_bridges_independently_reviewed",
+      "claim": "One-sided fourth moment pays actual E25; strict limsup price 0.00000401",
+      "source": "route1/highmoment_audit.md",
+      "review": "route2/review_conductor_price_round25.md"
+    },
+    {
+      "id": "C25_ALL_FIXED_MOMENTS",
+      "status": "proved_method_stop",
+      "claim": "On the actual R24 bad box, all fixed positive integer orders have optimum Gamma+u+3v/4>403/400",
+      "source": "route1/highmoment_audit.md",
+      "scope": "Existing nonzero numerator divisor average, Holder/orthogonality, and absolute recombination only"
+    },
+    {
+      "id": "C25_EXTERNAL_DIRECT",
+      "status": "theorem_admission_stop",
+      "claim": "Lichtman Prop5.2 direct original-prime grouping has no remaining F25 window; specified Runbo Li Thm1.1 fails uniform-shift and size gates",
+      "source": "route1/literature_admission_round25.md",
+      "scope": "Does not reject new HB/Vaughan variables or altered source decompositions"
+    },
+    {
+      "id": "C25_JOINT",
+      "status": "open",
+      "claim": "Original F25 joint count relative to its identical negative baseline, outside-box/higher-conductor and global source costs",
+      "budget_is_proven": false
+    },
+    {
+      "id": "R25_WEIGHT",
+      "status": "proved_local_with_R24_positive_law",
+      "claim": "Exact minimum-variance support weight and improved actual signed reconstruction error",
+      "source": "route2/ratios_round25.md",
+      "review": "route3/review_ratios_round25.md"
+    },
+    {
+      "id": "R25_BETA_GAMMA",
+      "status": "proved_local_with_R24_positive_law",
+      "claim": "Exact K-prime factor identity and positive Beta mixture; lambda*(1-s) converges to Gamma(K,1) on actual positive reconstructed measure",
+      "source": "route2/ratios_round25.md",
+      "review": "route3/review_ratios_round25.md"
+    },
+    {
+      "id": "R25_SIGNED_WINDOW",
+      "status": "open",
+      "claim": "Uniform reflected-prime Mobius cancellation retaining kappa(ab) in s=1-z/lambda for fixed compact positive z windows"
+    },
+    {
+      "id": "S25_SINGLETON",
+      "status": "proved_layerwise_integer_geometry",
+      "claim": "Each retained fixed SL2 fibre has at most one point after the actual large-prime tag",
+      "source": "route1/spectral_round25.md",
+      "scope": "Only the stated retained layer; old deleted-layer costs not automatically closed"
+    },
+    {
+      "id": "S25_HOROCYCLE",
+      "status": "proved_direct_mapping_stop",
+      "claim": "The integer lower-unipotent fibre is constant on the standard left modular quotient",
+      "source": "route1/spectral_round25.md"
+    },
+    {
+      "id": "S25_FULL_SOURCE_AND_FREQUENCY",
+      "status": "open",
+      "claim": "Historical source equality, four-frequency masks with cost below X^(1/80), and same-class main-packet interface"
+    },
+    {
+      "id": "Q25_JOINT_TV",
+      "status": "proved_local_character_sum_bound_independently_reviewed",
+      "claim": "Joint sign probes approach a fair product law, including specified logarithmic k",
+      "source": "route3/quaternion_round25.md",
+      "review": "route2/review_quaternion_round25.md"
+    },
+    {
+      "id": "Q25_EXACT_BIAS",
+      "status": "proved_scope_correction",
+      "claim": "Complete single Jacobi sum equals mu(n)*Jacobi(-1,n); normalized 1/n bias retains parity information",
+      "source": "route3/quaternion_round25.md",
+      "scope": "Only common bounded single-vector tests, or M independent observations with M*TV=o(1), inherit the stopping conclusion"
+    },
+    {
+      "id": "Q25_SUPPLY",
+      "status": "open",
+      "claim": "Original P/P,P/S2,S2/P,S2/S2 joint supply, final lambda list and covariance budget"
+    },
+    {
+      "id": "P25_FIXED_LENGTH",
+      "status": "proved_local_analytic_independently_reviewed",
+      "claim": "For every prescribed m, all integer nine-flow words of length <=m have no distinct return above the explicit m-dependent threshold",
+      "source": "route3/p7_round25.md",
+      "review": "route2/review_p7_round25.md",
+      "threshold": "X>2^max(100,3*2^(m-1)/kappa)",
+      "kappa": {
+        "P7": "19/400",
+        "P5": "1333/20000"
+      },
+      "scope": "Frozen six roles; arbitrary integer parameters; not all unbounded word lengths at fixed X"
+    },
+    {
+      "id": "P25_BEYOND_GROWING_LENGTH",
+      "status": "open",
+      "claim": "Mechanisms exceeding the stated O(log log X) word-length range, or independent six-prime supply"
+    },
+    {
+      "id": "GOLDBACH25",
+      "status": "not_proved",
+      "claim": "All sufficiently large even N positivity, effective joining threshold, and remaining finite range are not established"
+    }
+  ],
+  "stop_signals": [
+    {
+      "code": "C25-MOMENT",
+      "trigger": "Optimal available gate remains >403/400 on an actual open source",
+      "resume_requires": "New off-diagonal modulus correlation or a signed estimate"
+    },
+    {
+      "code": "C25-SOURCE",
+      "trigger": "Only direct convolution factor window has already been deleted",
+      "resume_requires": "New decomposition with full source and error map"
+    },
+    {
+      "code": "R25-WINDOW",
+      "trigger": "Fixed s<1 estimates miss the positive mixture's moving near-one window",
+      "resume_requires": "Uniform moving-window signed estimate or integrable one-sided bound"
+    },
+    {
+      "code": "R25-SIGN",
+      "trigger": "Positive small-factor distribution alone does not determine mu*kappa correlation",
+      "resume_requires": "Estimate on the actual reflected-prime signed source"
+    },
+    {
+      "code": "S25-FIBRE",
+      "trigger": "Actual tag leaves at most one point in each stated fixed fibre",
+      "resume_requires": "A different growing variable or a genuine cross-fibre estimate"
+    },
+    {
+      "code": "S25-SOURCE",
+      "trigger": "Historical source and frequency multiplier uniformity remain open",
+      "resume_requires": "Same-source frequency bound and complete projection/order accounting"
+    },
+    {
+      "code": "Q25-PROBES",
+      "trigger": "Joint TV and repetition budget bound discrimination for the stated tests",
+      "resume_requires": "Role-dependent arithmetic information or a paid exact-bias transformation"
+    },
+    {
+      "code": "P25-WORD",
+      "trigger": "Analytic no-return theorem covers every prescribed finite word length",
+      "resume_requires": "Mechanism beyond the proved growing length or independent prime supply"
+    },
+    {
+      "code": "GLOBAL-PROOF",
+      "trigger": "Final pointwise positivity and finite joining obligations not proved",
+      "resume_requires": "All original-source errors closed, positive margin, threshold and finite-range evidence"
+    }
+  ],
+  "verification_scope": "Finite arithmetic and algebra only; analytic proofs and inherited inputs are separately stated. PASS is not a Goldbach proof.",
+  "primary_sources": [
+    {
+      "id": "S1",
+      "url": "https://arxiv.org/html/2309.08522v1",
+      "location": "Proposition 5.2",
+      "use": "admission check"
+    },
+    {
+      "id": "S2",
+      "url": "https://arxiv.org/html/2611.29075v1",
+      "location": "Theorem 1.1",
+      "use": "admission check only, not a positive black box"
+    },
+    {
+      "id": "S3",
+      "url": "https://math.ksu.edu/~cochrane/research/charsum.pdf",
+      "location": "p.1 (1.2)",
+      "use": "classical prime-modulus Weil bound"
+    },
+    {
+      "id": "S4",
+      "url": "https://publications.ias.edu/sites/default/files/disjointness%20b-s-z%20oct.pdf",
+      "location": "Theorem 1, Note 1, Theorem 2",
+      "use": "scope check"
+    },
+    {
+      "id": "S5",
+      "url": "https://github.com/openai/math/blob/main/lean/docs/007.md",
+      "location": "Scope",
+      "use": "fixed-form quantifier check; no Lean replay"
+    },
+    {
+      "id": "S6",
+      "url": "https://arxiv.org/html/2005.03811v2",
+      "location": "Introduction and main conditional theorem",
+      "use": "conditional interface only"
+    }
+  ]
+}

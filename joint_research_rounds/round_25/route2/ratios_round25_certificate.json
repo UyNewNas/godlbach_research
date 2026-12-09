@@ -1,0 +1,33 @@
+{
+  "status": "PASS_FINITE_RATIONAL_IDENTITIES_ONLY",
+  "probability_states": 64,
+  "optimal_weight_cases": [
+    {
+      "K": 1,
+      "support_probability": "151/247",
+      "mean": "1",
+      "minimum_variance": "96/151"
+    },
+    {
+      "K": 2,
+      "support_probability": "340863/1616615",
+      "mean": "1",
+      "minimum_variance": "1275752/340863"
+    },
+    {
+      "K": 3,
+      "support_probability": "511/12155",
+      "mean": "1",
+      "minimum_variance": "11644/511"
+    },
+    {
+      "K": 4,
+      "support_probability": "7789/1616615",
+      "mean": "1",
+      "minimum_variance": "1608826/7789"
+    }
+  ],
+  "beta_kernel_identity_checks": 328,
+  "actual_factor_sign_identity_checks": 768,
+  "scope": "Algebraic identities; no infinite asymptotic or signed arithmetic cancellation is certified."
+}

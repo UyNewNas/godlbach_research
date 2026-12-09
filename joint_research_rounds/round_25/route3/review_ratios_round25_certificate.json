@@ -1,0 +1,34 @@
+{
+  "status": "PASS_INDEPENDENT_FINITE_CHECKS",
+  "beta_density_and_moment_cases": 249,
+  "support_weight_cases": [
+    {
+      "K": 1,
+      "p": "11/14",
+      "variance": "3/11",
+      "pythagoras_identity": true
+    },
+    {
+      "K": 2,
+      "p": "13/35",
+      "variance": "22/13",
+      "pythagoras_identity": true
+    },
+    {
+      "K": 3,
+      "p": "73/840",
+      "variance": "767/73",
+      "pythagoras_identity": true
+    },
+    {
+      "K": 4,
+      "p": "1/140",
+      "variance": "139",
+      "pythagoras_identity": true
+    }
+  ],
+  "reviewed_file": "route2/ratios_round25.md",
+  "reviewed_sha256": "58f7cdfb073088b62fe173138769e821ffbcfe4d2fba5f34b4cc8f24d582c5d7",
+  "scope": "finite rational checks; general proofs in review, R24 input inherited",
+  "goldbach_proved": false
+}

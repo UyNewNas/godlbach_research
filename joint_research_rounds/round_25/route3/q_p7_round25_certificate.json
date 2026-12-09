@@ -1,0 +1,151 @@
+{
+  "status": "PASS_FINITE_DIAGNOSTICS",
+  "p7": {
+    "type_enumeration_extended": false,
+    "scope": "diagnostics only; all-length theorem uses analytic induction",
+    "tests": [
+      {
+        "length": 1,
+        "min_base_coefficient_sum": null,
+        "max_integer_coefficient_digits": 1,
+        "all_increment_coefficients_nonnegative": true
+      },
+      {
+        "length": 9,
+        "min_base_coefficient_sum": 1,
+        "max_integer_coefficient_digits": 2,
+        "all_increment_coefficients_nonnegative": true
+      },
+      {
+        "length": 18,
+        "min_base_coefficient_sum": 1,
+        "max_integer_coefficient_digits": 4,
+        "all_increment_coefficients_nonnegative": true
+      },
+      {
+        "length": 72,
+        "min_base_coefficient_sum": 1,
+        "max_integer_coefficient_digits": 14,
+        "all_increment_coefficients_nonnegative": true
+      },
+      {
+        "length": 288,
+        "min_base_coefficient_sum": 1,
+        "max_integer_coefficient_digits": 55,
+        "all_increment_coefficients_nonnegative": true
+      },
+      {
+        "length": 80,
+        "min_base_coefficient_sum": 1,
+        "max_integer_coefficient_digits": 14,
+        "all_increment_coefficients_nonnegative": true
+      }
+    ],
+    "monomial_transition_verified": true,
+    "kappas": {
+      "P7": "19/400",
+      "P5": "1333/20000"
+    },
+    "upstream_log2_X_baseline": 100,
+    "log2_X_threshold_by_max_word_length": {
+      "P7": {
+        "1": "100",
+        "7": "76800/19",
+        "10": "614400/19",
+        "20": "629145600/19"
+      },
+      "P5": {
+        "1": "100",
+        "7": "3840000/1333",
+        "10": "30720000/1333",
+        "20": "31457280000/1333"
+      }
+    }
+  },
+  "quaternion": {
+    "scope": "finite algebraic identities only; no original terminal factorization",
+    "shifts": [
+      0,
+      1,
+      3
+    ],
+    "bad_integer_Delta": -6240,
+    "moduli": [
+      {
+        "n": 17,
+        "factorization_for_diagnostic": [
+          17
+        ],
+        "TV_exact": "6/17",
+        "TV_decimal": 0.35294117647058826,
+        "CRT_and_Fourier_exact": true,
+        "zero_mass": "6/17",
+        "rational_Weil_upper_diagnostic": "443/136"
+      },
+      {
+        "n": 101,
+        "factorization_for_diagnostic": [
+          101
+        ],
+        "TV_exact": "73/808",
+        "TV_decimal": 0.09034653465346534,
+        "CRT_and_Fourier_exact": true,
+        "zero_mass": "6/101",
+        "rational_Weil_upper_diagnostic": "2257/2020"
+      },
+      {
+        "n": 1009,
+        "factorization_for_diagnostic": [
+          1009
+        ],
+        "TV_exact": "139/4036",
+        "TV_decimal": 0.0344400396432111,
+        "CRT_and_Fourier_exact": true,
+        "zero_mass": "6/1009",
+        "rational_Weil_upper_diagnostic": "18827/62558"
+      },
+      {
+        "n": 323,
+        "factorization_for_diagnostic": [
+          17,
+          19
+        ],
+        "TV_exact": "6/17",
+        "TV_decimal": 0.35294117647058826,
+        "CRT_and_Fourier_exact": true,
+        "zero_mass": "6/17",
+        "rational_Weil_upper_diagnostic": "32873/10336"
+      },
+      {
+        "n": 1271,
+        "factorization_for_diagnostic": [
+          31,
+          41
+        ],
+        "TV_exact": "6/41",
+        "TV_decimal": 0.14634146341463414,
+        "CRT_and_Fourier_exact": true,
+        "zero_mass": "6/41",
+        "rational_Weil_upper_diagnostic": "136037/76260"
+      },
+      {
+        "n": 10403,
+        "factorization_for_diagnostic": [
+          101,
+          103
+        ],
+        "TV_exact": "6/101",
+        "TV_decimal": 0.0594059405940594,
+        "CRT_and_Fourier_exact": true,
+        "zero_mass": "6/101",
+        "rational_Weil_upper_diagnostic": "210049/416120"
+      }
+    ]
+  },
+  "strong_goldbach_proved": false,
+  "lean_kernel_verified": false,
+  "manuscript_sha256": {
+    "p7_round25.md": "40009a81f4734ba2713ec49b9cdfdf26baca6c3b99b472566e93e6b9855fc03b",
+    "quaternion_round25.md": "1cae996a1f387f16054e54a1e77c4325b8ece97d7f93cb0177a02a300b750a4c"
+  }
+}

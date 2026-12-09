@@ -1,0 +1,13 @@
+{
+  "status": "PASS_INDEPENDENT_EXACT_FINITE_CHECKS",
+  "reviewed_source_sha256": "40009a81f4734ba2713ec49b9cdfdf26baca6c3b99b472566e93e6b9855fc03b",
+  "reduced_word_samples": 67,
+  "max_length": 128,
+  "formal_positive_increment_and_direct_monomial_checks": 4129,
+  "exact_cross_side_exponent_margins": {
+    "P7": "19/400",
+    "P5": "1333/20000"
+  },
+  "B_exponent_recurrence_checks": 50,
+  "warning": "Samples do not establish arbitrary word length; the independent analytic induction is in the review."
+}

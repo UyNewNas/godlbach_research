@@ -1,0 +1,52 @@
+{
+  "date": "2026-12-08",
+  "timezone": "Asia/Shanghai",
+  "parent_round": 24,
+  "current_round": 25,
+  "read_sources": [
+    {
+      "file": "/workspace/scratch/89d9b4082981/research_work/inputs/round24_bundle/research_round24/p7_round24.md",
+      "sha256": "d2c59b6b930c07907ea5eeb207b04a7efec6dd01bec3ab8c2ebdf1323e4a8121"
+    },
+    {
+      "file": "/workspace/scratch/89d9b4082981/research_work/inputs/round24_bundle/research_round24/quaternion_round24.md",
+      "sha256": "1d1b484196f177504e9f335eb5ce21226fed22004db30c0cf40df8d03e56c63a"
+    },
+    {
+      "file": "/workspace/scratch/89d9b4082981/research_work/inputs/round24_bundle/research_round24/review_quaternion_ratios_round24.md",
+      "sha256": "874ae7abd3b496fc5b863419a300920be4b312b247c530c69325cccc2e441ed2"
+    },
+    {
+      "file": "/workspace/scratch/89d9b4082981/research_work/inputs/round24_bundle/research_round24/review_conductor_p7_round24.md",
+      "sha256": "e8f70c229c3ad95324cafd072ce892b86829f4b35c6d678e79c1cc95421ac727"
+    }
+  ],
+  "external_source": {
+    "title": "Upper bounds on character sums with rational function entries",
+    "authors": "Todd Cochrane, Chunlei Liu, Zhiyong Zheng",
+    "version_date": "2009-09-08",
+    "url": "https://math.ksu.edu/~cochrane/research/charsum.pdf",
+    "location": "page 1 equation (1.2)",
+    "tool_ref": "turn681665523view1",
+    "used_input": "Classical Weil bound for a nontrivial quadratic character on a squarefree polynomial modulo an odd prime",
+    "not_used": "The paper's prime-power character sum theorem"
+  },
+  "p7_status": "PASS_INDEPENDENT_REVIEW; local theorem only, no new positive prime supply",
+  "quaternion_status": "PASS_INDEPENDENT_REVIEW; local theorem only, no new positive prime supply",
+  "strong_goldbach_proved": false,
+  "new_positive_prime_supply": false,
+  "p7_review": {
+    "path": "/workspace/scratch/89d9b4082981/research_work/route2/review_p7_round25.md",
+    "reviewed_sha256": "40009a81f4734ba2713ec49b9cdfdf26baca6c3b99b472566e93e6b9855fc03b"
+  },
+  "quaternion_review": {
+    "path": "/workspace/scratch/89d9b4082981/research_work/route2/review_quaternion_round25.md",
+    "reviewed_sha256": "1cae996a1f387f16054e54a1e77c4325b8ece97d7f93cb0177a02a300b750a4c"
+  },
+  "outgoing_review": {
+    "file": "/workspace/scratch/89d9b4082981/research_work/route3/review_ratios_round25.md",
+    "reviewed_source": "/workspace/scratch/89d9b4082981/research_work/route2/ratios_round25.md",
+    "reviewed_sha256": "58f7cdfb073088b62fe173138769e821ffbcfe4d2fba5f34b4cc8f24d582c5d7",
+    "status": "PASS_NEW_LEMMAS_ASSUMING_R24_INPUT"
+  }
+}
