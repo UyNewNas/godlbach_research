@@ -1,0 +1,38 @@
+{
+  "status": "PASS",
+  "round": 34,
+  "independent_review": true,
+  "reviewed_main_sha256": "d39a90a55d987e35b3d10ce1667e017fd6f792eb746baee4838911f5e2f353b0",
+  "review_report_sha256": "aa3e944d4e3059daec7b8c46d6e36311f085090a0f24d8040d77d958e56af6d8",
+  "frozen_fiber_certificate": {
+    "path": "prior_round33/route2/ratios_round33_certificate.json",
+    "sha256": "d10aa5ac2f7023a3b075917d7911c5ede2e3caf127949c9151aa99e9893c8498"
+  },
+  "two_cycle_occupation": {
+    "stationary_success": "86/77",
+    "H_times_B": "86/77",
+    "warm_success": "108/77",
+    "M": "43/21",
+    "unpaid_reset_breaks_M1_bound": true
+  },
+  "nonuniform_Lorenz_witness": {
+    "H": 5,
+    "budget": "115/63",
+    "primal": "649/504",
+    "dual": "649/504",
+    "stationary_matching_value": "649/504",
+    "all_projected_nonself_edges_are_PS": true
+  },
+  "original_finite_core": {
+    "N": 1000000,
+    "c": 3,
+    "B_over_A_upper": "140973959/339364608",
+    "mu_lower": "198390649/480338567",
+    "four_B_gt_A": true,
+    "four_actual_three_factor_edges_checked": true,
+    "original_chi_activity_assumed": false,
+    "full_fiber_not_reenumerated": true
+  },
+  "new_asymptotic_arithmetic_input_certified": false,
+  "Goldbach_proved": false
+}

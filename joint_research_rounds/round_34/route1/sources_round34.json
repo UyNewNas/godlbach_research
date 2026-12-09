@@ -1,0 +1,206 @@
+{
+  "round": 34,
+  "date": "2026-12-09",
+  "timezone": "Asia/Shanghai",
+  "route": "spectral",
+  "status": "LOCAL_PROGRESS_GOLDBACH_NOT_PROVED",
+  "main": {
+    "path": "spectral_round34.md",
+    "sha256": "91438c7afaee7c57f679d91b45b6b5c122d54c1da2c29c573b358b5068f90db9"
+  },
+  "skill": {
+    "package": "c24/goldbach-research-search",
+    "applied": true,
+    "main_and_sources_reference_read": true
+  },
+  "attacks": [
+    {
+      "id": "S34-SQUARE-L4",
+      "gap": "NEXT33-BADLOWMODE: actual bad tail output, with original F/Q/Z and frozen tau",
+      "mechanism": "Exact Lambda(4) identity for prime-square labels; normalized multiplicative Parseval; a positive majorant before factorization",
+      "result": "Every p: high-square exceptional row count <= X^(39/40-3 beta+epsilon); beta=49/200 gives 6/25",
+      "cost": "Original rank-one hard-pair fee retains Kcap^2, nu squared, same Z; total 159/100",
+      "scope": "Original canonical matching / ND / near-delta true-prime hard block only"
+    },
+    {
+      "id": "S34-ALL-BAD-COUNT",
+      "gap": "Medium-square contribution to the already defined bad event",
+      "mechanism": "Exact removal of principal character followed by Gauss completion of the complete initial m interval",
+      "result": "Same original bad event has row count <= X^(19/40+epsilon)",
+      "cost": "Direct full bad-output absolute low-mode fee is 73/40, still larger than 8/5",
+      "scope": "Does not redefine G or renormalize Q"
+    },
+    {
+      "id": "S34-SELF-NORMALIZED",
+      "gap": "Unknown drift of actual inverse-F bad-tail sum",
+      "mechanism": "Self-normalized exponential inequalities",
+      "result": "NOT_ADMITTED: two-sided canonical exponential assumption already forces zero mean at lambda=0",
+      "scope": "No artificial Rademacher signs or subtraction of unknown drift used as an arithmetic estimate"
+    }
+  ],
+  "primary_sources": [
+    {
+      "id": "ACZ1996",
+      "title": "The congruence x1x2 = x3x4 (mod p), the equation x1x2 = x3x4, and mean values of character sums",
+      "authors": [
+        "Anwar Ayyad",
+        "Todd Cochrane",
+        "Zhiyong Zheng"
+      ],
+      "publication": "Journal of Number Theory 59 (1996), 398–413",
+      "doi": "10.1006/jnth.1996.0105",
+      "author_pdf": "https://www.math.k-state.edu/~cochrane/research/xyuvmodp.pdf",
+      "author_index": "https://www.math.k-state.edu/~cochrane/research/research09.html",
+      "publisher": "https://www.sciencedirect.com/science/article/pii/S0022314X96901055",
+      "refs": [
+        "turn393753315view1",
+        "turn478010385view0",
+        "turn640782754search0",
+        "turn640782754search2"
+      ],
+      "full_text_obtained": true,
+      "actually_read": "Author manuscript pages 1–9, visually read the scans, including Theorem 2(i) at page 2 and cube-proof implication at page 9",
+      "author_pdf_sha256": "a208233520373a89b64ae6c8f93b29276a284eaa8fb3e529ea6093374d72ea6a",
+      "author_pdf_bytes": 1189852,
+      "cached_outside_archive": "research_work/source_cache_round34/route1/acz1996_author.pdf",
+      "hypotheses": "p prime; arbitrary integer interval shift a and positive integer length B; fourth moment averaged only over nonprincipal multiplicative characters",
+      "theorem_used_for_check": "Normalized nonprincipal fourth moment <= constant B^2 log^2 p",
+      "exact_match": "The actual positive majorant supplies the complete initial m interval; the original centered Parseval excludes chi0 exactly",
+      "not_inferred": "Arbitrary multivariable Poisson weights do not inherit the theorem; h Schwartz control is separately proved",
+      "proof_dependency": "Comparison and sharp logarithmic reference; the X^epsilon statement actually used is proved independently by (34.23)–(34.24)",
+      "correction": "Initial query mistakenly named Acta Arithmetica; primary author index and publisher corrected the journal to Journal of Number Theory",
+      "admission": "MATCHED_WITH_SELF_CONTAINED_COARSE_PROOF"
+    },
+    {
+      "id": "DKL2004",
+      "title": "Self-normalized processes: exponential inequalities, moment bounds and iterated logarithm laws",
+      "authors": [
+        "Victor H. de la Peña",
+        "Michael J. Klass",
+        "Tze Leung Lai"
+      ],
+      "publication": "Annals of Probability 32 (2004), 1902–1933",
+      "doi": "10.1214/009117904000000397",
+      "url": "https://sites.stat.columbia.edu/vp/selfnormalized.pdf",
+      "arxiv": "math/0410102v1",
+      "refs": [
+        "turn828471391view0"
+      ],
+      "full_text_obtained": true,
+      "actually_read": "Section 1 canonical assumption (1.4), supermartingale condition, Lemma 1.4 and nearby quantifiers; Theorem 2.1 and its Gaussian mixture proof",
+      "hypotheses": "For every real lambda, E exp(lambda A-lambda^2 B^2/2) <= 1, or an appropriate exponential supermartingale; conditional symmetry is one genuine sufficient input",
+      "exact_match_attempt": "Sample the original fixed row uniformly, keeping the actual inverse-F tail sum and bad selector",
+      "obstruction": "Finite-row differentiation at lambda=0 forces the mean of the sampled real component to vanish; this arithmetic drift is not supplied",
+      "not_inferred": "No automatic conditional symmetry of Mobius coefficients, no independent random-sign replacement, no free centering",
+      "admission": "STOP_CANONICAL_ASSUMPTION_NOT_SUPPLIED"
+    },
+    {
+      "id": "MV1973_REVIEW",
+      "title": "The large sieve",
+      "authors": [
+        "H. L. Montgomery",
+        "R. C. Vaughan"
+      ],
+      "publication": "Mathematika 20 (1973), 119–134",
+      "doi": "10.1112/S0025579300004708",
+      "url": "https://personal.science.psu.edu/rcv4/personal/Publications/large_sieve.pdf",
+      "refs": [
+        "turn452864909view0"
+      ],
+      "full_text_obtained": true,
+      "actually_read": "Theorem 1 and Section 2 duality/proof, PDF pages 1 and 4–5",
+      "hypotheses": "Distinct circular frequencies, minimum circular separation delta, arbitrary complex coefficients and a consecutive integer time interval",
+      "role": "Independent review of conductor C6; coloring handles repeated or clustered frequencies before the separated theorem",
+      "admission": "ADMITTED_IN_REVIEW"
+    },
+    {
+      "id": "CL2014_REVIEW",
+      "title": "A generalization of Gallagher's lemma for exponential sums",
+      "authors": [
+        "Giovanni Coppola",
+        "Maurizio Laporta"
+      ],
+      "version": "arXiv:1411.1739v1, 2014-10-21",
+      "url": "https://arxiv.org/html/1411.1739v1",
+      "refs": [
+        "turn452864909view1"
+      ],
+      "full_text_obtained": true,
+      "actually_read": "Section 1 lemma and Fourier-minimum assumption, introductory localization statements",
+      "hypotheses": "Absolutely convergent exponential sum and the stated Fourier lower bound of the localization weight",
+      "role": "Mechanism check only in the conductor review; its circular discrete identity C20–C21 is proved directly",
+      "not_inferred": "A real-line integral theorem is not silently transferred to integer time or to every localization window",
+      "admission": "MECHANISM_ONLY_SELF_CONTAINED_CIRCLE_INTERFACE"
+    }
+  ],
+  "search_log": [
+    {
+      "engine": "system1",
+      "query": "self normalized sums deterministic weights inverse variance bias martingale de la Pena Lai Shao original paper",
+      "purpose": "Cross-domain inverse-weight / drift mechanism"
+    },
+    {
+      "engine": "system1",
+      "query": "square prime modular congruence x squared y short intervals incidence multiplicative energy Garaev Shparlinski",
+      "purpose": "Actual square-tail congruence and product energy"
+    },
+    {
+      "engine": "system1",
+      "query": "Ayyad Cochrane Zheng congruence x1 x2 x3 x4 modulo p Acta Arithmetica 1996 pdf",
+      "purpose": "Primary source location; mistaken journal subsequently corrected"
+    },
+    {
+      "engine": "system1",
+      "query": "\"Self-normalized processes\" \"exponential inequalities\" erratum correction",
+      "purpose": "Reverse/correction check",
+      "outcome": "No returned primary correction changing the exact assumptions used; not a proof of no errata"
+    },
+    {
+      "engine": "system1",
+      "query": "\"Lambda(4)\" \"Sidon\" \"Rudin\" trigonometric series gaps pdf",
+      "purpose": "Cross-domain restriction interpretation",
+      "outcome": "No unverified general thin-set theorem admitted"
+    },
+    {
+      "engine": "system1",
+      "query": "\"Ayyad\" \"Cochrane\" \"Zheng\" \"1996\" \"correction\"",
+      "purpose": "Reverse/correction check",
+      "refs": [
+        "turn640782754search0",
+        "turn640782754search2"
+      ],
+      "outcome": "Author bibliography and publisher confirm original statement and venue; no relevant correction returned"
+    },
+    {
+      "engine": "system1",
+      "query": "\"Ayyad\" \"Cochrane\" \"Zheng\" \"fourth\" \"nonprincipal\"",
+      "purpose": "Check exact nonprincipal quantifier",
+      "outcome": "Primary publisher and actual scanned theorem agree"
+    }
+  ],
+  "inherited_source_boundary": [
+    {
+      "file": "../prior_round33/route1/spectral_round33.md",
+      "sha256": "dde5240102efe82653b765d27989897d21a770a5cab195ac69501d5c16a707c4",
+      "role": "Original bad-output gap, good-tail paid block and source scope"
+    },
+    {
+      "file": "../prior_round33/prior_round32/route1/spectral_round32.md",
+      "sha256": "1d805ebb3f7a914e87b3f85c5da6dde0353c0c44cc34d70deb0738729b85c9bd",
+      "role": "Actual fixed-tau square-removal event, canonical F/Q/Z, ND and all-row quantities"
+    },
+    {
+      "file": "../prior_round33/prior_round32/prior_round31/prior_round30/route1/spectral_round30.md",
+      "sha256": "b1b519a8f6c85531778a9dc477e176f1d3ae0c580ec5c7c3f271e61cdfbe3d5d",
+      "role": "Identity-part hard pairing with time-fixed row selectors"
+    }
+  ],
+  "stop_reopen": [
+    "Remaining E_rem outputs require an actual middle-square / inverse-weight joint estimate or actual signed cancellation.",
+    "No arbitrary h-related coefficient family may be inserted into the factorized majorant or the frozen Fourier-Mellin mother.",
+    "Full historical SOURCE, V_nu control, other delta/prime-power sources and upstream F^2 budget remain open.",
+    "The high-square event selects rows; imposing ell^2 divisibility on actual Mobius atoms would create an empty source and is forbidden.",
+    "The self-normalization route reopens only with arithmetic centering/controlled drift for the original deterministic object."
+  ],
+  "third_party_full_text_in_archive": false
+}

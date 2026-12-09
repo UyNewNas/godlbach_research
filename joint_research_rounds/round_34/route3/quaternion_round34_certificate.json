@@ -1,0 +1,157 @@
+{
+  "status": "PASS",
+  "round": 34,
+  "branch": "Quaternion",
+  "main_report_sha256": "80e17c3adc012f5f7c76f1b89c4e477d3d1ae9d6c51cd8b39131707e12f5fcdf",
+  "reused_frozen_arithmetic_certificate": {
+    "relative_path": "prior_round33/route3/quaternion_round33_certificate.json",
+    "sha256": "171acfe527f4513de4a90f42ffa900530372e1a7ef71761f90ecc6b8f8706acb"
+  },
+  "finite_arithmetic_networks": [
+    {
+      "m": 2,
+      "n": 2,
+      "flags": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "density": "1/2",
+      "Frobenius_squared": "1/2",
+      "lower_bound": "1/2",
+      "minimum_relative_Frobenius_squared": "6/5",
+      "deleted_leverage_trace": "3/2",
+      "N": 828497160,
+      "actual_boundary_conductance": "0",
+      "Schur_matrix": [
+        [
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0"
+        ]
+      ]
+    },
+    {
+      "m": 2,
+      "n": 2,
+      "flags": [
+        1,
+        1,
+        1,
+        0
+      ],
+      "density": "3/4",
+      "Frobenius_squared": "3/8",
+      "lower_bound": "3/8",
+      "minimum_relative_Frobenius_squared": "6/11",
+      "deleted_leverage_trace": "3/4",
+      "N": 828606846,
+      "actual_boundary_conductance": "1/2",
+      "Schur_matrix": [
+        [
+          "1/2",
+          "-1/2"
+        ],
+        [
+          "-1/2",
+          "1/2"
+        ]
+      ]
+    },
+    {
+      "m": 2,
+      "n": 2,
+      "flags": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "density": "1",
+      "Frobenius_squared": "0",
+      "lower_bound": "0",
+      "minimum_relative_Frobenius_squared": "0",
+      "deleted_leverage_trace": "0",
+      "N": 828806220,
+      "actual_boundary_conductance": "1",
+      "Schur_matrix": [
+        [
+          "1",
+          "-1"
+        ],
+        [
+          "-1",
+          "1"
+        ]
+      ]
+    }
+  ],
+  "nonsymmetric_algebra_cases": [
+    {
+      "m": 2,
+      "n": 3,
+      "flags": [
+        1,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "density": "1/2",
+      "Frobenius_squared": "1/2",
+      "lower_bound": "1/2",
+      "minimum_relative_Frobenius_squared": "4/3",
+      "deleted_leverage_trace": "2"
+    },
+    {
+      "m": 3,
+      "n": 2,
+      "flags": [
+        1,
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "density": "2/3",
+      "Frobenius_squared": "1/2",
+      "lower_bound": "4/9",
+      "minimum_relative_Frobenius_squared": "36/41",
+      "deleted_leverage_trace": "4/3"
+    },
+    {
+      "m": 3,
+      "n": 3,
+      "flags": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "density": "4/9",
+      "Frobenius_squared": "44/81",
+      "lower_bound": "40/81",
+      "minimum_relative_Frobenius_squared": "55/31",
+      "deleted_leverage_trace": "25/9"
+    }
+  ],
+  "nonempirical_center_checks": 2,
+  "method": "independent grounded Laplacian inverse; exact Fraction arithmetic",
+  "finite_examples_in_original_asymptotic_windows": false,
+  "finite_examples_certify_original_shallow_factor_ranges_and_all_masks": false,
+  "Chernoff_admitted_for_actual_prime_indicators": false,
+  "actual_joint_spectral_error_bound_proved": false,
+  "original_joint_mass_lower_bound_proved": false,
+  "Goldbach_proved": false
+}

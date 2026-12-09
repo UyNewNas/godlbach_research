@@ -1,0 +1,119 @@
+{
+  "round": 34,
+  "status": "PASS",
+  "timestamp": "2026-12-09T00:58:24.409794+08:00",
+  "python": "3.12.16 (main, Oct 26 2026, 14:08:45) [Clang 23.1.3 ]",
+  "finite_scripts_passed": 7,
+  "checks": [
+    {
+      "script": "conductor_round34_certificate.py",
+      "script_sha256": "cfaf12870af9bb2831b7e695066678ac24ed34ed5924e1cb9618ab9ed665f49b",
+      "certificate": "conductor_round34_certificate.json",
+      "certificate_sha256": "e6db9e5f2d1a53a78372923fd7b576e46287d4148d8f23b335ac3ab1de8e49b6",
+      "status": "PASS",
+      "generated_equals_stored": true,
+      "all_bindings_verified": true,
+      "bindings": {
+        "source_sha256": "conductor_round34.md"
+      }
+    },
+    {
+      "script": "route1/spectral_round34_certificate.py",
+      "script_sha256": "614895a85dfc2a1f1a90bdb4dcbe21db44a5533b1f608e9915535df47797d7ce",
+      "certificate": "route1/spectral_round34_certificate.json",
+      "certificate_sha256": "1bbf9c7027083f5fb6531a5134c5e573f930f8ed1eed0562606cc12c9db07c3c",
+      "status": "PASS",
+      "generated_equals_stored": true,
+      "all_bindings_verified": true,
+      "bindings": {
+        "bindings::main::sha256": "route1/spectral_round34.md"
+      }
+    },
+    {
+      "script": "route2/ratios_round34_certificate.py",
+      "script_sha256": "e5e6c7c6e52f7ba13fb15960596d4a5c714c1b0a61d5b64936edb06668d53040",
+      "certificate": "route2/ratios_round34_certificate.json",
+      "certificate_sha256": "edc98cda1c11ce4cc200830d93756384daace6c93ef8a05937a73233768162c3",
+      "status": "PASS",
+      "generated_equals_stored": true,
+      "all_bindings_verified": true,
+      "bindings": {
+        "main_sha256": "route2/ratios_round34.md"
+      }
+    },
+    {
+      "script": "route2/review_spectral_round34_certificate.py",
+      "script_sha256": "96c0d74eadd202d802881c06eea336a033d6c943bdc6b396c9b28427687fde39",
+      "certificate": "route2/review_spectral_round34_certificate.json",
+      "certificate_sha256": "2de9fca818c6555834ed000dac2dc1cfc7271728e4dd2c203cf21358b5337196",
+      "status": "PASS",
+      "generated_equals_stored": true,
+      "all_bindings_verified": true,
+      "bindings": {
+        "reviewed_source_sha256": "route1/spectral_round34.md"
+      }
+    },
+    {
+      "script": "route3/p7_round34_certificate.py",
+      "script_sha256": "1ed534dc74a5671400ceb75e82e2da5db2de868bc778f446199632d3c60a3476",
+      "certificate": "route3/p7_round34_certificate.json",
+      "certificate_sha256": "9cdb30397cf701e026956b25ee43801ebf86016cc3fc5c509c7625bd2498eaac",
+      "status": "PASS",
+      "generated_equals_stored": true,
+      "all_bindings_verified": true,
+      "bindings": {
+        "main_report_sha256": "route3/p7_round34.md"
+      }
+    },
+    {
+      "script": "route3/quaternion_round34_certificate.py",
+      "script_sha256": "90fa182cd1ffab4f9cb2e695ac633b16e4d0b5187f90de56b1a876f365d651e5",
+      "certificate": "route3/quaternion_round34_certificate.json",
+      "certificate_sha256": "8118312a1d3a185ce4155de8c026f3e5ccb9d42391e59cb62a26744c5de90a6b",
+      "status": "PASS",
+      "generated_equals_stored": true,
+      "all_bindings_verified": true,
+      "bindings": {
+        "main_report_sha256": "route3/quaternion_round34.md"
+      }
+    },
+    {
+      "script": "route3/review_ratios_round34_certificate.py",
+      "script_sha256": "fd75bf635b18c78e0217cc2850ddfc4494d2e6b757fdc0d2bf974be5348c782e",
+      "certificate": "route3/review_ratios_round34_certificate.json",
+      "certificate_sha256": "9cbbd245acd64bf02643c77126d1ea40b3832a8278e6e81ed4a9737af6ee1dcb",
+      "status": "PASS",
+      "generated_equals_stored": true,
+      "all_bindings_verified": true,
+      "bindings": {
+        "reviewed_main_sha256": "route2/ratios_round34.md",
+        "review_report_sha256": "route3/review_ratios_round34.md"
+      }
+    }
+  ],
+  "reviewed_source_hashes": {
+    "conductor_round34.md": "b8171aa3ac3064dfd759301d0fbfc8c75cfdd91b428f0d0d4f7bafb08ec91fee",
+    "route1/spectral_round34.md": "91438c7afaee7c57f679d91b45b6b5c122d54c1da2c29c573b358b5068f90db9",
+    "route2/ratios_round34.md": "d39a90a55d987e35b3d10ce1667e017fd6f792eb746baee4838911f5e2f353b0",
+    "route3/p7_round34.md": "812d0e16caaaa1985d90128e45bf9c6908ed707e71a199495f3f7ca6d5a2308b",
+    "route3/quaternion_round34.md": "80e17c3adc012f5f7c76f1b89c4e477d3d1ae9d6c51cd8b39131707e12f5fcdf",
+    "Goldbach_Round34_20261209.md": "4935ee9b8005aa13abcfd47bdf5eb67ecfc210fcfc1a99365b0f8bcc3c8d12d9",
+    "review_root_round34.md": "ea19686c40cb762966dc782ced9a2e1c65bf06d2b1eb5a7dcfd12055933ead44",
+    "route1/review_conductor_round34.md": "3a32fab0cb1c9b2ea074b80485e301ff5993e8553bbafdd88a6ce5bb5672083f",
+    "route2/review_spectral_round34.md": "fb65fbb5272c7730c93078c4233025d92615adc975e1176b232e0ae3f0ce4ac3",
+    "route3/review_ratios_round34.md": "aa3e944d4e3059daec7b8c46d6e36311f085090a0f24d8040d77d958e56af6d8",
+    "review_summary_round34.md": "b425583612cc3285933c147298ee72c85270f4a34c85034c669762911cde4f83"
+  },
+  "all_review_bindings_verified": true,
+  "frozen_round33_file_count": 494,
+  "frozen_round33_unchanged": true,
+  "available_original_round33_matches": true,
+  "inherited_nodes_unchanged": 232,
+  "current_node_count": 272,
+  "inherited_textual_dependency_annotations_preserved": 58,
+  "complete_source_bundle_unchanged": true,
+  "goldbach_proved": false,
+  "lean_kernel_run": false,
+  "new_conductor_original_error_budget_paid": 0,
+  "scope": "Exact finite diagnostics, deterministic replay and reviewed-source bindings only. General local statements rely on manuscript proofs and explicit frozen inputs. Full source bridges, signed arithmetic energy and each-even-N positivity remain open."
+}

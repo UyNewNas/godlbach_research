@@ -1,0 +1,129 @@
+{
+  "round": 34,
+  "route": 2,
+  "date_Asia_Shanghai": "2026-12-09",
+  "main": "ratios_round34.md",
+  "main_sha256": "d39a90a55d987e35b3d10ce1667e017fd6f792eb746baee4838911f5e2f353b0",
+  "search_engine": "system1 only",
+  "skill": "goldbach-research-search; SKILL.md and SOURCES.md actually read in R34",
+  "global_refresh": "delegated to root; no additional global status claim",
+  "frozen_inputs": [
+    {
+      "relative_to_round34": "prior_round33/route2/ratios_round33.md",
+      "sha256": "7c460fe10d6e037ec300f913bcdeece06423f135c44d41c59d9b8203f149f9c2",
+      "actually_read": "original support, antichain and pair loads, original finite parameter diagnostic; frozen"
+    },
+    {
+      "relative_to_round34": "prior_round33/prior_round32/route2/ratios_round32.md",
+      "sha256": "0403edfcb30dcec29e70a3fdf17f21d867ef711ef4b37b8aca78232b8057cd8d",
+      "actually_read": "core definitions, bare candidate sets, original-weight peeling and normalization; frozen"
+    },
+    {
+      "relative_to_round34": "prior_round33/prior_round32/prior_round31/route2/ratios_round31.md",
+      "sha256": "706a42e6b4eac70f7d133ea41c07698cabbe8a5929a0073b252259a965bb7929",
+      "actually_read": "real core three-factor graph and canonical kernel; used for dedup, not reproved"
+    },
+    {
+      "relative_to_round34": "prior_round33/prior_round32/prior_round31/prior_round30/prior_round29/route2/ratios_round29.md",
+      "sha256": "e0f8c8a31f92186f4328942b7a4d1536f360e6918d89dcc06cfa7783328b44da",
+      "actually_read": "rough-rank lower tail; new loading application only"
+    }
+  ],
+  "primary_sources": [
+    {
+      "id": "S1",
+      "authors": "Fang Chen, Laszlo Lovasz, Igor Pak",
+      "title": "Lifting Markov Chains to Speed up Mixing",
+      "version": "STOC 1999 proceedings, pp.275-281; author-hosted original PDF",
+      "doi": "10.1145/301250.301315",
+      "url": "https://www.math.ucla.edu/~pak/papers/stoc2.pdf",
+      "refs": [
+        "turn422691119search0",
+        "turn395489485view0",
+        "turn318123796view0"
+      ],
+      "actually_read": "Sections 2-3, stationary flows, collapse/lift definition, Theorems 3.1-3.2 and explicit flow construction",
+      "admitted": "mechanism and hypothesis audit; our broader marginal-preserving class and exact hitting optimum are proved independently",
+      "not_admitted": "automatic mixing/flow estimate on the arithmetic graph; fixed collapsed-chain flow is an extra constraint"
+    },
+    {
+      "id": "S2",
+      "authors": "Jerzy Neyman, Egon S. Pearson",
+      "title": "On the Problem of the Most Efficient Tests of Statistical Hypotheses",
+      "version": "Philosophical Transactions A 231 (1933), 289-337, published 1933-02-16",
+      "doi": "10.1098/rsta.1933.0009",
+      "url": "https://www.phys.ens.psl.eu/~nadal/Cours/MVA/Doc/Papers/Decision/StatTests/Neyman_Pearson_MostEfficientTests_1933.pdf",
+      "refs": [
+        "turn395489485search0",
+        "turn937797520view0",
+        "turn400618196view0"
+      ],
+      "actually_read": "Section III(a), original pp.298-301, fixed-size best critical region and likelihood ordering",
+      "admitted": "finite likelihood-ordering mechanism; atom randomization and finite dual formula proved in main",
+      "not_admitted": "no arithmetic distribution or rough prime independence"
+    },
+    {
+      "id": "S3",
+      "authors": "Tomohiro Nishiyama, Yoshihiko Hasegawa",
+      "title": "Upper bound for entropy production in Markov processes",
+      "version": "arXiv:2306.15251v2, revised 2023-10-06; PRE108,044139 published 2023-10-24",
+      "doi": "10.1103/PhysRevE.108.044139",
+      "url": "https://arxiv.org/pdf/2306.15251",
+      "refs": [
+        "turn422691119view0",
+        "turn395489485view1",
+        "turn400618196view1",
+        "turn422691119search3"
+      ],
+      "actually_read": "Section II definitions and Eq.(8), Appendix A proof; time-dependent result read but not used",
+      "admitted": "precise activity/rate-ratio dependence and standard mathematical entropy-production functional",
+      "not_admitted": "a lower bound on core supply or original signed means from entropy alone; explicit actual-source family keeps static quantities fixed"
+    },
+    {
+      "id": "S4",
+      "authors": "W. K. Hastings",
+      "title": "Monte Carlo sampling methods using Markov chains and their applications",
+      "version": "Biometrika57(1), 1970, 97-109",
+      "doi": "10.1093/biomet/57.1.97",
+      "url": "https://www.probability.ca/hastings/hastings.pdf",
+      "refs": [
+        "turn673316843search0",
+        "turn526393620view0"
+      ],
+      "actually_read": "Sections 2.1-2.2 stationary transition construction and application-specific irreducibility condition",
+      "admitted": "explicit original-source Metropolis construction; detailed balance rechecked algebraically",
+      "not_admitted": "uniform acceptance, mixing time, or reflected-prime survival lower bound"
+    }
+  ],
+  "queries": [
+    "site.arxiv.org non reversible Markov chain entropy production stationary currents activity cut bound",
+    "site.arxiv.org switching method approximate sampling graphs rejection probabilities McKay Wormald",
+    "site.arxiv.org Palm distribution size bias coupling transport conditioning point processes entropy",
+    "Chen Lovasz Pak Lifting Markov chains to speed up mixing 1999 pdf",
+    "\"Upper bound for entropy production in Markov processes\" correction erratum",
+    "\"lifting Markov chains\" correction erratum conductance mixing",
+    "\"Neyman Pearson\" \"1933\" \"efficient tests\" pdf original",
+    "\"Lifting Markov Chains to Speed up Mixing\" \"correction\"",
+    "\"2306.15251\" \"erratum\"",
+    "Hastings 1970 Monte Carlo sampling methods using Markov chains applications pdf Biometrika 57 97 109"
+  ],
+  "negative_query_result": "No authoritative correction altering the used claims retrieved; this does not establish that no correction exists. S3 v2 explicitly used.",
+  "access_failures": [
+    "stats.org.uk original Neyman-Pearson mirror inaccessible",
+    "Royal Society DOI page inaccessible; original scan read from ENS"
+  ],
+  "new_results": [
+    "exact original-label finite-time Lorenz capacity and matching three-factor stationary lift",
+    "explicit M-cost for nonstationary auxiliary initialization",
+    "original absolute failure interface without G/Z lower bound",
+    "explicit bare-proposal kernel and exact geometric failure",
+    "actual original finite bad core with four-step success and arbitrarily large entropy production at fixed law"
+  ],
+  "not_claimed": [
+    "arithmetic failure mass bound",
+    "NEXT32-ABS",
+    "all cuts or Hall",
+    "original signed energy",
+    "strong Goldbach"
+  ]
+}

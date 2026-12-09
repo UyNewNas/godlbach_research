@@ -1,0 +1,78 @@
+{
+  "round": 34,
+  "date": "2026-12-09",
+  "scope": "route3 only",
+  "status": "FROZEN",
+  "declared_file_count_including_manifest": 12,
+  "self_hash_excluded": true,
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 2689,
+      "sha256": "e051297d4d44ab68e8fc2c20ffbf989d04e043d0980a9f8e76a7d55a587189f1"
+    },
+    {
+      "path": "p7_round34.md",
+      "bytes": 12517,
+      "sha256": "812d0e16caaaa1985d90128e45bf9c6908ed707e71a199495f3f7ca6d5a2308b"
+    },
+    {
+      "path": "p7_round34_certificate.json",
+      "bytes": 5212,
+      "sha256": "9cdb30397cf701e026956b25ee43801ebf86016cc3fc5c509c7625bd2498eaac"
+    },
+    {
+      "path": "p7_round34_certificate.py",
+      "bytes": 8787,
+      "sha256": "1ed534dc74a5671400ceb75e82e2da5db2de868bc778f446199632d3c60a3476"
+    },
+    {
+      "path": "quaternion_round34.md",
+      "bytes": 14173,
+      "sha256": "80e17c3adc012f5f7c76f1b89c4e477d3d1ae9d6c51cd8b39131707e12f5fcdf"
+    },
+    {
+      "path": "quaternion_round34_certificate.json",
+      "bytes": 3298,
+      "sha256": "8118312a1d3a185ce4155de8c026f3e5ccb9d42391e59cb62a26744c5de90a6b"
+    },
+    {
+      "path": "quaternion_round34_certificate.py",
+      "bytes": 6580,
+      "sha256": "90fa182cd1ffab4f9cb2e695ac633b16e4d0b5187f90de56b1a876f365d651e5"
+    },
+    {
+      "path": "review_ratios_round34.md",
+      "bytes": 6623,
+      "sha256": "aa3e944d4e3059daec7b8c46d6e36311f085090a0f24d8040d77d958e56af6d8"
+    },
+    {
+      "path": "review_ratios_round34_certificate.json",
+      "bytes": 1228,
+      "sha256": "9cbbd245acd64bf02643c77126d1ea40b3832a8278e6e81ed4a9737af6ee1dcb"
+    },
+    {
+      "path": "review_ratios_round34_certificate.py",
+      "bytes": 6324,
+      "sha256": "fd75bf635b18c78e0217cc2850ddfc4494d2e6b757fdc0d2bf974be5348c782e"
+    },
+    {
+      "path": "route3_round34_sources.json",
+      "bytes": 5639,
+      "sha256": "03fd399a38a9d34dddf27dfc366387694d7a567bc88d50975e1ce3c9b1464229"
+    }
+  ],
+  "certificate_status": {
+    "p7_round34_certificate.json": "PASS",
+    "quaternion_round34_certificate.json": "PASS",
+    "review_ratios_round34_certificate.json": "PASS"
+  },
+  "frozen_inputs": "../prior_round33/",
+  "external_reviewed_main": "../route2/ratios_round34.md",
+  "external_reviewed_main_sha256": "d39a90a55d987e35b3d10ce1667e017fd6f792eb746baee4838911f5e2f353b0",
+  "prior_rounds_modified": false,
+  "remote_modified": false,
+  "Lean_modified": false,
+  "arithmetic_supply_debited": false,
+  "Goldbach_proved": false
+}

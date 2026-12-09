@@ -1,0 +1,68 @@
+{
+  "round": 34,
+  "route": 2,
+  "date_Asia_Shanghai": "2026-12-09",
+  "type": "independent spectral review",
+  "review": "review_spectral_round34.md",
+  "review_sha256": "fb65fbb5272c7730c93078c4233025d92615adc975e1176b232e0ae3f0ce4ac3",
+  "reviewed_main": "../route1/spectral_round34.md",
+  "reviewed_main_sha256": "91438c7afaee7c57f679d91b45b6b5c122d54c1da2c29c573b358b5068f90db9",
+  "frozen_inputs": [
+    {
+      "relative_to_round34": "prior_round33/route1/spectral_round33.md",
+      "sha256": "dde5240102efe82653b765d27989897d21a770a5cab195ac69501d5c16a707c4",
+      "actually_read": "fixed direction, cap and open source boundaries"
+    },
+    {
+      "relative_to_round34": "prior_round33/prior_round32/route1/spectral_round32.md",
+      "sha256": "1d805ebb3f7a914e87b3f85c5da6dde0353c0c44cc34d70deb0738729b85c9bd",
+      "actually_read": "Sections 1,3,5-7; original G/bad-event definitions and ND; exact F/Q/Z"
+    },
+    {
+      "relative_to_round34": "prior_round33/prior_round32/prior_round31/prior_round30/route1/spectral_round30.md",
+      "sha256": "b1b519a8f6c85531778a9dc477e176f1d3ae0c580ec5c7c3f271e61cdfbe3d5d",
+      "actually_read": "fixed-row Q=I soft/hard one-sided interface"
+    }
+  ],
+  "primary_sources": [
+    {
+      "authors": "A. Ayyad, T. Cochrane, Z. Zheng",
+      "title": "The congruence x1x2 congruent x3x4 (mod p), the equation x1x2=x3x4, and mean values of character sums",
+      "journal": "Journal of Number Theory 59 (1996), 398-413",
+      "doi": "10.1006/jnth.1996.0105",
+      "url": "https://www.math.k-state.edu/~cochrane/research/xyuvmodp.pdf",
+      "refs": [
+        "turn372509888view0",
+        "turn359397582view0"
+      ],
+      "actually_read": "original PDF page 2 screenshot, Theorem 2(i); PDF text layer unavailable",
+      "scope": "statement/quantifier cross-check only; used p-epsilon completion independently proved and audited in the main"
+    },
+    {
+      "authors": "Victor H. de la Pena, Michael J. Klass, Tze Leung Lai",
+      "title": "Self-normalized processes: exponential inequalities, moment bounds and iterated logarithm laws",
+      "journal": "Annals of Probability 32 (2004), 1902-1933",
+      "doi": "10.1214/009117904000000397",
+      "url": "https://sites.stat.columbia.edu/vp/selfnormalized.pdf",
+      "refs": [
+        "turn372509888view1"
+      ],
+      "actually_read": "canonical assumption (1.4), Lemma 1.4 and Theorem 2.1 with Gaussian-mixture argument",
+      "scope": "necessary centering and conditional-symmetry admission check; no original arithmetic cancellation admitted"
+    }
+  ],
+  "certificate": {
+    "script": "review_spectral_round34_certificate.py",
+    "json": "review_spectral_round34_certificate.json",
+    "status": "PASS"
+  },
+  "new_paid_scope": "true near-delta prime-label hard source, bad output selected by extreme-square positive deletion event, same canonical F/Q/Z and V_nu squared",
+  "open": [
+    "remaining medium-square bad output",
+    "original signed inverse-weight sum",
+    "historical SOURCE",
+    "unknown modulus weight",
+    "upstream F-squared price",
+    "strong Goldbach"
+  ]
+}

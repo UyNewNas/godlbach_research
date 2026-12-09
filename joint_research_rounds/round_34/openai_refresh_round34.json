@@ -1,0 +1,332 @@
+{
+  "round": 34,
+  "date": "2026-12-09",
+  "timezone": "Asia/Shanghai",
+  "repository": "https://github.com/openai/math",
+  "head": {
+    "sha": "231fff3d84657fd4e36282e32c099d048bbe6b68",
+    "date": "2026-12-05T01:03:54Z",
+    "message": "Merge pull request #7 from openai/codex/update-12-04\n\nAdd six manuscripts on exotic four-spheres and the accompanying Lean formalization",
+    "url": "https://github.com/openai/math/commit/231fff3d84657fd4e36282e32c099d048bbe6b68"
+  },
+  "files": [
+    {
+      "path": "README.md",
+      "blob_sha": "4b7858421d783b3dcb43c37a180c09949526ffe9",
+      "characters": 4411,
+      "read_method": "Read complete text"
+    },
+    {
+      "path": "CONTENTS.md",
+      "blob_sha": "4437c312534cbac5a213f2025c677db21a009a77",
+      "characters": 652637,
+      "read_method": "Fetched complete catalogue; targeted mechanism searches only"
+    },
+    {
+      "path": "history.md",
+      "blob_sha": "dd08e5ea6d80eeb57df1906b93d2f94e20286370",
+      "characters": 7119,
+      "read_method": "Read complete text"
+    }
+  ],
+  "unchanged_since_round33": true,
+  "catalogue_self_report": {
+    "manuscripts": 736,
+    "families": 376
+  },
+  "catalogue_searches": [
+    {
+      "term": "prolate",
+      "count": 0,
+      "examples": []
+    },
+    {
+      "term": "time-frequency",
+      "count": 0,
+      "examples": []
+    },
+    {
+      "term": "uncertainty",
+      "count": 0,
+      "examples": []
+    },
+    {
+      "term": "large sieve",
+      "count": 0,
+      "examples": []
+    },
+    {
+      "term": "Gallagher",
+      "count": 0,
+      "examples": []
+    },
+    {
+      "term": "Kloosterman",
+      "count": 0,
+      "examples": []
+    },
+    {
+      "term": "tensor",
+      "count": 48,
+      "examples": [
+        {
+          "line": 386,
+          "text": "We construct nonzero locally constructible perverse Hecke eigensheaves with Borel level at one marked point on a smooth projective curve of genus at least two over an algebraic closure of a finite field. The parameter is a Zariski-dense geometric <i>ℓ</i>-adic local system with tame regular-unipotent monodromy. The group is simple and simply connected and satisfies four explicit Lie-theoretic characteristic hypotheses. The eigensheaves have parab"
+        },
+        {
+          "line": 395,
+          "text": "For SL<sub><i>n</i></sub> in characteristic <i>p</i> &gt; <i>n</i>, we construct nonzero locally constructible perverse Hecke eigensheaves with Borel level at two or more marked points on a smooth projective curve of genus at least two over an algebraic closure of a finite field. The parameter is a Zariski-dense geometric <i>ℓ</i>-adic PGL<sub><i>n</i></sub>-local system with unipotent tame monodromy; its nilpotent logarithms may have any Jordan "
+        },
+        {
+          "line": 773,
+          "text": "We prove the rational Hodge and generalized Hodge conjectures in every cohomological degree of every self-power of a projective complex K3 surface whose transcendental quadratic space, with its cup-product form, admits a rational isometric embedding in $`\\mathbb U_{\\mathbb Q}^{\\oplus2}\\perp\\langle-1\\rangle^4`$. This includes every ample <i>P</i>-polarized K3 surface, including all Picard jumps, for $`P=\\mathbb U\\oplus D_8(-1)\\oplus D_4(-1)`$. On "
+        }
+      ]
+    },
+    {
+      "term": "low rank",
+      "count": 0,
+      "examples": []
+    },
+    {
+      "term": "Fourier",
+      "count": 33,
+      "examples": [
+        {
+          "line": 602,
+          "text": "**023. Patterson's first moment for cubic Gauss sums.** Proves unconditionally the all-primary-prime form of Patterson’s first-moment asymptotic: normalized cubic Gauss sums over primary Eisenstein primes of norm at most <i>X</i>, including both conjugates, have an explicit positive main term of order $`X^{5/6}/\\log X`$. Every fixed nonzero prime-angle Fourier mode has smaller order. ([Lean](lean/docs/023.md))"
+        },
+        {
+          "line": 611,
+          "text": "We prove Patterson's first-moment conjecture for normalized cubic Gauss sums over all primary Eisenstein primes, unconditionally. The sharp-cutoff main term is $`(6/5)c_*X^{5/6}/\\log X`$, where $`c_*=(2\\pi)^{2/3}/(3\\Gamma(2/3))`$. For every fixed nonzero angular Fourier mode of the prime argument, we also prove cancellation at the first-moment scale."
+        },
+        {
+          "line": 1872,
+          "text": "**075. The $`L\\log L`$ Fourier-convergence conjecture.** Proves that the ordinary symmetric Fourier partial sums of every complex-valued function in $`L\\log L(\\mathbb T)`$ converge almost everywhere along the full sequence. This resolves the classical sufficiency conjecture at the $`L\\log L`$ scale. ([Lean](lean/docs/075.md))"
+        }
+      ]
+    },
+    {
+      "term": "decoupling",
+      "count": 0,
+      "examples": []
+    },
+    {
+      "term": "Goldbach",
+      "count": 2,
+      "examples": [
+        {
+          "term": "Goldbach",
+          "family": "013",
+          "line": 316,
+          "text": "**013. Ostmann’s inverse Goldbach conjecture.** Proves that no finite modification of the primes can be written as $`A+B`$ with $`A,B\\subseteq\\mathbb Z_{\\ge0}`$ each containing at least two elements. This resolves Ostmann's inverse Goldbach conjecture on additive indecomposability. ([Lean](lean/docs/013.md))"
+        },
+        {
+          "term": "Goldbach",
+          "family": "013",
+          "line": 325,
+          "text": "We prove Ostmann's inverse Goldbach conjecture: no set differing from the primes by finitely many elements can be written as $`A+B`$, where <i>A</i> and <i>B</i> are sets of nonnegative integers with at least two elements each."
+        }
+      ]
+    },
+    {
+      "term": "Ratios",
+      "count": 5,
+      "examples": [
+        {
+          "term": "Ratios",
+          "family": "034",
+          "line": 958,
+          "text": "We prove uniform denominator and effective-system bounds for log Calabi-Yau fibrations from projective log canonical complex pairs of dimension at most four onto positive-dimensional bases, with boundary coefficients in a fixed finite rational set. The bounds give a uniform trivializing degree and a uniform b-Cartier multiple of the moduli b-divisor. When the base divisor is big, a uniform complete rounded adjoint sy"
+        },
+        {
+          "term": "Ratios",
+          "family": "034",
+          "line": 976,
+          "text": "We prove the finite-rational-coefficient case of the effective log Iitaka conjecture in dimension four. For normal projective log canonical complex fourfolds with boundary coefficients in a fixed finite rational set and pseudo-effective rational Cartier adjoint, one uniform degree makes the complete rounded reflexive system nonempty and its section ratios generate the full Iitaka field. We also prove a uniform canoni"
+        },
+        {
+          "term": "Ratios",
+          "family": "084",
+          "line": 2088,
+          "text": "We prove the geometric-progression case of the Erdős similarity conjecture. For every fixed $`q\\in(0,1)`$ and every $`\\eta\\in(0,1)`$, we construct a compact set $`E_{q,\\eta}\\subseteq[0,1]`$ of measure greater than $`1-\\eta`$ containing no nontrivial affine copy of $`\\{q^n:n\\ge1\\}`$, for any translation and either sign of nonzero dilation. The set may depend on <i>q</i>; the result makes no simultaneous assertion for "
+        }
+      ]
+    },
+    {
+      "term": "ordinary two-point",
+      "count": 3,
+      "examples": [
+        {
+          "term": "ordinary two-point",
+          "family": "007",
+          "line": 166,
+          "text": "**007. Ordinary two-point correlations and the corrected Elliott conjecture.** Proves the ordinary two-point Chowla conjecture, with a bound $`O(X/(\\log X)^c)`$ for Liouville correlation sums along fixed nonproportional affine forms, where <i>c</i> &gt; 0 is absolute. More generally, proves the binary corrected Elliott conjecture for complex multiplicative functions bounded by one when one factor is uniformly nonpret"
+        },
+        {
+          "term": "ordinary two-point",
+          "family": "007",
+          "line": 173,
+          "text": "&emsp;[Ordinary two-point correlations of multiplicative functions](preprints/Ordinary-two-point-correlations-of-multiplicative-functions-September-24-2026/final.pdf)"
+        },
+        {
+          "term": "ordinary two-point",
+          "family": "007",
+          "line": 175,
+          "text": "We prove the ordinary two-point Chowla conjecture. For every fixed pair of nonproportional affine forms, the Liouville correlation has a power-of-logarithm saving at every cutoff, with an absolute exponent. We also prove the binary corrected Elliott conjecture for ordinary averages of complex multiplicative functions of modulus at most one, under uniform nonpretentiousness of at least one original factor. This qualit"
+        }
+      ]
+    },
+    {
+      "term": "nonreversible",
+      "count": 0,
+      "examples": []
+    },
+    {
+      "term": "Schur",
+      "count": 0,
+      "examples": []
+    },
+    {
+      "term": "resistance",
+      "count": 1,
+      "examples": [
+        {
+          "term": "resistance",
+          "family": "229",
+          "line": 5541,
+          "text": "For the ferromagnetic four-state broadcast model with $`0\\lt \\lambda\\lt 1`$, we prove that reconstruction on a bounded-degree deterministic rooted tree occurs exactly when its <i>L</i><sup>3</sup> capacity with edge resistances $`\\lambda^{-2|e|}`$ is positive. This gives an exact criterion without regularity or growth-rate assumptions on the tree, including at the exponential critical boundary."
+        }
+      ]
+    },
+    {
+      "term": "entropy",
+      "count": 41,
+      "examples": [
+        {
+          "term": "entropy",
+          "family": "101",
+          "line": 2495,
+          "text": "**101. The sharp simplex conjecture for isotropic constants.** Proves that simplices uniquely maximize the isotropic constant among convex bodies in every dimension, resolving the strong isotropic constant conjecture. Also establishes the sharp entropy lower bound for log-concave probability densities, with equality precisely for invertible affine images of products of one-sided exponential laws."
+        },
+        {
+          "term": "entropy",
+          "family": "101",
+          "line": 2502,
+          "text": "&emsp;[A sharp entropy bound and the simplex inequality for isotropic constants](preprints/A-sharp-entropy-bound-and-the-simplex-inequality-for-isotropic-constants-October-5-2026/isotropic-simplex.pdf)"
+        },
+        {
+          "term": "entropy",
+          "family": "101",
+          "line": 2504,
+          "text": "We prove the strong isotropic constant conjecture: in each dimension, simplices are the unique maximizers of the isotropic constant among convex bodies. We also prove the sharp entropy bound $`h(f)\\ge m+\\tfrac12\\log\\det\\mathop{\\mathrm{Cov}}\\nolimits (f)`$ for every log-concave probability density on ℝ<sup><i>m</i></sup>, with equality precisely for invertible affine images of products of one-sided exponential laws."
+        }
+      ]
+    },
+    {
+      "term": "isoperim",
+      "count": 7,
+      "examples": [
+        {
+          "term": "isoperim",
+          "family": "337",
+          "line": 8224,
+          "text": "**337. Sharp Cartan–Hadamard isoperimetry and rigidity.** Proves generalized Cartan–Hadamard isoperimetry in every dimension: in a complete simply connected manifold with sectional curvature at most <i>κ</i> ≤ 0, every finite-volume finite-perimeter set satisfies the sharp comparison with the equal-volume model ball. Bounded positive-volume equality regions for <i>κ</i> = 0 are Euclidean balls. Also proves sharp Eucl"
+        },
+        {
+          "term": "isoperim",
+          "family": "337",
+          "line": 8231,
+          "text": "&emsp;[Generalized Cartan–Hadamard isoperimetry and Euclidean equality rigidity](preprints/Generalized-Cartan-Hadamard-isoperimetry-and-Euclidean-equality-rigidity-September-23-2026/paper.pdf)"
+        },
+        {
+          "term": "isoperim",
+          "family": "337",
+          "line": 8233,
+          "text": "We resolve the generalized Cartan–Hadamard isoperimetric conjecture in every dimension. In a complete simply connected smooth manifold with sectional curvature at most <i>κ</i> ≤ 0, every finite-volume set of finite ambient perimeter has perimeter at least that of the equal-volume ball in curvature <i>κ</i>. For bounded positive-volume sets, equality in the Euclidean comparison holds precisely when the set agrees up "
+        }
+      ]
+    },
+    {
+      "term": "transport",
+      "count": 8,
+      "examples": [
+        {
+          "term": "transport",
+          "family": "234",
+          "line": 5657,
+          "text": "We determine the limiting pressure of an Ising spin glass with Haar orthogonal eigenvectors, a compact limiting spectral law, and no asymptotic outliers, at every fixed temperature. The pressure converges in expectation and almost surely to a variational formula. We also give the limiting pressure with deterministic external fields whose empirical laws converge in first-moment transport distance, and derive a formula"
+        },
+        {
+          "term": "transport",
+          "family": "360",
+          "line": 8731,
+          "text": "**360. Weak MTW curvature gives convexity and regular optimal transport.** On every closed connected Riemannian manifold of dimension at least two satisfying weak Ma–Trudinger–Wang curvature, all tangent injectivity domains are convex, resolving Villani’s conjecture in this setting. For squared-distance transport between measurable probability densities bounded above and away from zero, the optimal map and its invers"
+        },
+        {
+          "term": "transport",
+          "family": "360",
+          "line": 8747,
+          "text": "&emsp;[Uniform Bi-Holder Transport from Weak MTW](preprints/Uniform-Bi-Holder-Transport-from-Weak-MTW-September-25-2026/paper.pdf)"
+        }
+      ]
+    },
+    {
+      "term": "mixing",
+      "count": 32,
+      "examples": [
+        {
+          "term": "mixing",
+          "family": "131",
+          "line": 3161,
+          "text": "**131. Rapid mixing of graph switches for every degree sequence.** Resolves the simple-undirected Kannan–Tetali–Vempala conjecture: the lazy edge-switch chain mixes in $`O(n^8)`$ time for every graphical labeled degree sequence. The same degree-constrained graphs can also be sampled exactly uniformly by an almost-surely terminating algorithm with expected polynomial bit running time. ([Lean](lean/docs/131.md))"
+        },
+        {
+          "term": "mixing",
+          "family": "131",
+          "line": 3168,
+          "text": "&emsp;[Polynomial mixing of the switch chain for every graphical degree sequence](preprints/Polynomial-Mixing-of-the-Switch-Chain-for-Every-Graphical-Degree-Sequence-September-25-2026/main.pdf)"
+        },
+        {
+          "term": "mixing",
+          "family": "131",
+          "line": 3170,
+          "text": "We prove the simple-undirected form of the Kannan–Tetali–Vempala conjecture: the switch chain on simple undirected graphs mixes in polynomial time for every graphical degree sequence. For a lazy chain that proposes switches uniformly on four vertices, the total-variation mixing time at distance 1/4 is at most $`2n^8`$. We also give an exactly uniform sampler for every graphical labeled degree vector. It uses unbiased"
+        }
+      ]
+    }
+  ],
+  "full_corpus_read": false,
+  "new_openai_manuscript_admitted": false,
+  "scope": "Catalog recall and latest official history were refreshed. Individual manuscripts outside the selected mechanism searches were not read or verified in this round. No newly changed matching OpenAI proof input was found.",
+  "source_refresh": [
+    {
+      "url": "https://arxiv.org/abs/2612.04863",
+      "version": "v1",
+      "date": "2026-12-03",
+      "boundary": "At most two prime factors; r=1-or-prime conclusion. Not two primes and not a fixed-core supply bound."
+    },
+    {
+      "url": "https://arxiv.org/abs/2611.34917",
+      "version": "v1",
+      "date": "2026-11-25",
+      "boundary": "Main theorems reopened. Original numerator, unequal lengths, coefficient dependence and source costs still must match; no new admission."
+    },
+    {
+      "url": "https://arxiv.org/abs/2601.00292",
+      "version": "v3",
+      "date": "2026-11-20",
+      "boundary": "Corrected version replacing withdrawn prior version. Numerator restrictions retained."
+    },
+    {
+      "url": "https://math.uwaterloo.ca/~mrubinst/alpoge_claude_grh/",
+      "boundary": "Current exposition page distinguishes proved deductions from outlined A/B/C or M inputs; external Lean claims not rerun locally. Dirichlet GRH does not itself pay the binary prime correlation."
+    },
+    {
+      "url": "https://github.com/RaymondVoldemortFu/li-liu-spectral-hypotheses-lean",
+      "readme_blob_sha": "b89e559cb018e0eadd5ce73e0d320d368019cf9d",
+      "boundary": "README unchanged: R refuted, S existence/norm criterion open. No S arithmetic supply imported."
+    }
+  ],
+  "goldbach_proved": false
+}

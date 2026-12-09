@@ -1,0 +1,94 @@
+{
+  "round": 34,
+  "date": "2026-12-09",
+  "timezone": "Asia/Shanghai",
+  "search_engine": "system1 only",
+  "scope": "P5/P7 cross-type gluing; original arithmetic edge deletion and electrical networks",
+  "reports": {
+    "p7_round34.md": "812d0e16caaaa1985d90128e45bf9c6908ed707e71a199495f3f7ca6d5a2308b",
+    "quaternion_round34.md": "80e17c3adc012f5f7c76f1b89c4e477d3d1ae9d6c51cd8b39131707e12f5fcdf"
+  },
+  "primary_sources": [
+    {
+      "id": "S1",
+      "authors": [
+        "Daniel A. Spielman",
+        "Nikhil Srivastava"
+      ],
+      "title": "Graph Sparsification by Effective Resistances",
+      "primary_full_text": "https://arxiv.org/pdf/0803.0929",
+      "version_read": "arXiv:0803.0929v4, 2009-11-18",
+      "publication": "SIAM Journal on Computing 40(6), 1913-1926 (2011)",
+      "doi": "https://doi.org/10.1137/080734029",
+      "read_scope": [
+        "Section 1.1, algorithm and Theorem 1",
+        "Section 3, Lemma 3 projection and Lemma 4 comparison",
+        "Lemma 5 printed statement and large-sample use in Theorem 1 proof"
+      ],
+      "short_paraphrase": "The sampling algorithm draws edges independently with replacement using probabilities proportional to weighted effective resistance and changes their conductances by inverse sampling probability.",
+      "arithmetic_admission": "NOT_ADMITTED: original prime-defined edges are deterministic and retain original common box weights; no independent sampling or inverse-probability reweighting is supplied.",
+      "literal_statement_caution": {
+        "location": "v4 Lemma 5",
+        "own_primary_text_check": "At q=1, take real Y=0 or 1 with probabilities 1/2. M=1 and E Y^2=1/2 satisfy the assumptions, but E|Y^2-EY^2|=1/2 while the printed min(C M sqrt(log(q)/q),1) is zero.",
+        "scope": "This flags the printed all-q auxiliary statement. We do not infer failure of the large-sample Theorem 1 and do not use Lemma 5 as an input.",
+        "third_party_search_hit": "A secondary search hit drew attention to this parameter issue; no technical conclusion is accepted from that hit."
+      }
+    },
+    {
+      "id": "S2",
+      "authors": [
+        "Joel A. Tropp"
+      ],
+      "title": "User-Friendly Tail Bounds for Sums of Random Matrices",
+      "primary_full_text": "https://arxiv.org/pdf/1004.4389",
+      "version_read": "arXiv:1004.4389v7, 2011-06-15",
+      "publication": "Foundations of Computational Mathematics 12, 389-434 (2012)",
+      "doi": "https://doi.org/10.1007/s10208-011-9099-z",
+      "read_scope": [
+        "Theorem 1.1",
+        "Section 5, Corollary 5.2 and following remarks"
+      ],
+      "short_paraphrase": "Matrix Chernoff bounds require independent positive semidefinite summands, an almost-sure maximum eigenvalue bound, and eigenvalue bounds for the sum of expectations.",
+      "arithmetic_admission": "Admitted only to the explicitly auxiliary independent Bernoulli model. No Chernoff application to actual prime indicators is claimed.",
+      "correction_record": {
+        "primary_record": "https://authors.library.caltech.edu/records/cah08-djz88",
+        "observed": "The early technical report record says dated 25 April 2010 and corrected 29 April 2010.",
+        "used_version_boundary": "The analysis uses the later v7, not the uncorrected early report."
+      }
+    },
+    {
+      "id": "S3",
+      "authors": [
+        "Florian Dörfler",
+        "Francesco Bullo"
+      ],
+      "title": "Kron Reduction of Graphs with Applications to Electrical Networks",
+      "primary_full_text": "https://arxiv.org/pdf/1102.2950",
+      "version_read": "arXiv:1102.2950v1, 2011-02-15",
+      "publication": "IEEE Transactions on Circuits and Systems I 60(1), 150-163 (January 2013)",
+      "doi": "https://doi.org/10.1109/TCSI.2012.2215780",
+      "publisher_record": "https://ieeexplore.ieee.org/document/6316101/",
+      "read_scope": [
+        "Section 2.1 and Lemma 2.1",
+        "Section 3.3 and Theorem 3.9"
+      ],
+      "short_paraphrase": "Eliminating internal vertices gives a Schur-complement Laplacian and preserves boundary effective resistances under the stated connectivity and invertibility conditions.",
+      "arithmetic_admission": "The report independently proves the variational comparison; it assumes a separately established actual spectral comparison and does not create absent prime paths."
+    }
+  ],
+  "executed_queries": [
+    "\"random subgraphs\" \"expander\" \"local resilience\" Krivelevich Sudakov pdf",
+    "\"Spectral sparsification of graphs\" \"effective resistance\" Spielman Srivastava pdf",
+    "\"Kron reduction\" \"graph\" \"Schur complement\" Dorfler Bullo pdf",
+    "Spielman Srivastava Graph Sparsification by Effective Resistances arxiv 0803.0929 correction erratum",
+    "Tropp User-friendly tail bounds sums random matrices Theorem 5.1 matrix Chernoff pdf correction",
+    "Dorfler Bullo Kron reduction graphs applications electrical networks arxiv 1102.2950 erratum",
+    "\"Graph Sparsification by Effective Resistances\" (erratum OR correction OR error)",
+    "\"Kron Reduction of Graphs with Applications to Electrical Networks\" (erratum OR correction)",
+    "\"User-friendly tail bounds\" (erratum OR corrected) Tropp"
+  ],
+  "negative_search_scope": "No absence-of-errata guarantee. The concrete SS small-q issue and Tropp early-report correction are recorded above.",
+  "frozen_original_source": "All original role windows, weights and prior proofs remain in ../prior_round33/. Main-report and arithmetic-fixture hashes are enforced by the respective certificates.",
+  "third_party_full_text_in_delivery": false,
+  "Goldbach_proved": false
+}

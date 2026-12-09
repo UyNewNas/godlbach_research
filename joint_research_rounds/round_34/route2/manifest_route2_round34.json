@@ -1,0 +1,76 @@
+{
+  "round": 34,
+  "route": 2,
+  "date_Asia_Shanghai": "2026-12-09",
+  "status": "frozen after independent review; arithmetic gates remain open",
+  "main_sha256": "d39a90a55d987e35b3d10ce1667e017fd6f792eb746baee4838911f5e2f353b0",
+  "reviewed_spectral_sha256": "91438c7afaee7c57f679d91b45b6b5c122d54c1da2c29c573b358b5068f90db9",
+  "files": [
+    {
+      "file": "README.md",
+      "bytes": 3684,
+      "sha256": "fd9168ba511ab170140a43b47120868b5569a9020c5be30374a7cf9521f9fa7b"
+    },
+    {
+      "file": "ratios_round34.md",
+      "bytes": 22263,
+      "sha256": "d39a90a55d987e35b3d10ce1667e017fd6f792eb746baee4838911f5e2f353b0"
+    },
+    {
+      "file": "ratios_round34_certificate.json",
+      "bytes": 2678,
+      "sha256": "edc98cda1c11ce4cc200830d93756384daace6c93ef8a05937a73233768162c3"
+    },
+    {
+      "file": "ratios_round34_certificate.py",
+      "bytes": 12182,
+      "sha256": "e5e6c7c6e52f7ba13fb15960596d4a5c714c1b0a61d5b64936edb06668d53040"
+    },
+    {
+      "file": "ratios_round34_sources.json",
+      "bytes": 6714,
+      "sha256": "af6268c061ac098394451b50bcddf180b21aa9bf3e373ea60c0e6a7bb17d1156"
+    },
+    {
+      "file": "review_spectral_round34.md",
+      "bytes": 11688,
+      "sha256": "fb65fbb5272c7730c93078c4233025d92615adc975e1176b232e0ae3f0ce4ac3"
+    },
+    {
+      "file": "review_spectral_round34_certificate.json",
+      "bytes": 2173,
+      "sha256": "2de9fca818c6555834ed000dac2dc1cfc7271728e4dd2c203cf21358b5337196"
+    },
+    {
+      "file": "review_spectral_round34_certificate.py",
+      "bytes": 8731,
+      "sha256": "96c0d74eadd202d802881c06eea336a033d6c943bdc6b396c9b28427687fde39"
+    },
+    {
+      "file": "review_spectral_round34_sources.json",
+      "bytes": 3114,
+      "sha256": "c456d6874006a411d580a93a6e797944bccbcb1c6c1c7da57bc45f72847a13ac"
+    }
+  ],
+  "own_main_independent_review": {
+    "relative": "../route3/review_ratios_round34.md",
+    "sha256": "aa3e944d4e3059daec7b8c46d6e36311f085090a0f24d8040d77d958e56af6d8",
+    "certificate_relative": "../route3/review_ratios_round34_certificate.json",
+    "certificate_sha256": "9cbbd245acd64bf02643c77126d1ea40b3832a8278e6e81ed4a9737af6ee1dcb",
+    "status": "PASS within stated analytic scope"
+  },
+  "frozen_input": {
+    "relative": "../prior_round33/route2/ratios_round33_certificate.json",
+    "sha256": "d10aa5ac2f7023a3b075917d7911c5ede2e3caf127949c9151aa99e9893c8498"
+  },
+  "open": [
+    "NEXT32-ABS",
+    "original arithmetic failure mass",
+    "original signed fiber energy",
+    "remaining medium-square spectral bad output",
+    "historical SOURCE",
+    "upstream F-squared price",
+    "strong Goldbach"
+  ],
+  "changes_to_frozen_history_remote_or_Lean": false
+}

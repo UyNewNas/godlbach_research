@@ -1,0 +1,227 @@
+{
+  "status": "PASS",
+  "round": 34,
+  "branch": "P5/P7",
+  "main_report_sha256": "812d0e16caaaa1985d90128e45bf9c6908ed707e71a199495f3f7ca6d5a2308b",
+  "frozen_input_hashes": {
+    "prior_round33/route3/p7_round33.md": "bd4eed48d29ff33cc93a1b04e709547ba1321f5844488a1b9000efc677685f9d",
+    "prior_round33/prior_round32/prior_round31/route3/p7_round31.md": "2143d2a1c397ee8874bc32d4c984830e2b38e8567a1614fdfa236779ba94b4e2",
+    "prior_round33/prior_round32/prior_round31/prior_round30/route3/p7_round30.md": "8279a232db19213254aa5709318a819bce931c00c0c1027e0d671767fc5e9474",
+    "prior_round33/prior_round32/prior_round31/prior_round30/prior_round29/route3/p7_round29.md": "75ef253da892fa669568e0b42ecec4bb77c508b0dbe43b4cbbb383c7be99b010"
+  },
+  "role_mapping_derived_tables": {
+    "P7": {
+      "12;31": {
+        "roles": {
+          "a": "a1",
+          "b": "b2",
+          "x": "a3",
+          "z": "b1",
+          "c": "a2",
+          "d": "b3"
+        },
+        "fixed": "B",
+        "rho": "6787/200000",
+        "tau": "4321/10000",
+        "group_cap": 2,
+        "moved": [
+          "a1",
+          "a3",
+          "b1"
+        ]
+      },
+      "32;11": {
+        "roles": {
+          "a": "a3",
+          "b": "b2",
+          "x": "a1",
+          "z": "b1",
+          "c": "a2",
+          "d": "b3"
+        },
+        "fixed": "B",
+        "rho": "9987/200000",
+        "tau": "4321/10000",
+        "group_cap": 2,
+        "moved": [
+          "a1",
+          "a3",
+          "b1"
+        ]
+      },
+      "23;31": {
+        "roles": {
+          "a": "a2",
+          "b": "b3",
+          "x": "a3",
+          "z": "b1",
+          "c": "a1",
+          "d": "b2"
+        },
+        "fixed": "B",
+        "rho": "3083/20000",
+        "tau": "11043/20000",
+        "group_cap": 2,
+        "moved": [
+          "a2",
+          "a3",
+          "b1"
+        ]
+      },
+      "33;21": {
+        "roles": {
+          "a": "a3",
+          "b": "b3",
+          "x": "a2",
+          "z": "b1",
+          "c": "a1",
+          "d": "b2"
+        },
+        "fixed": "B",
+        "rho": "4843/20000",
+        "tau": "11043/20000",
+        "group_cap": 3,
+        "moved": [
+          "a2",
+          "a3",
+          "b1"
+        ]
+      }
+    },
+    "P5": {
+      "11;32": {
+        "roles": {
+          "a": "a1",
+          "b": "b1",
+          "x": "a3",
+          "z": "b2",
+          "c": "a2",
+          "d": "b3"
+        },
+        "fixed": "A",
+        "rho": "201/1250",
+        "tau": "7123/20000",
+        "group_cap": 2,
+        "moved": [
+          "a3",
+          "b1",
+          "b2"
+        ]
+      },
+      "12;31": {
+        "roles": {
+          "a": "a1",
+          "b": "b2",
+          "x": "a3",
+          "z": "b1",
+          "c": "a2",
+          "d": "b3"
+        },
+        "fixed": "A",
+        "rho": "17/20000",
+        "tau": "7123/20000",
+        "group_cap": 2,
+        "moved": [
+          "a3",
+          "b1",
+          "b2"
+        ]
+      },
+      "21;33": {
+        "roles": {
+          "a": "a2",
+          "b": "b1",
+          "x": "a3",
+          "z": "b3",
+          "c": "a1",
+          "d": "b2"
+        },
+        "fixed": "B",
+        "rho": "509/4000",
+        "tau": "11543/20000",
+        "group_cap": 2,
+        "moved": [
+          "a2",
+          "a3",
+          "b3"
+        ]
+      },
+      "31;23": {
+        "roles": {
+          "a": "a3",
+          "b": "b1",
+          "x": "a2",
+          "z": "b3",
+          "c": "a1",
+          "d": "b2"
+        },
+        "fixed": "B",
+        "rho": "5097/20000",
+        "tau": "11543/20000",
+        "group_cap": 3,
+        "moved": [
+          "a2",
+          "a3",
+          "b3"
+        ]
+      }
+    }
+  },
+  "universal_exclusions": [
+    {
+      "family": "P7",
+      "pair": [
+        "12;31",
+        "32;11"
+      ],
+      "g_exp": "91613/100000",
+      "D_exp": "8301/10000",
+      "gap": "8603/100000",
+      "zero_gap": "239/2000",
+      "all_original_centers": true
+    },
+    {
+      "family": "P5",
+      "pair": [
+        "11;32",
+        "12;31"
+      ],
+      "g_exp": "16767/20000",
+      "D_exp": "14229/20000",
+      "gap": "1269/10000",
+      "zero_gap": "7089/20000",
+      "all_original_centers": true
+    }
+  ],
+  "refined_height_gates": [
+    {
+      "family": "P7",
+      "ratio_exp": "1/2000",
+      "t_exp": "9293/20000",
+      "D_exp": "17253/20000",
+      "D_constant": "12",
+      "lcm_lower_constant": "1/8",
+      "lcm_lower_exp": "2747/20000",
+      "H_minus_D_exp": "317/20000"
+    },
+    {
+      "family": "P5",
+      "ratio_exp": "3/5000",
+      "t_exp": "9003/20000",
+      "D_exp": "18001/20000",
+      "D_constant": "12",
+      "lcm_lower_constant": "1/8",
+      "lcm_lower_exp": "1999/20000",
+      "H_minus_D_exp": "-1/5000"
+    }
+  ],
+  "original_role_partition_intersection_checked": true,
+  "finite_new_parameter_identity_checks": 6,
+  "finite_shared_gcd_checks_without_second_return_claim": 9,
+  "exact_cancellation_checks": 2,
+  "threshold_comparison": "integer powers at X=2^10000; monotone for larger X",
+  "finite_examples_in_original_asymptotic_windows": false,
+  "new_whole_type_eliminations": 0,
+  "weighted_supply_proved": false,
+  "Goldbach_proved": false
+}

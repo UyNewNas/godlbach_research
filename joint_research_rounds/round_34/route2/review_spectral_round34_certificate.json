@@ -1,0 +1,64 @@
+{
+  "status": "PASS",
+  "reviewed_source_sha256": "91438c7afaee7c57f679d91b45b6b5c122d54c1da2c29c573b358b5068f90db9",
+  "scope": "exact finite identities only; complete analytic source/Schwartz/quantifier review in accompanying text",
+  "prime_square_fourth": {
+    "exact_complex_prime_square_fourth_moments": 12
+  },
+  "integer_h_energy": {
+    "interval_cases_including_U_larger_than_p": 5,
+    "exact_divisor_envelope_checked": true
+  },
+  "row_variance": {
+    "exact_row_mean_and_centered_product_cases": 3,
+    "positive_weights_are_rational_diagnostics": true,
+    "h_truncation_only_for_finite_algebra_not_asymptotic_claim": true,
+    "cases": [
+      {
+        "p": 101,
+        "prime_square_labels": 1,
+        "m_length": 3,
+        "signed_h_points": 40,
+        "mean": "5690624923221983008802623/5191597505971087411200000"
+      },
+      {
+        "p": 1009,
+        "prime_square_labels": 2,
+        "m_length": 3,
+        "signed_h_points": 124,
+        "mean": "4676407514984992874017391219396462594624331743229343076538311472349733616688199689/6640679936272719384731341184710650693159632261994921572488973486582810155008000000"
+      },
+      {
+        "p": 1009,
+        "prime_square_labels": 2,
+        "m_length": 2,
+        "signed_h_points": 124,
+        "mean": "4676407514984992874017391219396462594624331743229343076538311472349733616688199689/9961019904409079077097011777065976039739448392992382358733460229874215232512000000"
+      }
+    ]
+  },
+  "Gauss_completion": {
+    "all_nonprincipal_exact_cyclotomic_completion_cases": 109,
+    "no_numerical_complex_approximations": true
+  },
+  "hard_low_mode": {
+    "exact_nonseparable_mask_low_mode_cases": 9,
+    "cap_squared_retained": true,
+    "full_Z_retained": true
+  },
+  "exponents": {
+    "large_square_rows": "6/25",
+    "paid_bad_subsector": "159/100",
+    "original_all_bad_rows": "19/40",
+    "all_bad_absolute_stop": "73/40",
+    "retained_weight": "V_nu^2",
+    "remaining_medium_square": "OPEN"
+  },
+  "open": [
+    "remaining medium-square bad output",
+    "original signed inverse-weight sum",
+    "historical SOURCE",
+    "upstream F-squared price",
+    "strong Goldbach"
+  ]
+}

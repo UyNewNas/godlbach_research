@@ -1,0 +1,99 @@
+{
+  "status": "PASS",
+  "main_sha256": "d39a90a55d987e35b3d10ce1667e017fd6f792eb746baee4838911f5e2f353b0",
+  "scope": "finite exact source-compatible diagnostics; ABS and signed energy remain open",
+  "initialization": "stationary auxiliary conditional law or explicit density M; never free reset",
+  "lorenz_lift": {
+    "nonuniform_fractional_Lorenz_and_stationary_clock_cases": 48,
+    "independently_enumerated_LP_vertices": true,
+    "warm_reset_cases": 16,
+    "all_projected_nonself_moves_are_core_crossings": true
+  },
+  "actual_original_bad_core": {
+    "reused_R33_certificate_sha256": "d10aa5ac2f7023a3b075917d7911c5ede2e3caf127949c9151aa99e9893c8498",
+    "no_repeated_full_fiber_enumeration": true,
+    "original_parameter_N": 1000000,
+    "core": 3,
+    "A0": 1,
+    "original_weight_B_over_A_upper": "140973959/339364608",
+    "original_eta_strictly_greater_than": "1/2",
+    "original_core_is_bad": true,
+    "four_B_strictly_greater_than_A": true,
+    "original_mu_conditional_mean_lower": "198390649/480338567",
+    "actual_three_factor_cycle": [
+      [
+        296337,
+        703663,
+        [
+          98779
+        ]
+      ],
+      [
+        296301,
+        703699,
+        [
+          283,
+          349
+        ]
+      ],
+      [
+        296511,
+        703489,
+        [
+          98837
+        ]
+      ],
+      [
+        299697,
+        700303,
+        [
+          283,
+          353
+        ]
+      ]
+    ],
+    "original_chi_activity_not_assumed": true,
+    "no_asymptotic_counterexample_claimed": true
+  },
+  "entropy": {
+    "exact_nonreversible_flow_cases": 5,
+    "irrational_original_weights_handled_in_analytic_proof": true,
+    "records": [
+      {
+        "epsilon": "1/2",
+        "activity": "121/578",
+        "minimum_cycle_flux_ratio": "104/87"
+      },
+      {
+        "epsilon": "1/8",
+        "activity": "341/4624",
+        "minimum_cycle_flux_ratio": "307/69"
+      },
+      {
+        "epsilon": "1/32",
+        "activity": "4523/73984",
+        "minimum_cycle_flux_ratio": "4387/171"
+      },
+      {
+        "epsilon": "1/1024",
+        "activity": "4460835/75759616",
+        "minimum_cycle_flux_ratio": "4456483/4387"
+      },
+      {
+        "epsilon": "1/16384",
+        "activity": "1140920355/19394461696",
+        "minimum_cycle_flux_ratio": "1140850723/69667"
+      }
+    ],
+    "divergence_from_fixed_j_and_flux_ratio": true
+  },
+  "hastings": {
+    "exact_original_form_Metropolis_and_geometric_cases": 20,
+    "profile_weights_are_diagnostic_rationals": true
+  },
+  "global_failure": {
+    "exact_nonuniform_global_failure_bound_cases": 4
+  },
+  "arithmetic_success_input_proved": false,
+  "Goldbach_proved": false
+}

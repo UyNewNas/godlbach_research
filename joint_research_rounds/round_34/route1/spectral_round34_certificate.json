@@ -1,0 +1,47 @@
+{
+  "status": "PASS",
+  "scope": "exact finite diagnostics only; analytic proofs and source gates remain separate",
+  "bindings": {
+    "main": {
+      "relative_path": "route1/spectral_round34.md",
+      "sha256": "91438c7afaee7c57f679d91b45b6b5c122d54c1da2c29c573b358b5068f90db9"
+    },
+    "round33": {
+      "relative_path": "prior_round33/route1/spectral_round33.md",
+      "sha256": "dde5240102efe82653b765d27989897d21a770a5cab195ac69501d5c16a707c4"
+    },
+    "round32": {
+      "relative_path": "prior_round33/prior_round32/route1/spectral_round32.md",
+      "sha256": "1d805ebb3f7a914e87b3f85c5da6dde0353c0c44cc34d70deb0738729b85c9bd"
+    },
+    "round30": {
+      "relative_path": "prior_round33/prior_round32/prior_round31/prior_round30/route1/spectral_round30.md",
+      "sha256": "b1b519a8f6c85531778a9dc477e176f1d3ae0c580ec5c7c3f271e61cdfbe3d5d"
+    }
+  },
+  "prime_square_gaussian_rational_fourth_cases": 40,
+  "combined_d_square_prime_fourth_cases": 8,
+  "centered_row_variance": {
+    "cases": 16,
+    "largest_group_rows": 130,
+    "weights": "exact positive rational majorants; m is a complete initial interval"
+  },
+  "original_Z_low_mode_affine_H1_cases": 20,
+  "exact_exponents": {
+    "hi_square_beta": "49/200",
+    "hi_rows": "6/25",
+    "new_bad_output": "159/100",
+    "identity_part": "763/480",
+    "all_original_bad_rows": "19/40",
+    "all_bad_absolute_price_still_fails": "73/40"
+  },
+  "not_certified": [
+    "Goldbach",
+    "full historical SOURCE",
+    "unbounded nu weights",
+    "infinite Schwartz tail by enumeration",
+    "remaining middle-square bad outputs",
+    "upstream F squared cost",
+    "prime-power and other delta sources"
+  ]
+}
