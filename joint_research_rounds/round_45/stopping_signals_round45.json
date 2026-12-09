@@ -1,0 +1,61 @@
+{
+  "round": 45,
+  "status": "NOT_PROVED",
+  "parent": "c35c6e23a27dd0cb7e25fd23d559981c6c6745cf",
+  "resource_priority": {
+    "spectral": 60,
+    "ratios": 40,
+    "meaning": "research emphasis; not measured compute"
+  },
+  "subrounds": [
+    {
+      "id": "45.1",
+      "route": "spectrum",
+      "results": [
+        "long K zero determinant physical counting fourth arbitrary logarithmic saving",
+        "complete smooth canonical zero determinant paid using complementary R44.1 short block",
+        "exact rational-frequency additive energy with logarithmic losses, actual signed coefficient retained"
+      ],
+      "scope": "complete separable fixed R32/R40 windows, recovered R42 weight, original full-row Q recovery; historical source binding OPEN",
+      "open": [
+        "actual nonzero delta good-row output",
+        "remaining bad-row far delta",
+        "historical full SOURCE and all original conditional inputs"
+      ],
+      "stop": "retain R44 stop; complete smooth zero block paid, do not repeat short/long optimization; no transfer to unknown nonseparable masks",
+      "restart": "actual remaining signed nonzero determinant physical estimates or historical same-source mapping with remaining consumers"
+    },
+    {
+      "id": "45.2",
+      "route": "Ratios",
+      "results": [
+        "Friedlander-Iwaniec asymptotic sieve original Type I/II admission failed"
+      ],
+      "new_paid_original_ABS_obligations": 0,
+      "open": [
+        "actual fixed-N B coverage or original ABS",
+        "matching T4^sep/V^- and actual conditional parity",
+        "signed fiber energy"
+      ],
+      "stop": "retain R42–44 stop; no further first moments/truncations/necessary conditions as payment; stop current invocation",
+      "restart": "unchanged true fixed-N original weighted arithmetic supply paying ABS or original deficit/correlation"
+    }
+  ],
+  "frozen": [
+    {
+      "id": "37.3",
+      "route": "conductor"
+    },
+    {
+      "id": "37.4",
+      "route": "P5/P7"
+    },
+    {
+      "id": "37.5",
+      "route": "quaternion/actual prime graph"
+    }
+  ],
+  "frozen_restart_file": "../round_37/stopping_signals_round37_3_5.json",
+  "verification": "Finite spectral integer diagnostics executed; Ratios admission audit only. No Lean, independent review or global proof.",
+  "old_rounds_37_50": "cancelled history not inherited"
+}

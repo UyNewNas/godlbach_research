@@ -1,0 +1,11 @@
+{
+  "status": "PASS_FINITE_DIAGNOSTICS_ONLY",
+  "lcm_kernel_cases": 2401,
+  "farey_energy_cases": 19,
+  "primitive_residue_cases": 20688,
+  "divisor_power_cases": 121,
+  "minimum_long_mobius_length_exponent": "1/200",
+  "minimum_denominator_exponent": "349/1000",
+  "long_fourth": "arbitrary logarithmic saving",
+  "note": "finite combinatorial diagnostics; not an independent verification of analytic inherited inputs"
+}
