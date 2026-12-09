@@ -1,0 +1,7 @@
+{
+  "status": "PASS_FINITE_DIAGNOSTICS_ONLY",
+  "weighted_local_residue_cases": 11880,
+  "mod3_forced_core_cases": 370,
+  "beta_integral_cases": 101,
+  "note": "rational local-factor stand-ins only; not an asymptotic prime-pair estimate"
+}

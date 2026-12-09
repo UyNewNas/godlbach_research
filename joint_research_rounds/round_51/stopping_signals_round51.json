@@ -1,0 +1,58 @@
+{
+  "round": 51,
+  "status": "NOT_PROVED",
+  "parent": "5919c18a622ca62d9f8a2ca7ddad578b46bcd621",
+  "resource_priority": {
+    "spectral": 60,
+    "ratios": 40,
+    "meaning": "research emphasis; not measured compute"
+  },
+  "subrounds": [
+    {
+      "id": "51.1",
+      "route": "spectrum",
+      "results": [
+        "full common frequency multiplier Poisson cancellation for primitive frequency ratios max(u,|v|)<=U; counting fourth X^(-11/20)U^6 log^5 X",
+        "U=X^(9/100) actual nonzero physical fourth X^(-1/100+eps), including a natural-frequency subdomain without Mobius length or delta cutoff; original Q correction paid"
+      ],
+      "scope": "fixed canonical full smooth multiplier source, R42 recovered weight, original full-row Q; historical binding OPEN; arbitrary h/r masks do not preserve the Poisson step",
+      "open": [
+        "general natural frequency primitive ratios, remaining actual signed nonzero source",
+        "historical SOURCE and original external conditions"
+      ],
+      "stop": "retain R45–50; no repeat paid zero, effective length, small delta, low frequency or common multiplier cutoff optimization; no extrapolation to arbitrary masks",
+      "restart": "actual remaining signed nonzero physical estimates or verified historical mapping with remaining consumers"
+    },
+    {
+      "id": "51.2",
+      "route": "Ratios",
+      "results": [
+        "exact original common-core Beta integral multiplicative weight; local coupling and direct weighted sieve admission audit; no matched constant"
+      ],
+      "new_paid_original_ABS_obligations": 0,
+      "open": [
+        "original ABS, true B coverage, T4^sep/V^-",
+        "signed fiber energy"
+      ],
+      "stop": "retain R42–50; no new necessary conditions or substitute targets as payment; stop direct use of correct-order weighted upper sieve as a matching constant",
+      "restart": "unchanged original fixed-N weighted arithmetic supply paying ABS or original deficit/correlation"
+    }
+  ],
+  "frozen": [
+    {
+      "id": "37.3",
+      "route": "conductor"
+    },
+    {
+      "id": "37.4",
+      "route": "P5/P7"
+    },
+    {
+      "id": "37.5",
+      "route": "quaternion/actual prime graph"
+    }
+  ],
+  "frozen_restart_file": "../round_37/stopping_signals_round37_3_5.json",
+  "verification": "Executed finite diagnostics on both routes; no Lean, independent review or global proof.",
+  "old_rounds_37_50": "cancelled history not inherited"
+}

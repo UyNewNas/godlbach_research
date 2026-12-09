@@ -1,0 +1,31 @@
+{
+  "round": 51,
+  "status": "NOT_PROVED",
+  "subrounds": [
+    {
+      "id": "51.1",
+      "route": "spectrum",
+      "report": "route1/spectral_round51_1.md"
+    },
+    {
+      "id": "51.2",
+      "route": "Ratios",
+      "report": "route2/ratios_round51_2.md"
+    }
+  ],
+  "frozen": [
+    {
+      "id": "37.3",
+      "route": "conductor"
+    },
+    {
+      "id": "37.4",
+      "route": "P5/P7"
+    },
+    {
+      "id": "37.5",
+      "route": "quaternion/actual prime graph"
+    }
+  ],
+  "restart_file": "../round_37/stopping_signals_round37_3_5.json"
+}

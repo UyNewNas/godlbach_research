@@ -1,0 +1,19 @@
+{
+  "status": "PASS_FINITE_DIAGNOSTICS_ONLY",
+  "frequency_ratio_decompositions": 2604,
+  "matching_equivalences": 1352948,
+  "nonzero_matching_cases": 65868,
+  "double_primitive_nonzero_cases": 26504,
+  "residue_permutations": 2904,
+  "row_progression_cases": 1920,
+  "harmonic_direction_cases": 100,
+  "exponents_units_1000": {
+    "U": 90,
+    "point": -120,
+    "total": 1115,
+    "row": 465,
+    "l2": 230,
+    "fourth": -10
+  },
+  "note": "finite integer structure and harmonic direction counting (floating tolerance only in auxiliary harmonic count); no independent analytic verification"
+}
