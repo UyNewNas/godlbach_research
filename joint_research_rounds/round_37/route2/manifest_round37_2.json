@@ -1,0 +1,30 @@
+{
+  "round": 37,
+  "subround": "37.2",
+  "route": "Ratios",
+  "status": "NOT_PROVED",
+  "base_commit": "184f770de0a8ccdd06107a03e376386fde692468",
+  "scope": "File identity only",
+  "files": [
+    {
+      "path": "ratios_round37_2.md",
+      "bytes": 16382,
+      "sha256": "221f2aaa97245c446e7f48087232de5dc60527331eb08bab392088ff7b886369"
+    },
+    {
+      "path": "check.py",
+      "bytes": 2847,
+      "sha256": "66cd951c4137f2f1a9746650134124b5e7726eebf326a4fcca7f98370452e991"
+    },
+    {
+      "path": "verification.json",
+      "bytes": 221,
+      "sha256": "94c24636f15c92dc337e955acb5fba817732685a21590ece122c16827dba8db9"
+    },
+    {
+      "path": "stopping_signals_round37_2.json",
+      "bytes": 1634,
+      "sha256": "f9d7156c657b63dfeedc1e2809f074a6a6a1a241adc8b1fe1702c0ac36034e80"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "bv_margin": "1/48",
+  "divisor_convolution_cases": 500,
+  "local_factor_cases": 24,
+  "marked_reflection_cases": 32,
+  "pair_band_cases": 345,
+  "status": "PASS_FINITE_IDENTITIES_ONLY",
+  "tail_log_margin": "1/10"
+}

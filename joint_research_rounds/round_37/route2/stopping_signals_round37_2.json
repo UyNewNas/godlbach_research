@@ -1,0 +1,45 @@
+{
+  "round": 37,
+  "subround": "37.2",
+  "route": "Ratios",
+  "status": "NOT_PROVED",
+  "mathematical_base": "a4407a905d99e0fbe879884d508bdd286625e6c9",
+  "nodes": [
+    {
+      "id": "R37.2-T0",
+      "state": "MAIN_TERM_PROVED_WITH_R29_NORMALIZATION",
+      "scope": "full reference domain 1<D<=N^(2/3)",
+      "stop": "no repeated reference main term calculation; stronger 1/t rate not supplied"
+    },
+    {
+      "id": "R37.2-MARK",
+      "state": "PROVED_UNCONDITIONAL_CLASSICAL_BV",
+      "scope": "actual marked prime-factor log mass for 0<=a<=a_*<3/8",
+      "stop": "current absolute tail + ordinary BV budget loses strict overlap at a>=3/8",
+      "reopen": "improve true convolution tail or admissible modulus supply"
+    },
+    {
+      "id": "R37.2-T1",
+      "state": "MAIN_TERM_WITH_FROZEN_UPSTREAM",
+      "scope": "D=N^gamma, 5/8+fixed epsilon<=gamma<=2/3",
+      "next": "smaller core cuts remain open"
+    },
+    {
+      "id": "R37.2-THIN-CORE",
+      "state": "PAID_ORIGINAL_BAD_LABELS",
+      "scope": "single or fixed finite union of vanishing log-width intervals",
+      "stop": "no extrapolation to arbitrary unknown core sets"
+    },
+    {
+      "id": "R37.2-T4",
+      "state": "OPEN",
+      "next": "upper T4<=2gamma Z_N+o(Z_N) on original large-core complete domain; or weaker direct V^- / ABS; full signed fiber energy remains open"
+    },
+    {
+      "id": "R37.2-GLOBAL",
+      "state": "OPEN",
+      "next": "prove fixed-even-N prime pair positivity and finite threshold; no claim complete"
+    }
+  ],
+  "verification": "Finite identities executed, self-audit only; no Lean or independent reviewer."
+}

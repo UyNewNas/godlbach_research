@@ -3715,7 +3715,7 @@
       "status": "NOT_PROVED",
       "parent_round": 36,
       "parent_directory": "prior_round36",
-      "new_file_count": 5,
+      "new_file_count": 11,
       "files": [
         {
           "within_round_path": "Goldbach_Round37_20261209.md",
@@ -3746,6 +3746,42 @@
           "archive_path": "joint_research_rounds/round_37/manifest_round37.json",
           "bytes": 803,
           "sha256": "3a49dfbd4f9002a0a9a06ef3d212e0a5c8dd403ef0a90ffab8afe5b43640b0aa"
+        },
+        {
+          "within_round_path": "route2/ratios_round37_2.md",
+          "archive_path": "joint_research_rounds/round_37/route2/ratios_round37_2.md",
+          "bytes": 16382,
+          "sha256": "221f2aaa97245c446e7f48087232de5dc60527331eb08bab392088ff7b886369"
+        },
+        {
+          "within_round_path": "route2/check.py",
+          "archive_path": "joint_research_rounds/round_37/route2/check.py",
+          "bytes": 2847,
+          "sha256": "66cd951c4137f2f1a9746650134124b5e7726eebf326a4fcca7f98370452e991"
+        },
+        {
+          "within_round_path": "route2/verification.json",
+          "archive_path": "joint_research_rounds/round_37/route2/verification.json",
+          "bytes": 221,
+          "sha256": "94c24636f15c92dc337e955acb5fba817732685a21590ece122c16827dba8db9"
+        },
+        {
+          "within_round_path": "route2/stopping_signals_round37_2.json",
+          "archive_path": "joint_research_rounds/round_37/route2/stopping_signals_round37_2.json",
+          "bytes": 1634,
+          "sha256": "f9d7156c657b63dfeedc1e2809f074a6a6a1a241adc8b1fe1702c0ac36034e80"
+        },
+        {
+          "within_round_path": "route2/manifest_round37_2.json",
+          "archive_path": "joint_research_rounds/round_37/route2/manifest_round37_2.json",
+          "bytes": 813,
+          "sha256": "8bf6ab74e5e304c6c454e4ddfe40863a89e00d33ded6a72fb250ab8e8c3d0407"
+        },
+        {
+          "within_round_path": "SUBROUNDS.json",
+          "archive_path": "joint_research_rounds/round_37/SUBROUNDS.json",
+          "bytes": 591,
+          "sha256": "a50aac85db5daa2c2b74cc2e51b4a23296e1d227be0cc6a3bd64f46914ccd54c"
         }
       ]
     }

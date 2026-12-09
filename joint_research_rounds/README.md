@@ -6,7 +6,7 @@
 
 ## 最新归档
 
-当前可恢复的联合轮次为 **24—37**。最新报告：[新第 37 轮（仅谱线）](round_37/Goldbach_Round37_20261209.md)，[停止信号](round_37/stopping_signals_round37.json)。应用户要求，旧 37–50 轮已取消，分支回滚至 R36 后重新研究。新 R37 的有限检查：python3 joint_research_rounds/round_37/check.py。其他路线冻结在 R36。
+当前可恢复的联合轮次为 **24—37**。第 37 轮按用户要求分子轮次：[37.1 谱线（原稿不变）](round_37/Goldbach_Round37_20261209.md) · [37.2 Ratios](round_37/route2/ratios_round37_2.md) · [子轮次清单](round_37/SUBROUNDS.json)。最新 37.2：[停止信号](round_37/route2/stopping_signals_round37_2.json)，有限复现命令 `python3 joint_research_rounds/round_37/route2/check.py`。旧 37–50 轮已取消，不继承。导子、P5/P7、四元数仍冻结在 R36。
 
 ## 编号与旧分支的关系
 

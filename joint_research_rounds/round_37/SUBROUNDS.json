@@ -1,0 +1,22 @@
+{
+  "round": 37,
+  "status": "NOT_PROVED",
+  "subrounds": [
+    {
+      "id": "37.1",
+      "route": "spectrum",
+      "report": "Goldbach_Round37_20261209.md",
+      "manifest": "manifest_round37.json",
+      "commit": "184f770de0a8ccdd06107a03e376386fde692468",
+      "status": "frozen unchanged"
+    },
+    {
+      "id": "37.2",
+      "route": "Ratios",
+      "report": "route2/ratios_round37_2.md",
+      "manifest": "route2/manifest_round37_2.json",
+      "status": "partial mathematical result; T4 open"
+    }
+  ],
+  "other_routes": "Frozen at R36; canceled R37–50 not inherited."
+}
