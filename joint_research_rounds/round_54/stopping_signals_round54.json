@@ -1,0 +1,59 @@
+{
+  "round": 54,
+  "status": "NOT_PROVED",
+  "parent": "aab8cd47ad02ce02ec2fe3d21c36ee125ced6bca",
+  "resource_priority": {
+    "spectral": 60,
+    "ratios": 40,
+    "meaning": "research emphasis; not measured compute"
+  },
+  "subrounds": [
+    {
+      "id": "54.1",
+      "route": "spectrum",
+      "results": [
+        "full canonical multiplicative-character Jacobi decomposition; degenerate union plus p|N exceptional sector counting fourth O_eps(X^(-1/5+eps))",
+        "overlaps earlier P4 and p|N payments; not an atom-disjoint subtraction; generic three-nonprincipal sector open"
+      ],
+      "scope": "complete R41 physical unprojected canonical source with R42 weight; original full Q correction separate, no arbitrary masks; historical binding OPEN",
+      "open": [
+        "general natural frequency short-content and signed nonzero source",
+        "historical SOURCE and original external conditions"
+      ],
+      "stop": "retain R45–53; no repeat of paid special domains or degenerate character sectors; no extrapolation to masked sources",
+      "restart": "actual remaining signed nonzero physical estimates or verified historical mapping with remaining consumers"
+    },
+    {
+      "id": "54.2",
+      "route": "Ratios",
+      "results": [
+        "uniform weighted rough Mobius reference mean O(log^(-4/5) N) on typical dyadic cofactor blocks",
+        "original R53 extracted mean term paid in bounded signed-energy representation; actual centered correlation OPEN"
+      ],
+      "new_paid_original_ABS_obligations": 0,
+      "open": [
+        "original ABS, true B coverage, T4^sep/V^-",
+        "signed fiber energy"
+      ],
+      "stop": "retain R42–53; no substitute targets; no repeat of reference mean or uncentered Katai; actual centered arithmetic variance still needed",
+      "restart": "unchanged original fixed-N weighted arithmetic supply paying ABS or original deficit/correlation"
+    }
+  ],
+  "frozen": [
+    {
+      "id": "37.3",
+      "route": "conductor"
+    },
+    {
+      "id": "37.4",
+      "route": "P5/P7"
+    },
+    {
+      "id": "37.5",
+      "route": "quaternion/actual prime graph"
+    }
+  ],
+  "frozen_restart_file": "../round_37/stopping_signals_round37_3_5.json",
+  "verification": "Finite diagnostics on both routes; no Lean or independent review.",
+  "old_rounds_37_50": "cancelled history not inherited"
+}

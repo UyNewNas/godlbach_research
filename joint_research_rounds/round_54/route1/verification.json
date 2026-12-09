@@ -1,0 +1,8 @@
+{
+  "status": "PASS_FINITE_DIAGNOSTICS_ONLY",
+  "jacobi_pairs": 1360,
+  "gauss_product_cases": 1110,
+  "full_convolution_cases": 1056,
+  "degenerate_sector_cases": 1056,
+  "note": "Exact finite-field character algebra in auxiliary prime fields, not estimates for complex character sums or asymptotic verification."
+}
