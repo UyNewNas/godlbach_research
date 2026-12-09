@@ -1,0 +1,14 @@
+{
+  "status": "PASS_FINITE_DIAGNOSTICS_ONLY",
+  "linear_label_cases": 9072,
+  "nonzero_matching_integer_solutions": 61348,
+  "double_primitive_solution_cases": 24070,
+  "row_progression_cases": 790,
+  "exponent_grid_cases": 4356,
+  "budget": {
+    "pointwise": "X^(-3/10) R1 R2 / log X",
+    "counting_L2_squared": "X^(-3/5) (R1 R2)^2 log X",
+    "counting_fourth": "X^(-6/5) (R1 R2)^4 / log X"
+  },
+  "note": "exact integer counting diagnostics, no independent verification of analytic inherited estimates"
+}

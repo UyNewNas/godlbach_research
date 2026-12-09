@@ -1,0 +1,9 @@
+{
+  "status": "PASS_FINITE_DIAGNOSTICS_ONLY",
+  "actual_reflection_endpoints": 1212,
+  "actual_core_edges": 309,
+  "original_ordered_four_distinct_pairs": 1576,
+  "gcd_reindexed_pairs": 1576,
+  "integer_weight_total": "161038",
+  "note": "finite y=3, core cap rounded, short-role separation r'/r>2 and integer surrogate weights; only exact reindex and difference checks, not asymptotic ABS"
+}

@@ -1,0 +1,59 @@
+{
+  "round": 50,
+  "status": "NOT_PROVED",
+  "parent": "de1c353513fe84aa1055616b70571fd10f685b66",
+  "resource_priority": {
+    "spectral": 60,
+    "ratios": 40,
+    "meaning": "research emphasis; not measured compute"
+  },
+  "subrounds": [
+    {
+      "id": "50.1",
+      "route": "spectrum",
+      "results": [
+        "original nonzero anisotropic frequency box R1,R2<=Lf, counting fourth O(X^(-6/5)(R1R2)^4/log X) before projection",
+        "R1R2<=X^(3/10) actual full-row subsource paid, no effective length or determinant cutoff; original Q adds O(X^-1/5)",
+        "example |h1|=1, |h2|<=X^.3, natural delta upper scale X^.325"
+      ],
+      "scope": "fixed canonical smooth windows, R42 recovered weight, original full-row Q; historical binding OPEN",
+      "open": [
+        "remaining natural-frequency and signed nonzero source",
+        "historical SOURCE and original external conditions"
+      ],
+      "stop": "retain R45–49; no repeat paid zero/effective length/log determinant or anisotropic box cutoff optimization; no extrapolation to natural-frequency source",
+      "restart": "actual remaining signed nonzero physical estimates or verified historical same-source mapping with remaining consumers"
+    },
+    {
+      "id": "50.2",
+      "route": "Ratios",
+      "results": [
+        "exact gcd/difference reindex of original four-distinct source; uniform dual Titchmarsh and all-residue variance admission failed to pay actual two reflected E2 quotients"
+      ],
+      "new_paid_original_ABS_obligations": 0,
+      "open": [
+        "original ABS, true B coverage, T4^sep/V^-",
+        "signed fiber energy"
+      ],
+      "stop": "retain R42–49; no new necessary conditions or substitute targets as payment; stop direct first-order divisor or all-residue variance transfer",
+      "restart": "unchanged original fixed-N weighted arithmetic supply paying ABS or original deficit/correlation"
+    }
+  ],
+  "frozen": [
+    {
+      "id": "37.3",
+      "route": "conductor"
+    },
+    {
+      "id": "37.4",
+      "route": "P5/P7"
+    },
+    {
+      "id": "37.5",
+      "route": "quaternion/actual prime graph"
+    }
+  ],
+  "frozen_restart_file": "../round_37/stopping_signals_round37_3_5.json",
+  "verification": "Executed finite diagnostics on both routes; no Lean, independent review or global proof.",
+  "old_rounds_37_50": "cancelled history not inherited"
+}
