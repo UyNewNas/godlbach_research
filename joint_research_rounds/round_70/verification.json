@@ -1,0 +1,5 @@
+{
+  "status": "PASS_FINITE_COMMON_CONVOLUTION_IDENTITY_ONLY",
+  "cases": 240,
+  "limitations": "No arithmetic asymptotic or actual prime correlation verified."
+}
