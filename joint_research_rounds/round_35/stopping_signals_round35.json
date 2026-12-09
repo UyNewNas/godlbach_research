@@ -1,0 +1,104 @@
+{
+  "schema_version": 1,
+  "round": 35,
+  "status": "NOT_PROVED",
+  "target": "For every even integer N>=4, there are primes p,q with p+q=N.",
+  "semantics": {
+    "local_status": "Manuscript derivation plus separate-agent review, not formal kernel certification.",
+    "stop": "Pause this particular estimate or transplant at the stated input/parameter boundary.",
+    "restart": "Requires a new verifiable input, not only a renamed equivalent target.",
+    "no_background_promise": true
+  },
+  "routes": [
+    {
+      "id": "S35",
+      "name": "spectral",
+      "local_result": "Original high-square bad-tail cutoff 49/200 -> 41/200 at cost exponent 159/100, within the frozen canonical/ND/weight/source interfaces.",
+      "status": "LOCAL_INCREMENT_REVIEWED",
+      "stopped_method": "Unconditional 8/8/4 moments plus absolute low-mode price",
+      "signal": "beta<=1/5 gives price exponent 2-2beta>=8/5; no strict saving.",
+      "remaining": "Original square labels between X^(1/400) and X^(41/200), historical SOURCE, other original sectors.",
+      "restart": "Actual fixed-p bad-event count X^(1/4-eta) for the needed remainder, or an original inverse-weight joint/signed estimate.",
+      "forbidden_shortcut": "Discarding wrap/principal-character terms, adding square divisibility to actual Mobius atoms, or converting local bad-row count into the count of all bad rows."
+    },
+    {
+      "id": "S35_HM12",
+      "name": "spectral conditional high moments",
+      "status": "CONDITIONAL_ONLY",
+      "local_result": "Under the explicit HM12 supplier, cutoff 3/50 at the same 159/100 price.",
+      "signal": "Supplier proof closure not independently built/verified in this project round.",
+      "restart": "Verify the exact Dirichlet-GRH/high-moment supplier and its hypotheses; retain all other open sectors.",
+      "forbidden_shortcut": "Treating a GRH announcement or weighted moment theorem for special weights as an automatic actual Mobius/prime correlation estimate."
+    },
+    {
+      "id": "C35",
+      "name": "conductor",
+      "status": "LOCAL_INCREMENT_REVIEWED",
+      "local_result": "D+shared-prime O contribution at most x^(1.295+epsilon), with h-independent coefficients, unit branch and full endpoints.",
+      "absorption_condition": "2*omega+eta+epsilon < 31/200",
+      "signal": "Four-distinct F sector still has crude exponent 1.58; target worst exponent 1.45-2*omega-eta.",
+      "restart": "A one-sided bound for the original four-distinct endpoint sector with actual recombination cost paid.",
+      "forbidden_shortcut": "Calling the signed O/F sectors nonnegative energies, erasing endpoints, or extending to arbitrary h-dependent coefficients."
+    },
+    {
+      "id": "C35_TRIP",
+      "name": "tensor compressed sensing transplant",
+      "status": "METHOD_OBSTRUCTION_PROVED",
+      "signal": "For a fixed modulus, unrestricted column count exceeds the short-band measurement dimension, giving a nonzero rank-one kernel.",
+      "restart": "A suitable one-sided bound, actual fixed direction, justified column restriction, or stacked-modulus measurement with all costs.",
+      "forbidden_shortcut": "Importing random two-sided RIP for the full original rank-one class."
+    },
+    {
+      "id": "R35",
+      "name": "Ratios and reflected-prime supply",
+      "status": "SELECTION_COST_CHARACTERIZED_NO_ARITHMETIC_PAYMENT",
+      "local_result": "Exact bad-set selection inequality, decomposition-price bound and regular-Hadamard obstruction; positive finite threshold model.",
+      "signal": "Product-test errors and row/column averages do not control a correlated bad-set selector for free.",
+      "restart": "Original-selector decomposition with its cost and residual controlled, or direct weighted reflected-prime asymptotics.",
+      "remaining": "Actual ABS=o(Z_N/ell^2) not established.",
+      "forbidden_shortcut": "Calling diagnostic matrices original prime samples or assuming the actual selector has worst-case complexity."
+    },
+    {
+      "id": "R35_DIST",
+      "name": "distribution-theorem admission",
+      "status": "HYPOTHESES_NOT_SUPPLIED",
+      "signal": "Read 5/8 theorem is fixed-residue; read moving-residue level is 153/256 with full weight restrictions and insufficient reach to 2/3.",
+      "restart": "A suitable uniform moving-residue theorem and a complete proof that the original selected modulus weights satisfy its class.",
+      "forbidden_shortcut": "Using a=N in a fixed-a estimate or identifying many prime factors with well-factorability."
+    },
+    {
+      "id": "P35",
+      "name": "P5/P7 return graph",
+      "status": "LOCAL_P5_GAP_CLOSED",
+      "local_result": "P5 D exponent .90005 -> .89945 versus threshold .89985; common-activation exclusion for all specified centers with a prime factor P>H.",
+      "signal": "Return-degree upper bounds and exclusions allow zero weighted mass; other center classes remain.",
+      "restart": "Positive original weighted return mass, singleton intersection control and coverage of the remaining center cases.",
+      "forbidden_shortcut": "Converting a degree upper bound or a large-prime-center result into a statement for all even integers."
+    },
+    {
+      "id": "Q35",
+      "name": "quaternion graph comparison",
+      "status": "DETERMINISTIC_INTERFACE_PROVED_ARITHMETIC_OPEN",
+      "local_result": "delta+sqrt(R)<=epsilon*rho*lambda0 implies relative Loewner comparison; sparse auxiliary projective graphs pass this gate.",
+      "signal": "Actual prime graph delta, common-neighbor R and uniform candidate lambda0 are not controlled.",
+      "restart": "Original-star and two-reflected-prime codegree estimates at the displayed scales, with candidate spectral gap.",
+      "forbidden_shortcut": "Deleting vertices isolated by actual prime thinning, assigning density from heuristics, or substituting auxiliary projective graphs for the original support."
+    },
+    {
+      "id": "Q35_MSS",
+      "name": "interlacing-polynomial transplant",
+      "status": "SELECTION_MISMATCH",
+      "signal": "Existence of a good signing/2-lift does not choose the fixed-N prime support.",
+      "restart": "An admissible original-support selection family, interlacing and root control that actually reaches the required support and preserves all-N quantifiers."
+    }
+  ],
+  "global_stop_signal": "No route currently closes a fixed-N positive prime-pair lower bound and an effective threshold with finite coverage. Do not label the round PROVED.",
+  "next_round_priority": [
+    "Original intermediate-square bad events or inverse-weight joint moments.",
+    "Original four-distinct conductor sector with signed upper bound.",
+    "P5 original weighted positive mass after the local exclusion is closed.",
+    "Actual Ratios selector-adapted reflected-prime supply.",
+    "Quaternion original degree/codegree estimates before further auxiliary graph optimization."
+  ]
+}
+

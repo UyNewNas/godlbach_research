@@ -1,0 +1,161 @@
+{
+  "schema_version": 1,
+  "round": 35,
+  "date": "2026-12-09",
+  "timezone": "Asia/Shanghai",
+  "status": "NOT_PROVED",
+  "scope": "Primary-source and project-history refresh; source reading is not theorem verification. No external Lean build was run.",
+  "project": {
+    "repository": "UyNewNas/godlbach_research",
+    "branch": "research/joint-rounds-20261209",
+    "base_commit": "ec256c41eb9e0136901d3029aa2e7b66d47bccbe",
+    "base_tree": "a6ab240af9e42841982a480fafb6d5a8ac444753",
+    "previous_joint_round": 34,
+    "prior_rounds_unchanged": true
+  },
+  "sources": [
+    {
+      "id": "openai_math_refresh",
+      "urls": [
+        "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/README.md",
+        "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/CONTENTS.md",
+        "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/history.md"
+      ],
+      "commit": "231fff3d84657fd4e36282e32c099d048bbe6b68",
+      "blobs": {
+        "README": "4b7858421d783b3dcb43c37a180c09949526ffe9",
+        "CONTENTS": "4437c312534cbac5a213f2025c677db21a009a77",
+        "history": "dd08e5ea6d80eeb57df1906b93d2f94e20286370"
+      },
+      "read_scope": "Root read README, contents and history; targeted mechanism/directory scan. Not a full manuscript or formal-artifact audit.",
+      "finding": "Frozen metadata unchanged from the prior-round snapshot. Catalogue totals are repository self-reports, not verified mathematical results.",
+      "arithmetic_admission": "NONE"
+    },
+    {
+      "id": "tensor_2109",
+      "url": "https://arxiv.org/pdf/2109.10454",
+      "version": "v1, 2021-09-21",
+      "read_scope": "Root read Definitions 1/2 and Theorem 1 input structure in the 27-page PDF, including random SORS construction.",
+      "required_inputs": "Uniform two-sided TRIP/RIP on a rank class; structured random measurement ensemble and sample/RIP conditions.",
+      "mapping": "Single-modulus original endpoint measurement has a rank-one kernel because the unrestricted column count exceeds the band dimension.",
+      "admission": "INPUT_AUDIT_ONLY; our rank-nullity obstruction is proved in conductor_round35.md"
+    },
+    {
+      "id": "tensor_2502",
+      "url": "https://arxiv.org/html/2502.02843v3",
+      "version": "v3, 2026-09-29",
+      "read_scope": "Root read current version notes, Definitions 2.1/2.2, Theorems 5/8 input assumptions.",
+      "correction": "Current version record explicitly says Theorem 8 was corrected. Older v1 was also encountered, but latest v3 governs this audit.",
+      "required_inputs": "Independent random matrices with iid mean-zero unit-variance sub-Gaussian entries plus sample/rank conditions; trimming is not an automatic arithmetic construction.",
+      "admission": "No corrected theorem constant or random-isometry conclusion is imported. Only assumptions are compared."
+    },
+    {
+      "id": "hbl",
+      "url": "https://arxiv.org/html/1307.8442v1",
+      "version": "v1",
+      "read_scope": "Spectral agent read definitions, Theorem 1.1 and relevant lemmas; root opened source and checked the identity-map specialization.",
+      "finding": "Identity maps on the character group with exponents summing to one give normalized Holder with constant one. New power savings come from actual arithmetic moments.",
+      "admission": "Mechanism inspiration; the R35 Holder application has a self-contained proof."
+    },
+    {
+      "id": "szabo_hm",
+      "url": "https://arxiv.org/pdf/2303.14561",
+      "version": "actual response v1",
+      "read_scope": "Spectral author and independent Ratios reviewer separately read Theorem 3, PDF p.3; root opened the original PDF and checked the conditional input mapping.",
+      "required_inputs": "Relevant Dirichlet GRH; primitive nonprincipal character family; interval-length range.",
+      "mapping": "For prime modulus, nonprincipal characters are primitive. Used only for unweighted initial intervals and Abel-summed positive h majorants.",
+      "admission": "CONDITIONAL_ONLY; external GRH supplier not independently built/verified in this round"
+    },
+    {
+      "id": "new_hm_2612",
+      "url": "https://arxiv.org/html/2612.04883v1",
+      "version": "v1, 2026-12-03",
+      "read_scope": "Root read Theorem 1.1 and Proposition 1.8; spectral agent also traced its earlier source.",
+      "required_inputs": "GRH and quantitative multiplicative proximity condition; arbitrary multiplicative weights are explicitly not allowed.",
+      "mapping": "Only f=1 is used, with the earlier Szabo theorem as a direct source.",
+      "admission": "Search lead and conditional interface, not an unconditional arithmetic input"
+    },
+    {
+      "id": "pascadi_distribution",
+      "url": "https://arxiv.org/html/2505.00653v2",
+      "version": "v2",
+      "read_scope": "Root and Ratios/parity agents read Definition 1.1 and Theorem 1.3.",
+      "required_inputs": "Fixed residue a with implied constants depending on a; full triply well-factorable modulus weights.",
+      "finding": "The stated fixed-a 5/8 level cannot be inserted uniformly with a=N on its own.",
+      "admission": "STOP_FOR_THIS_STATEMENT; no claim of an impossibility theorem or global-best literature bound"
+    },
+    {
+      "id": "lichtman_distribution",
+      "url": "https://arxiv.org/pdf/2309.08522",
+      "version": "actual response v1, 2023-08-30",
+      "read_scope": "Root and Ratios/parity agents read Theorem 1.7, equation (1.7).",
+      "required_inputs": "Uniform moving residue range as stated, triply well-factorable weights and theta=7/32 in the read version.",
+      "finding": "Usable read-version exponent (5-theta)/8=153/256; gap to 2/3 is 53/768.",
+      "admission": "Conditional applicability audit; original full weights and original bad-set mask are not shown to meet hypotheses"
+    },
+    {
+      "id": "alon_naor",
+      "url": "https://web.math.princeton.edu/~naor/homepage%20files/cutnorm.pdf",
+      "read_scope": "Ratios agent read original author PDF cut-norm and SDP sections; root read original introduction and independently checked the manuscript's finite-norm argument.",
+      "required_inputs": "Given finite matrix; Grothendieck/SDP approximate norm optimization.",
+      "finding": "No arithmetic smallness or low selection-mask decomposition price follows from an optimization algorithm.",
+      "admission": "Cross-domain diagnostic; R35 finite obstruction proved separately"
+    },
+    {
+      "id": "mss",
+      "url": "https://arxiv.org/pdf/1304.4132",
+      "version": "v2, 2014-03-03",
+      "journal_url": "https://annals.math.princeton.edu/2015/182-1/p07",
+      "read_scope": "Root and parity agent read original Theorems 5.3, 5.5 and the signing/2-lift mechanism.",
+      "required_inputs": "An admissible signing family from which a good member may be chosen.",
+      "finding": "Existence of a good signing does not identify the predetermined reflected-prime edge set.",
+      "admission": "INPUT_AUDIT_ONLY; deterministic graph comparison and projective-plane example proved in the R35 manuscript"
+    },
+    {
+      "id": "pascadi_kloosterman_2611",
+      "url": "https://arxiv.org/html/2611.34917v1",
+      "version": "v1, 2026-11-25",
+      "read_scope": "Root read Theorems 1.1/1.2 and relevant unbalanced/multiplier discussion; compared prior-round stop.",
+      "finding": "Previously examined input; no newly verified transfer to the original endpoint all-distinct sector.",
+      "admission": "DEDUPLICATED_NO_NEW_PAYMENT"
+    },
+    {
+      "id": "shoal229",
+      "url": "https://shoal.club/shoal/goldbach-spectral-bridge/pull/229",
+      "read_scope": "Original PR discussion read by spectral agent and reopened by root; initial direct requests failed, later source-ref navigation succeeded.",
+      "merge": "ac7eea7",
+      "reviewed_head": "101e562",
+      "check_head": "6287dbe",
+      "finding": "Maintainer accepted a one-clipped-mean reduction; ClippedBlockLimit(signedLeftRatio hF) remains open.",
+      "admission": "EXTERNAL_REVIEW_RECORD_ONLY; not independently rebuilt"
+    },
+    {
+      "id": "shoal241",
+      "url": "https://shoal.club/shoal/goldbach-spectral-bridge/pull/241",
+      "read_scope": "Original PR discussion and maintainer head/check reconciliation read by spectral agent and root.",
+      "merge": "0146f0f",
+      "check_head": "6651f62",
+      "finding": "FamilyGRH retained; DensityOneLimit(signedLeftRatio hF) remains the open target. The source explicitly does not claim S-3.",
+      "admission": "EXTERNAL_REVIEW_RECORD_ONLY; not original fixed-N hard-window estimate; no local Lean/Comparator run"
+    },
+    {
+      "id": "alpoge_grh",
+      "urls": [
+        "https://alpo.ge/remark.pdf",
+        "https://www.math.uwaterloo.ca/~mrubinst/alpoge_claude_grh/"
+      ],
+      "read_scope": "Root read author's short announcement and technical-guide/index descriptions including stated exposition gaps and external verification claims.",
+      "finding": "An external verification announcement was located; this round did not reproduce its full proof, declaration closure, or kernel verification.",
+      "admission": "NOT_MARKED_AS_PROJECT_VERIFIED; HM12 stays separately dependent"
+    }
+  ],
+  "search_boundary": "Targeted cross-domain and correction/erratum queries were performed. Not finding an erratum is not a proof that none exists. No exhaustive search of all mathematics is claimed.",
+  "proof_boundary": [
+    "No imported theorem is treated as proving Goldbach.",
+    "No finite diagnostic is an asymptotic prime-distribution certificate.",
+    "Fixed-N and fixed-residue quantifiers are kept distinct.",
+    "Conditional HM12 is not counted among unconditional local results.",
+    "Prior sources are linked at the frozen parent commit; prior rounds are not edited."
+  ]
+}
+

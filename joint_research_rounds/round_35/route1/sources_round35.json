@@ -1,0 +1,140 @@
+{
+  "round": 35,
+  "date": "2026-12-09",
+  "timezone": "Asia/Shanghai",
+  "route": "spectral",
+  "status": "LOCAL_UNCONDITIONAL_SECTOR_PROGRESS_GLOBAL_GOLDBACH_NOT_PROVED",
+  "parent_commit": "ec256c41eb9e0136901d3029aa2e7b66d47bccbe",
+  "mathematical_increment": {
+    "unconditional": "Wrapped eighth moments for true d primes and squared ell primes; original >X^(41/200) bad-output sector paid at V_nu^2 X^(159/100+epsilon), improving prior cutoff 49/200.",
+    "conditional": "Only with separate nonprincipal HM12 supplier (Szabo Theorem 3 under Dirichlet GRH), cutoff can be 3/50. Not counted in the manuscript's self-contained unconditional result.",
+    "untouched": [
+      "original F/Q/Z and fixed tau",
+      "actual Mobius tail labels",
+      "ND and near-delta true-prime scope"
+    ],
+    "remaining": [
+      "ell<=X^(41/200) medium bad outputs in unconditional ledger",
+      "historical SOURCE",
+      "V_nu",
+      "other delta",
+      "complete prime-power hard source",
+      "upstream F^2 budget",
+      "fixed-N Goldbach positivity"
+    ]
+  },
+  "primary_sources": [
+    {
+      "id": "Christ2013",
+      "url": "https://arxiv.org/html/1307.8442v1",
+      "title": "The optimal constants in Holder-Brascamp-Lieb inequalities for discrete Abelian groups",
+      "author": "Michael Christ",
+      "version": "arXiv:1307.8442v1 (2013-07-31)",
+      "read": "Definitions 1.1–1.3; Theorem 1.1; Lemma 2.1; Lemma 3.1 and nearby proof",
+      "refs": [
+        "turn948481986view0",
+        "turn211710404view2"
+      ],
+      "admission": "Mechanism and normalization check only; actual 8/8/4 application is ordinary Holder and proved directly",
+      "boundary": "Subgroup/full-constant functions prevent a free p^-eta from the universal inequality"
+    },
+    {
+      "id": "Szabo2023",
+      "url": "https://arxiv.org/pdf/2303.14561",
+      "title": "High moments of theta functions and character sums",
+      "author": "Barnabas Szabo",
+      "version": "arXiv:2303.14561v1; Mathematika 70 (2024), e12242",
+      "doi": "10.1112/mtk.12242",
+      "read": "PDF pages 1–5, especially Theorem 3 at page 3 and proof-mechanism overview Section 2",
+      "refs": [
+        "turn738871733view0",
+        "turn343351626search2"
+      ],
+      "admission": "Conditional supplier only: original primitive-character statement maps to nonprincipal characters because p is prime",
+      "boundary": "Does not apply to arbitrary Mobius/multivariable weights; main unconditional result does not depend on this theorem"
+    },
+    {
+      "id": "DWWZ2026",
+      "url": "https://arxiv.org/html/2612.04883v1",
+      "title": "High moments of character sums and zeta sums with multiplicative weights",
+      "authors": [
+        "Zikang Dong",
+        "Weijia Wang",
+        "Hao Zhang",
+        "Shengbo Zhao"
+      ],
+      "version": "arXiv:2612.04883v1 (2026-12-03)",
+      "read": "Introduction, Theorem 1.1, Proposition 1.8, references to original unweighted theorem",
+      "refs": [
+        "turn948481986view2",
+        "turn211710404view0",
+        "turn406154278view3"
+      ],
+      "admission": "Discovery and negative admissibility check; use only f=1 from original Szabo source",
+      "boundary": "Multiplicative approximation hypothesis is not automatically satisfied by original weights; no arbitrary-weight upgrade"
+    },
+    {
+      "id": "Shoal229",
+      "url": "https://shoal.club/shoal/goldbach-spectral-bridge/pull/229",
+      "read": "Original PR discussion including the reduction description, maintainer conditions and review record",
+      "refs": [
+        "turn343351626view0"
+      ],
+      "admission": "Status/context only; density-one, FamilyGRH, one remaining signed-left mean",
+      "boundary": "No independent build; direct open first failed but click from PR241 succeeded"
+    },
+    {
+      "id": "Shoal241",
+      "url": "https://shoal.club/shoal/goldbach-spectral-bridge/pull/241",
+      "read": "Original PR, maintenance review, public-section fix, judged head 6651f62 and merge 0146f0f",
+      "refs": [
+        "turn406154278view2"
+      ],
+      "admission": "Externally reported formal interface verification only",
+      "boundary": "Still open DensityOneLimit(signedLeftRatio hF); no exact map to our fixed-N hard-masked source; no self-executed Lean check"
+    }
+  ],
+  "inherited_sources": [
+    {
+      "path": "joint_research_rounds/round_34/route1/spectral_round34.md",
+      "blob_sha": "cfb8be7f4968b418e07d181495053335f8e0ac3c",
+      "read": "Full mathematical argument including Sections 4–6"
+    },
+    {
+      "path": "joint_research_rounds/round_33/route1/spectral_round33.md",
+      "blob_sha": "c25d5c82845d298bc8a6f31ebe954d8d6bc0abb0",
+      "read": "Full mathematical argument and remaining bad-output gate"
+    },
+    {
+      "path": "joint_research_rounds/round_32/route1/spectral_round32.md",
+      "blob_sha": "349c6b0beaa0c9641a51494b69a97994cd917d12",
+      "read": "Full canonical definitions, matching mass, fixed good-row selector and scope"
+    }
+  ],
+  "search_log": [
+    {
+      "query": "\"Brascamp\" \"Lieb\" \"finite abelian groups\" inequality primary paper",
+      "purpose": "Cross-domain multilinear norm budgets and subgroup obstructions"
+    },
+    {
+      "query": "\"multiplicative\" \"eighth moment\" \"character sums\" primes correction",
+      "purpose": "Higher moments and corrections"
+    },
+    {
+      "query": "\"High moments of character sums and zeta sums with multiplicative weights\" correction erratum",
+      "purpose": "Negative/revision query",
+      "result": "No relevant primary correction returned; not proof that none exists"
+    },
+    {
+      "query": "\"The optimal constants\" \"Christ\" \"1307.8442\" erratum correction",
+      "purpose": "Negative/revision query",
+      "result": "No relevant primary correction returned"
+    },
+    {
+      "query": "site:shoal.club/shoal/goldbach-spectral-bridge/pull/229 \"left\" \"criterion\"",
+      "purpose": "Refresh average spectral reduction with exact status"
+    }
+  ],
+  "source_coverage": "Root refreshed OpenAI README/CONTENTS/history and tracks Alpoge/GRH independently. This route does not claim a full corpus scan or independent GRH kernel audit.",
+  "third_party_full_text_in_archive": false
+}

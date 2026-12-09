@@ -1,0 +1,678 @@
+{
+  "round": 35,
+  "status": "FINITE_CHECKS_PASS_NOT_GOLDBACH_PROOF",
+  "main_sha256": "7426213496faa365c6bbbeec1b8c9bc2894416a2f0f8a06c89f94784ab89d110",
+  "parent_commit": "ec256c41eb9e0136901d3029aa2e7b66d47bccbe",
+  "checks": {
+    "wrapped_eighth_moments": 20,
+    "factorized_variance_and_holder": 12,
+    "same_Z_lowmode": 36,
+    "hard_mask_psd_obstruction": 1
+  },
+  "wrap_examples": {
+    "ordinary": {
+      "p": 29,
+      "A": 16,
+      "B": 625
+    },
+    "square_minus": {
+      "p": 29,
+      "A": 16,
+      "B": 100
+    }
+  },
+  "unconditional": {
+    "beta": "41/200",
+    "bad_row_exponent": "6/25",
+    "hard_price_exponent": "159/100",
+    "margin": "1/100"
+  },
+  "conditional_only": {
+    "supplier": "Dirichlet_GRH_and_Szabo_Theorem_3",
+    "beta": "3/50",
+    "price": "159/100",
+    "not_counted_in_unconditional_result": true
+  },
+  "hard_mask_example": {
+    "p": 101,
+    "alpha_D_h": [
+      [
+        26,
+        26
+      ],
+      [
+        51,
+        -50
+      ]
+    ],
+    "beta_D_h": [
+      [
+        35,
+        -31
+      ],
+      [
+        77,
+        53
+      ]
+    ],
+    "cross_determinants": [
+      1716,
+      624,
+      -169,
+      -6553
+    ],
+    "masked_determinant": "-1/4"
+  },
+  "moment_cases": [
+    {
+      "p": 29,
+      "labels": [
+        2,
+        3,
+        5
+      ],
+      "D8": 198472,
+      "D8_bound": 55427328,
+      "P8": 961,
+      "P8_bound": 85536
+    },
+    {
+      "p": 29,
+      "labels": [
+        3,
+        5,
+        7
+      ],
+      "D8": 198472,
+      "D8_bound": 209112192,
+      "P8": 961,
+      "P8_bound": 322704
+    },
+    {
+      "p": 29,
+      "labels": [
+        5,
+        7,
+        11
+      ],
+      "D8": 198310,
+      "D8_bound": 1272309120,
+      "P8": 659,
+      "P8_bound": 1963440
+    },
+    {
+      "p": 29,
+      "labels": [
+        2,
+        3,
+        5,
+        7
+      ],
+      "D8": 8607560,
+      "D8_bound": 5099520000,
+      "P8": 8960,
+      "P8_bound": 1019904
+    },
+    {
+      "p": 43,
+      "labels": [
+        2,
+        3,
+        5
+      ],
+      "D8": 198310,
+      "D8_bound": 37791360,
+      "P8": 639,
+      "P8_bound": 58320
+    },
+    {
+      "p": 43,
+      "labels": [
+        3,
+        5,
+        7
+      ],
+      "D8": 198742,
+      "D8_bound": 141087744,
+      "P8": 647,
+      "P8_bound": 217728
+    },
+    {
+      "p": 43,
+      "labels": [
+        5,
+        7,
+        11
+      ],
+      "D8": 340006,
+      "D8_bound": 859123584,
+      "P8": 1107,
+      "P8_bound": 1325808
+    },
+    {
+      "p": 43,
+      "labels": [
+        2,
+        3,
+        5,
+        7
+      ],
+      "D8": 8420262,
+      "D8_bound": 3440640000,
+      "P8": 4952,
+      "P8_bound": 688128
+    },
+    {
+      "p": 67,
+      "labels": [
+        2,
+        3,
+        5
+      ],
+      "D8": 207382,
+      "D8_bound": 25194240,
+      "P8": 743,
+      "P8_bound": 38880
+    },
+    {
+      "p": 67,
+      "labels": [
+        3,
+        5,
+        7
+      ],
+      "D8": 240646,
+      "D8_bound": 90699264,
+      "P8": 743,
+      "P8_bound": 139968
+    },
+    {
+      "p": 67,
+      "labels": [
+        5,
+        7,
+        11
+      ],
+      "D8": 203926,
+      "D8_bound": 551753856,
+      "P8": 687,
+      "P8_bound": 851472
+    },
+    {
+      "p": 67,
+      "labels": [
+        2,
+        3,
+        5,
+        7
+      ],
+      "D8": 6935574,
+      "D8_bound": 2211840000,
+      "P8": 3196,
+      "P8_bound": 442368
+    },
+    {
+      "p": 101,
+      "labels": [
+        2,
+        3,
+        5
+      ],
+      "D8": 198310,
+      "D8_bound": 17635968,
+      "P8": 639,
+      "P8_bound": 27216
+    },
+    {
+      "p": 101,
+      "labels": [
+        3,
+        5,
+        7
+      ],
+      "D8": 201766,
+      "D8_bound": 60466176,
+      "P8": 763,
+      "P8_bound": 93312
+    },
+    {
+      "p": 101,
+      "labels": [
+        5,
+        7,
+        11
+      ],
+      "D8": 198310,
+      "D8_bound": 365316480,
+      "P8": 639,
+      "P8_bound": 563760
+    },
+    {
+      "p": 101,
+      "labels": [
+        2,
+        3,
+        5,
+        7
+      ],
+      "D8": 5840550,
+      "D8_bound": 1474560000,
+      "P8": 2936,
+      "P8_bound": 294912
+    },
+    {
+      "p": 149,
+      "labels": [
+        2,
+        3,
+        5
+      ],
+      "D8": 198310,
+      "D8_bound": 12597120,
+      "P8": 639,
+      "P8_bound": 19440
+    },
+    {
+      "p": 149,
+      "labels": [
+        3,
+        5,
+        7
+      ],
+      "D8": 222070,
+      "D8_bound": 42830208,
+      "P8": 743,
+      "P8_bound": 66096
+    },
+    {
+      "p": 149,
+      "labels": [
+        5,
+        7,
+        11
+      ],
+      "D8": 198310,
+      "D8_bound": 249422976,
+      "P8": 639,
+      "P8_bound": 384912
+    },
+    {
+      "p": 149,
+      "labels": [
+        2,
+        3,
+        5,
+        7
+      ],
+      "D8": 6559398,
+      "D8_bound": 1044480000,
+      "P8": 2948,
+      "P8_bound": 208896
+    }
+  ],
+  "variance_cases": [
+    {
+      "p": 29,
+      "L": 2,
+      "mean": "81/7",
+      "variance": "5312/7",
+      "mixed_second": 796,
+      "holder_fourth_lhs": 401469235456,
+      "holder_fourth_rhs": 13293229036032
+    },
+    {
+      "p": 29,
+      "L": 4,
+      "mean": "270/7",
+      "variance": "24576/7",
+      "mixed_second": 6040,
+      "holder_fourth_lhs": 1330907138560000,
+      "holder_fourth_rhs": 30860066415052800
+    },
+    {
+      "p": 29,
+      "L": 6,
+      "mean": "81",
+      "variance": "9920",
+      "mixed_second": 25340,
+      "holder_fourth_lhs": 412312443763360000,
+      "holder_fourth_rhs": 4395073850038080000
+    },
+    {
+      "p": 43,
+      "L": 2,
+      "mean": "54/7",
+      "variance": "5240/7",
+      "mixed_second": 572,
+      "holder_fourth_lhs": 107049369856,
+      "holder_fourth_rhs": 8831883392640
+    },
+    {
+      "p": 43,
+      "L": 4,
+      "mean": "180/7",
+      "variance": "32680/7",
+      "mixed_second": 4476,
+      "holder_fourth_lhs": 401384235499776,
+      "holder_fourth_rhs": 20503107809856000
+    },
+    {
+      "p": 43,
+      "L": 6,
+      "mean": "54",
+      "variance": "13344",
+      "mixed_second": 17656,
+      "holder_fourth_lhs": 97178296241360896,
+      "holder_fourth_rhs": 2509611546765778560
+    },
+    {
+      "p": 67,
+      "L": 2,
+      "mean": "54/11",
+      "variance": "15768/11",
+      "mixed_second": 532,
+      "holder_fourth_lhs": 80102584576,
+      "holder_fourth_rhs": 10739096032896
+    },
+    {
+      "p": 67,
+      "L": 4,
+      "mean": "180/11",
+      "variance": "108804/11",
+      "mixed_second": 4116,
+      "holder_fourth_lhs": 287012931399936,
+      "holder_fourth_rhs": 24930678311078400
+    },
+    {
+      "p": 67,
+      "L": 6,
+      "mean": "378/11",
+      "variance": "381076/11",
+      "mixed_second": 16168,
+      "holder_fourth_lhs": 68332168325042176,
+      "holder_fourth_rhs": 3029388828858121856
+    },
+    {
+      "p": 101,
+      "L": 2,
+      "mean": "81/25",
+      "variance": "32756/25",
+      "mixed_second": 468,
+      "holder_fourth_lhs": 47971512576,
+      "holder_fourth_rhs": 8831883392640
+    },
+    {
+      "p": 101,
+      "L": 4,
+      "mean": "54/5",
+      "variance": "9352",
+      "mixed_second": 3384,
+      "holder_fourth_lhs": 131135844519936,
+      "holder_fourth_rhs": 20503107809856000
+    },
+    {
+      "p": 101,
+      "L": 6,
+      "mean": "567/25",
+      "variance": "773344/25",
+      "mixed_second": 12216,
+      "holder_fourth_lhs": 22269788690190336,
+      "holder_fourth_rhs": 2491383707295719040
+    }
+  ],
+  "lowmode_cases": [
+    {
+      "rows": 3,
+      "I": 1,
+      "seed": 0,
+      "Z": "11/6",
+      "value": "0"
+    },
+    {
+      "rows": 3,
+      "I": 1,
+      "seed": 1,
+      "Z": "11/6",
+      "value": "0"
+    },
+    {
+      "rows": 3,
+      "I": 1,
+      "seed": 2,
+      "Z": "11/6",
+      "value": "-3/22"
+    },
+    {
+      "rows": 3,
+      "I": 1,
+      "seed": 3,
+      "Z": "11/6",
+      "value": "0"
+    },
+    {
+      "rows": 3,
+      "I": 2,
+      "seed": 0,
+      "Z": "11/6",
+      "value": "0"
+    },
+    {
+      "rows": 3,
+      "I": 2,
+      "seed": 1,
+      "Z": "11/6",
+      "value": "0"
+    },
+    {
+      "rows": 3,
+      "I": 2,
+      "seed": 2,
+      "Z": "11/6",
+      "value": "-3/11"
+    },
+    {
+      "rows": 3,
+      "I": 2,
+      "seed": 3,
+      "Z": "11/6",
+      "value": "0"
+    },
+    {
+      "rows": 4,
+      "I": 1,
+      "seed": 0,
+      "Z": "3754/495",
+      "value": "0"
+    },
+    {
+      "rows": 4,
+      "I": 1,
+      "seed": 1,
+      "Z": "3754/495",
+      "value": "0"
+    },
+    {
+      "rows": 4,
+      "I": 1,
+      "seed": 2,
+      "Z": "3754/495",
+      "value": "-495/7508"
+    },
+    {
+      "rows": 4,
+      "I": 1,
+      "seed": 3,
+      "Z": "3754/495",
+      "value": "0"
+    },
+    {
+      "rows": 4,
+      "I": 2,
+      "seed": 0,
+      "Z": "3754/495",
+      "value": "0"
+    },
+    {
+      "rows": 4,
+      "I": 2,
+      "seed": 1,
+      "Z": "3754/495",
+      "value": "495/15016"
+    },
+    {
+      "rows": 4,
+      "I": 2,
+      "seed": 2,
+      "Z": "3754/495",
+      "value": "-1485/15016"
+    },
+    {
+      "rows": 4,
+      "I": 2,
+      "seed": 3,
+      "Z": "3754/495",
+      "value": "0"
+    },
+    {
+      "rows": 4,
+      "I": 3,
+      "seed": 0,
+      "Z": "3754/495",
+      "value": "495/15016"
+    },
+    {
+      "rows": 4,
+      "I": 3,
+      "seed": 1,
+      "Z": "3754/495",
+      "value": "495/7508"
+    },
+    {
+      "rows": 4,
+      "I": 3,
+      "seed": 2,
+      "Z": "3754/495",
+      "value": "-1485/15016"
+    },
+    {
+      "rows": 4,
+      "I": 3,
+      "seed": 3,
+      "Z": "3754/495",
+      "value": "495/15016"
+    },
+    {
+      "rows": 5,
+      "I": 1,
+      "seed": 0,
+      "Z": "887/252",
+      "value": "-63/887"
+    },
+    {
+      "rows": 5,
+      "I": 1,
+      "seed": 1,
+      "Z": "887/252",
+      "value": "0"
+    },
+    {
+      "rows": 5,
+      "I": 1,
+      "seed": 2,
+      "Z": "887/252",
+      "value": "-126/887"
+    },
+    {
+      "rows": 5,
+      "I": 1,
+      "seed": 3,
+      "Z": "887/252",
+      "value": "-63/887"
+    },
+    {
+      "rows": 5,
+      "I": 2,
+      "seed": 0,
+      "Z": "887/252",
+      "value": "-63/887"
+    },
+    {
+      "rows": 5,
+      "I": 2,
+      "seed": 1,
+      "Z": "887/252",
+      "value": "0"
+    },
+    {
+      "rows": 5,
+      "I": 2,
+      "seed": 2,
+      "Z": "887/252",
+      "value": "-189/887"
+    },
+    {
+      "rows": 5,
+      "I": 2,
+      "seed": 3,
+      "Z": "887/252",
+      "value": "-63/887"
+    },
+    {
+      "rows": 5,
+      "I": 3,
+      "seed": 0,
+      "Z": "887/252",
+      "value": "63/887"
+    },
+    {
+      "rows": 5,
+      "I": 3,
+      "seed": 1,
+      "Z": "887/252",
+      "value": "126/887"
+    },
+    {
+      "rows": 5,
+      "I": 3,
+      "seed": 2,
+      "Z": "887/252",
+      "value": "-189/887"
+    },
+    {
+      "rows": 5,
+      "I": 3,
+      "seed": 3,
+      "Z": "887/252",
+      "value": "63/887"
+    },
+    {
+      "rows": 5,
+      "I": 4,
+      "seed": 0,
+      "Z": "887/252",
+      "value": "0"
+    },
+    {
+      "rows": 5,
+      "I": 4,
+      "seed": 1,
+      "Z": "887/252",
+      "value": "126/887"
+    },
+    {
+      "rows": 5,
+      "I": 4,
+      "seed": 2,
+      "Z": "887/252",
+      "value": "-315/887"
+    },
+    {
+      "rows": 5,
+      "I": 4,
+      "seed": 3,
+      "Z": "887/252",
+      "value": "0"
+    }
+  ],
+  "boundary": "Exact finite identities and inequalities only. General estimates are proved in the manuscript; no Lean or infinite-parameter theorem was machine-verified."
+}

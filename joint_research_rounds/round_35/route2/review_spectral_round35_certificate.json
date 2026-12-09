@@ -1,0 +1,71 @@
+{
+  "round": 35,
+  "reviewer_route": 2,
+  "reviewed_route": 1,
+  "reviewed_main_sha256": "7426213496faa365c6bbbeec1b8c9bc2894416a2f0f8a06c89f94784ab89d110",
+  "status": "PASS_FINITE_INDEPENDENT_CHECKS",
+  "cases": [
+    {
+      "p": 43,
+      "d_labels": [
+        3,
+        5,
+        7
+      ],
+      "square_prime_labels": [
+        5,
+        7,
+        11,
+        13
+      ],
+      "mmax": 8,
+      "mean": "192/7",
+      "exact_centered_variance": "14464/7",
+      "exact_principal_character_contribution": "221184/7",
+      "D8": 647,
+      "P8": 4296,
+      "h4": 2352,
+      "positive_sign_collisions": 4096,
+      "negative_sign_collisions": 200,
+      "genuine_wrap_collisions": 1380,
+      "normalization_and_holder_integer_power": "PASS"
+    },
+    {
+      "p": 101,
+      "d_labels": [
+        5,
+        7,
+        11
+      ],
+      "square_prime_labels": [
+        11,
+        13,
+        17,
+        19
+      ],
+      "mmax": 9,
+      "mean": "324/25",
+      "exact_centered_variance": "51796/25",
+      "exact_principal_character_contribution": "419904/25",
+      "D8": 639,
+      "P8": 4096,
+      "h4": 2352,
+      "positive_sign_collisions": 4096,
+      "negative_sign_collisions": 0,
+      "genuine_wrap_collisions": 1380,
+      "normalization_and_holder_integer_power": "PASS"
+    }
+  ],
+  "exponents": {
+    "beta": "41/200",
+    "row_count": "6/25",
+    "hard_cost": "159/100",
+    "strict_margin": "1/100"
+  },
+  "limits": [
+    "Finite positive h weights are diagnostic, not the infinite Schwartz weight.",
+    "No actual-log weight or asymptotic estimate is proved by finite tests.",
+    "The GRH-dependent high-moment branch is not an unconditional result.",
+    "Historical source/ND/identity-part interfaces are inherited, not globally revalidated."
+  ]
+}

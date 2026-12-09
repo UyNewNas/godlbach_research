@@ -1,0 +1,263 @@
+{
+  "status": "PASS",
+  "proof_status": "NOT_PROVED_GOLDBACH",
+  "scope": "Finite exact diagnostics only; general claims are proved in the report.",
+  "report_sha256": "a991ec787b879d18f198c55c8d0a2fe92d90fa5544fc5d3ac513fd6ba8f91650",
+  "centres": [
+    {
+      "N": 10000,
+      "a": 4,
+      "b": 4,
+      "moduli": [
+        287,
+        301,
+        329
+      ],
+      "ordered_pair_classes": {
+        "D": 16,
+        "O": 96,
+        "F": 144
+      }
+    },
+    {
+      "N": 10002,
+      "a": 4,
+      "b": 4,
+      "moduli": [
+        205,
+        215,
+        235,
+        287,
+        301,
+        329
+      ],
+      "ordered_pair_classes": {
+        "D": 16,
+        "O": 96,
+        "F": 144
+      }
+    },
+    {
+      "N": 10006,
+      "a": 4,
+      "b": 4,
+      "moduli": [
+        205,
+        215,
+        235,
+        287,
+        301,
+        329
+      ],
+      "ordered_pair_classes": {
+        "D": 16,
+        "O": 96,
+        "F": 144
+      }
+    },
+    {
+      "N": 10010,
+      "a": 2,
+      "b": 4,
+      "moduli": [],
+      "ordered_pair_classes": {
+        "D": 8,
+        "O": 32,
+        "F": 24
+      }
+    }
+  ],
+  "counts": {
+    "endpoint_pair_events": 15360,
+    "shared_factor_endpoint_events": 5760,
+    "near_frequency_assertions": 52632,
+    "zero_integer_events": 240,
+    "nonzero_divisibility_events": 3600,
+    "exponent_corners": 16
+  },
+  "corners": [
+    {
+      "pi": "9/50",
+      "rho": "33/100",
+      "u": "7/25",
+      "v": "29/100",
+      "diagonal_exponent": "27/25",
+      "overlap_exponent": "129/100",
+      "gate_at_omega_zero": "149/100",
+      "overlap_margin": "1/5",
+      "short_band_exponent": "2/25"
+    },
+    {
+      "pi": "9/50",
+      "rho": "33/100",
+      "u": "7/25",
+      "v": "59/200",
+      "diagonal_exponent": "217/200",
+      "overlap_exponent": "259/200",
+      "gate_at_omega_zero": "149/100",
+      "overlap_margin": "39/200",
+      "short_band_exponent": "17/200"
+    },
+    {
+      "pi": "9/50",
+      "rho": "33/100",
+      "u": "57/200",
+      "v": "29/100",
+      "diagonal_exponent": "217/200",
+      "overlap_exponent": "129/100",
+      "gate_at_omega_zero": "149/100",
+      "overlap_margin": "1/5",
+      "short_band_exponent": "17/200"
+    },
+    {
+      "pi": "9/50",
+      "rho": "33/100",
+      "u": "57/200",
+      "v": "59/200",
+      "diagonal_exponent": "109/100",
+      "overlap_exponent": "259/200",
+      "gate_at_omega_zero": "149/100",
+      "overlap_margin": "39/200",
+      "short_band_exponent": "9/100"
+    },
+    {
+      "pi": "9/50",
+      "rho": "7/20",
+      "u": "7/25",
+      "v": "29/100",
+      "diagonal_exponent": "11/10",
+      "overlap_exponent": "129/100",
+      "gate_at_omega_zero": "147/100",
+      "overlap_margin": "9/50",
+      "short_band_exponent": "1/10"
+    },
+    {
+      "pi": "9/50",
+      "rho": "7/20",
+      "u": "7/25",
+      "v": "59/200",
+      "diagonal_exponent": "221/200",
+      "overlap_exponent": "259/200",
+      "gate_at_omega_zero": "147/100",
+      "overlap_margin": "7/40",
+      "short_band_exponent": "21/200"
+    },
+    {
+      "pi": "9/50",
+      "rho": "7/20",
+      "u": "57/200",
+      "v": "29/100",
+      "diagonal_exponent": "221/200",
+      "overlap_exponent": "129/100",
+      "gate_at_omega_zero": "147/100",
+      "overlap_margin": "9/50",
+      "short_band_exponent": "21/200"
+    },
+    {
+      "pi": "9/50",
+      "rho": "7/20",
+      "u": "57/200",
+      "v": "59/200",
+      "diagonal_exponent": "111/100",
+      "overlap_exponent": "259/200",
+      "gate_at_omega_zero": "147/100",
+      "overlap_margin": "7/40",
+      "short_band_exponent": "11/100"
+    },
+    {
+      "pi": "1/5",
+      "rho": "33/100",
+      "u": "7/25",
+      "v": "29/100",
+      "diagonal_exponent": "11/10",
+      "overlap_exponent": "129/100",
+      "gate_at_omega_zero": "147/100",
+      "overlap_margin": "9/50",
+      "short_band_exponent": "1/10"
+    },
+    {
+      "pi": "1/5",
+      "rho": "33/100",
+      "u": "7/25",
+      "v": "59/200",
+      "diagonal_exponent": "221/200",
+      "overlap_exponent": "259/200",
+      "gate_at_omega_zero": "147/100",
+      "overlap_margin": "7/40",
+      "short_band_exponent": "21/200"
+    },
+    {
+      "pi": "1/5",
+      "rho": "33/100",
+      "u": "57/200",
+      "v": "29/100",
+      "diagonal_exponent": "221/200",
+      "overlap_exponent": "129/100",
+      "gate_at_omega_zero": "147/100",
+      "overlap_margin": "9/50",
+      "short_band_exponent": "21/200"
+    },
+    {
+      "pi": "1/5",
+      "rho": "33/100",
+      "u": "57/200",
+      "v": "59/200",
+      "diagonal_exponent": "111/100",
+      "overlap_exponent": "259/200",
+      "gate_at_omega_zero": "147/100",
+      "overlap_margin": "7/40",
+      "short_band_exponent": "11/100"
+    },
+    {
+      "pi": "1/5",
+      "rho": "7/20",
+      "u": "7/25",
+      "v": "29/100",
+      "diagonal_exponent": "28/25",
+      "overlap_exponent": "129/100",
+      "gate_at_omega_zero": "29/20",
+      "overlap_margin": "4/25",
+      "short_band_exponent": "3/25"
+    },
+    {
+      "pi": "1/5",
+      "rho": "7/20",
+      "u": "7/25",
+      "v": "59/200",
+      "diagonal_exponent": "9/8",
+      "overlap_exponent": "259/200",
+      "gate_at_omega_zero": "29/20",
+      "overlap_margin": "31/200",
+      "short_band_exponent": "1/8"
+    },
+    {
+      "pi": "1/5",
+      "rho": "7/20",
+      "u": "57/200",
+      "v": "29/100",
+      "diagonal_exponent": "9/8",
+      "overlap_exponent": "129/100",
+      "gate_at_omega_zero": "29/20",
+      "overlap_margin": "4/25",
+      "short_band_exponent": "1/8"
+    },
+    {
+      "pi": "1/5",
+      "rho": "7/20",
+      "u": "57/200",
+      "v": "59/200",
+      "diagonal_exponent": "113/100",
+      "overlap_exponent": "259/200",
+      "gate_at_omega_zero": "29/20",
+      "overlap_margin": "31/200",
+      "short_band_exponent": "13/100"
+    }
+  ],
+  "limits": [
+    "No finite test proves the asymptotic divisor bound.",
+    "No numerical complex exponential is used as an inequality certificate.",
+    "No four-distinct-prime cancellation is proved.",
+    "No Lean or independent kernel is run.",
+    "The small examples do not represent the asymptotic prime windows."
+  ]
+}

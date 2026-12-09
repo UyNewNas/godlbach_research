@@ -4,6 +4,10 @@
 
 这里逐轮保存本会话可恢复的联合研究记录，从第 24 轮开始。每轮单独提交；所有稿件、来源准入、停止信号、账本、独立书面复核及完整性记录保留原字节。追加后续轮次不修改既有轮次。
 
+## 最新归档
+
+当前可恢复的联合轮次为 **24—35**。最新报告：[第 35 轮](round_35/Goldbach_Round35_20261209.md)，停止与重开条件：[R35 停止信号](round_35/stopping_signals_round35.json)。第 35 轮的有限检查可直接运行，不依赖先恢复历史；其一般数学输入仍按稿内固定链接继承。
+
 ## 编号与旧分支的关系
 
 联合轮次编号与历史各路线分支的编号不同，不能按同号视为相同研究。
@@ -23,10 +27,11 @@
 例如从仓库根执行：
 
 ```bash
-python3 tools/restore_joint_round.py 46 /tmp/goldbach-restored-round46
-python3 /tmp/goldbach-restored-round46/verify_round46.py
+python3 tools/restore_joint_round.py 35 /tmp/goldbach-restored-round35
+python3 /tmp/goldbach-restored-round35/reproduce_round35.py
 ```
 
 目标目录必须为空。恢复和验证检查文件身份、依赖记录及限定审查绑定，不认证未证的算术命题，不运行 Lean，不把节点数当作证明完成百分比。
 
 所有“停止”均限定在稿件列出的工具、尺度和输入；重启条件随轮次记录。完整原来源付款为零的轮次不得改称完成证明。
+

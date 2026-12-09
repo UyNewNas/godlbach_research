@@ -1,0 +1,103 @@
+{
+  "round": 35,
+  "route": 2,
+  "date_Asia_Shanghai": "2026-12-09",
+  "fixed_repository": "UyNewNas/godlbach_research",
+  "fixed_branch": "research/joint-rounds-20261209",
+  "fixed_head": "ec256c41eb9e0136901d3029aa2e7b66d47bccbe",
+  "original_source_quantifiers_preserved": [
+    "same even N",
+    "central interval alpha=8/27 beta=19/27",
+    "squarefree m and gcd(m,N)=1",
+    "reflected prime N-m",
+    "original w_N chi_N log(q)/log(m) and J_c",
+    "entire small-factor history X",
+    "no G/Z lower bound"
+  ],
+  "new_results": [
+    "Exact finite coefficient-separation transfer with original weighted residual",
+    "Regular Hadamard selector has separation cost at least (1+sqrt(d))/2, stable under L1 approximation",
+    "Strictly positive supply matrices with all row/column means ell and normalized separable discrepancy O(d^-1/2), but over half of cores below eta",
+    "Actual admissibility audit of moving-residue theorem and complete coefficient hypotheses"
+  ],
+  "not_proved": [
+    "ABS",
+    "original signed fibre energy",
+    "asymptotic prime pair lower bound",
+    "strong Goldbach"
+  ],
+  "primary_sources": [
+    {
+      "id": "S1",
+      "title": "On the exponents of distribution of primes and smooth numbers",
+      "author": "Alexandru Pascadi",
+      "version": "arXiv:2505.00653v2, 2025-06-29",
+      "url": "https://arxiv.org/html/2505.00653v2",
+      "refs": [
+        "turn607010655view0",
+        "turn813599860view0",
+        "turn631419244view3"
+      ],
+      "read_scope": "Definition 1.1, Theorem 1.3, Section 4 a-dependence and source arrangement",
+      "admission": "Only fixed-a exponent and weight-hypothesis audit; not uniform for a=N by the theorem statement"
+    },
+    {
+      "id": "S2",
+      "title": "Primes in arithmetic progressions to large moduli, and Goldbach beyond the square-root barrier",
+      "author": "Jared Duker Lichtman; appendix with Sary Drappeau",
+      "version": "Actual returned PDF arXiv:2309.08522v1, 2023-08-30; not claimed latest",
+      "url": "https://arxiv.org/pdf/2309.08522",
+      "refs": [
+        "turn607010655view1",
+        "turn631419244view2",
+        "turn291783644view0"
+      ],
+      "read_scope": "Definitions 1.3-1.4; Theorem 1.7 equations (1.6)-(1.7); Section 2 introduction; original page 3 requested for formula confirmation",
+      "admission": "Uniform moving-residue exponent 153/256-epsilon with theta=7/32 and triply well-factorable weights; does not directly give original core supply"
+    },
+    {
+      "id": "S3",
+      "title": "Approximating the Cut-Norm via Grothendieck's Inequality",
+      "authors": "Noga Alon and Assaf Naor",
+      "version": "Author manuscript, published SIAM Journal on Computing 35(4), 787-803 (2006)",
+      "doi": "10.1137/S0097539704441629",
+      "url": "https://web.math.princeton.edu/~naor/homepage%20files/cutnorm.pdf",
+      "refs": [
+        "turn631419244view1",
+        "turn137051442view0",
+        "turn137051442view1"
+      ],
+      "read_scope": "Sections 1, 5.3-5.4; integer and semidefinite programs (1)-(2); Lemma 5.2, Theorem 5.3",
+      "admission": "Finite matrix optimization and cross-disciplinary diagnostic; no arithmetic bound is imported"
+    },
+    {
+      "id": "S4",
+      "title": "Density versions of the binary Goldbach problem",
+      "authors": "Ali Alsetri and Xuancheng Shao",
+      "version": "arXiv:2405.18576v2, 2024-09-19",
+      "url": "https://arxiv.org/html/2405.18576v2",
+      "refs": [
+        "turn625262690view1",
+        "turn607010655view2"
+      ],
+      "read_scope": "Theorems 1.1-1.2, Proposition 3.1, Lemmas 3.2-3.4 statements and quantifiers",
+      "admission": "Almost-all versus fixed-N audit only; no transfer claimed"
+    }
+  ],
+  "searches": [
+    "Maynard primes arithmetic progressions large moduli fixed residue well factorable 66 107 theorem",
+    "Goldbach Chen semiprimes large coefficients weighted switching divisor bound",
+    "transference principle binary Goldbach relative density parity limitation Fourier restriction",
+    "Pascadi primes 5/8 well factorable nonconcentration theorem 2024 2025 arxiv correction",
+    "On the exponents of distribution of primes and smooth numbers correction erratum",
+    "triply well-factorable arbitrary weights multiplication counterexample",
+    "Alon Naor approximating cut norm Grothendieck inequality paper pdf",
+    "Grothendieck inequality Schur multiplier tensor nuclear norm Hadamard matrix masking factorization arithmetic",
+    "Approximating the Cut-Norm via Grothendieck erratum correction",
+    "2309.08522 erratum correction",
+    "2505.00653 Goldbach residue uniform"
+  ],
+  "coverage_limit": "This is a targeted mechanism audit, not a comprehensive bibliography or a proof audit of every cited paper. Dynamic global OpenAI/math and RH/GRH refresh is handled by the root agent.",
+  "negative_search": "No authoritative correction altering the used statements was retrieved; absence from these searches does not establish absence of corrections.",
+  "dedup_scope": "R32-R34 main reading; relevant R29 sections; R28/R30/R31 definition and keyword checks. No Grothendieck, Hadamard, factorable, 153/256, or cut-norm occurrence found in fetched R28-R34 route2 texts."
+}

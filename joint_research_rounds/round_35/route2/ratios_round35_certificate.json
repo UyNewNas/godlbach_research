@@ -1,0 +1,131 @@
+{
+  "round": 35,
+  "route": 2,
+  "status": "PASS_FINITE_IDENTITIES_ONLY",
+  "arithmetic_ABS_proved": false,
+  "original_signed_energy_proved": false,
+  "strong_Goldbach_proved": false,
+  "method": "Python standard library; exact integers and fractions; no random sampling",
+  "source_level_arithmetic": {
+    "theta": "7/32",
+    "moving_residue_level": "153/256",
+    "fixed_residue_old_level": "66/107",
+    "gap_to_two_thirds": "53/768",
+    "hypothetical_five_eighths_gap": "1/24",
+    "all_levels_still_require_source_weight_hypotheses": true
+  },
+  "hadamard_checks": [
+    {
+      "k": 1,
+      "d": 4,
+      "sqrt_d": 2,
+      "ones": 12,
+      "exact_separable_norm_of_witness": 8,
+      "exact_mask_witness_pairing": 12,
+      "mask_separation_price_lower_bound": "3/2",
+      "bad_fraction": "3/4",
+      "positive_supply_model": {
+        "ell": "10",
+        "eta": "1/100",
+        "bad_supply": "1/200",
+        "good_supply": "7997/200",
+        "all_row_and_column_means": "10",
+        "normalized_separable_error_upper": "1999/2000",
+        "not_original_arithmetic_source": true
+      },
+      "l1_approximation_tolerance": "1/10",
+      "approximate_separation_price_lower_bound": "13/10"
+    },
+    {
+      "k": 2,
+      "d": 16,
+      "sqrt_d": 4,
+      "ones": 160,
+      "exact_separable_norm_of_witness": 64,
+      "exact_mask_witness_pairing": 160,
+      "mask_separation_price_lower_bound": "5/2",
+      "bad_fraction": "5/8",
+      "positive_supply_model": {
+        "ell": "10",
+        "eta": "1/100",
+        "bad_supply": "1/200",
+        "good_supply": "3199/120",
+        "all_row_and_column_means": "10",
+        "normalized_separable_error_upper": "1999/6000",
+        "not_original_arithmetic_source": true
+      },
+      "l1_approximation_tolerance": "1/10",
+      "approximate_separation_price_lower_bound": "21/10"
+    },
+    {
+      "k": 3,
+      "d": 64,
+      "sqrt_d": 8,
+      "ones": 2304,
+      "exact_separable_norm_of_witness": 512,
+      "exact_mask_witness_pairing": 2304,
+      "mask_separation_price_lower_bound": "9/2",
+      "bad_fraction": "9/16",
+      "positive_supply_model": {
+        "ell": "10",
+        "eta": "1/100",
+        "bad_supply": "1/200",
+        "good_supply": "31991/1400",
+        "all_row_and_column_means": "10",
+        "normalized_separable_error_upper": "1999/14000",
+        "not_original_arithmetic_source": true
+      },
+      "l1_approximation_tolerance": "1/10",
+      "approximate_separation_price_lower_bound": "37/10"
+    },
+    {
+      "k": 4,
+      "d": 256,
+      "sqrt_d": 16,
+      "ones": 34816,
+      "exact_separable_norm_of_witness": 4096,
+      "exact_mask_witness_pairing": 34816,
+      "mask_separation_price_lower_bound": "17/2",
+      "bad_fraction": "17/32",
+      "positive_supply_model": {
+        "ell": "10",
+        "eta": "1/100",
+        "bad_supply": "1/200",
+        "good_supply": "63983/3000",
+        "all_row_and_column_means": "10",
+        "normalized_separable_error_upper": "1999/30000",
+        "not_original_arithmetic_source": true
+      },
+      "l1_approximation_tolerance": "1/10",
+      "approximate_separation_price_lower_bound": "69/10"
+    }
+  ],
+  "integer_coordinate_grid": {
+    "p": [
+      17,
+      19,
+      23,
+      29
+    ],
+    "q": [
+      131,
+      137,
+      139,
+      149
+    ],
+    "unique_oriented_products": 16,
+    "factor_caps": [
+      32,
+      256,
+      1
+    ],
+    "only_multiplicative_coordinate_test": true,
+    "no_reflected_prime_or_original_label_claim": true
+  },
+  "scope": [
+    "No numerical eigenvalue is used as proof.",
+    "The positive supply matrices are deliberately abstract diagnostic models.",
+    "No finite test certifies the original reflected-prime source or an asymptotic estimate.",
+    "General proofs are in ratios_round35.md."
+  ]
+}

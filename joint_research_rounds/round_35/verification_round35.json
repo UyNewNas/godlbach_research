@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "round": 35,
+  "date": "2026-12-09",
+  "timezone": "Asia/Shanghai",
+  "status": "PASS_REPLAY_AND_BINDINGS",
+  "proof_status": "NOT_PROVED",
+  "base_commit": "ec256c41eb9e0136901d3029aa2e7b66d47bccbe",
+  "runtime": "Python 3.9+ standard library; child interpreters use -I",
+  "execution": "Temporary isolated copy; no network; exact frozen JSON comparison",
+  "jobs": [
+    {
+      "script": "conductor_round35_certificate.py",
+      "certificate": "conductor_round35_certificate.json",
+      "returncode": 0,
+      "certificate_status": "PASS",
+      "frozen_bytes_match": true,
+      "certificate_sha256": "57e4c7da30ae6d35b8f3f2a1afa82930efb5f099a7f8192c4618bde1a5ecd617"
+    },
+    {
+      "script": "route1/spectral_round35_certificate.py",
+      "certificate": "route1/spectral_round35_certificate.json",
+      "returncode": 0,
+      "certificate_status": "FINITE_CHECKS_PASS_NOT_GOLDBACH_PROOF",
+      "frozen_bytes_match": true,
+      "certificate_sha256": "854f12c7008cdfe6ca48c4a43d8c89202d73f6b901e87263126a6683ec0f8fd2"
+    },
+    {
+      "script": "route2/ratios_round35_certificate.py",
+      "certificate": "route2/ratios_round35_certificate.json",
+      "returncode": 0,
+      "certificate_status": "PASS_FINITE_IDENTITIES_ONLY",
+      "frozen_bytes_match": true,
+      "certificate_sha256": "03629d47f2a9eca1dd08f412a3fceaafeeef7d31c825590a488ffdff8fa46577"
+    },
+    {
+      "script": "route2/review_spectral_round35_certificate.py",
+      "certificate": "route2/review_spectral_round35_certificate.json",
+      "returncode": 0,
+      "certificate_status": "PASS_FINITE_INDEPENDENT_CHECKS",
+      "frozen_bytes_match": true,
+      "certificate_sha256": "90518a1b840f17c2bece370ba2735e5abaccb8cbfe3cdd4b8c5549ab69621caa"
+    },
+    {
+      "script": "route3/route3_round35_certificate.py",
+      "certificate": "route3/route3_round35_certificate.json",
+      "returncode": 0,
+      "certificate_status": "PASS",
+      "frozen_bytes_match": true,
+      "certificate_sha256": "a13ac035cce3d76a61b4ac2702baa8c006dae5784f38010c6fef15f659f26736"
+    }
+  ],
+  "manuscript_sha256": {
+    "conductor_round35.md": "a991ec787b879d18f198c55c8d0a2fe92d90fa5544fc5d3ac513fd6ba8f91650",
+    "route1/spectral_round35.md": "7426213496faa365c6bbbeec1b8c9bc2894416a2f0f8a06c89f94784ab89d110",
+    "route2/ratios_round35.md": "b1fa0690cf9170b8451870a579407ebf840952f0bdfde19c27ddab8486e073f1",
+    "route3/p7_round35.md": "ac11dc9efbbae271351b5663ef3775ea311a450e55f867cde0ed57f1d7165908",
+    "route3/quaternion_round35.md": "25e4203279c18e22c442b36e0556cd6723a430c1272dcae83556206aff757fa1"
+  },
+  "review_bindings": "PASS",
+  "manifest_policy": "When present, manifest_round35.json is checked before replay; bootstrap may precede manifest creation.",
+  "limits": [
+    "Finite diagnostics do not prove any infinite-parameter estimate.",
+    "Manuscript proofs were cross-read by separate work agents, not human peer reviewed.",
+    "No Lean, nanoda or external formal proof supplier was executed.",
+    "Conditional HM12 remains an external dependency.",
+    "No original fixed-N Goldbach positivity or effective final threshold is certified."
+  ]
+}

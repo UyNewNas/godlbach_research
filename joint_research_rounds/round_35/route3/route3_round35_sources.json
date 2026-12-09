@@ -1,0 +1,62 @@
+{
+  "round": 35,
+  "date": "2026-12-09",
+  "timezone": "Asia/Shanghai",
+  "base_commit": "ec256c41eb9e0136901d3029aa2e7b66d47bccbe",
+  "route": "3: P5/P7 and quaternion entry",
+  "scope": "new beta-coordinate cancellation; original degree/codegree spectral gate; interlacing-polynomial admission audit",
+  "reports": [
+    "p7_round35.md",
+    "quaternion_round35.md"
+  ],
+  "prior_sources": [
+    "joint_research_rounds/round_34/route3/p7_round34.md",
+    "joint_research_rounds/round_34/route3/quaternion_round34.md",
+    "joint_research_rounds/round_33/route3/p7_round33.md",
+    "joint_research_rounds/round_33/route3/quaternion_round33.md",
+    "joint_research_rounds/round_32/route3/p7_round32.md",
+    "joint_research_rounds/round_30/route3/p7_round30.md",
+    "joint_research_rounds/round_29/route3/p7_round29.md",
+    "joint_research_rounds/round_24/p7_round24.md"
+  ],
+  "primary_sources": [
+    {
+      "id": "S1",
+      "authors": [
+        "Adam Marcus",
+        "Daniel A. Spielman",
+        "Nikhil Srivastava"
+      ],
+      "title": "Interlacing Families I: Bipartite Ramanujan Graphs of All Degrees",
+      "version_read": "arXiv:1304.4132v2, 2014-03-03",
+      "pdf": "https://arxiv.org/pdf/1304.4132",
+      "arxiv": "https://arxiv.org/abs/1304.4132",
+      "journal": "Annals of Mathematics 182 (2015), 307–325",
+      "journal_url": "https://annals.math.princeton.edu/2015/182-1/p07",
+      "doi": "https://doi.org/10.4007/annals.2015.182.1.7",
+      "read_scope": [
+        "Section 2.2: signs and 2-lifts",
+        "Section 4 interlacing selection principle",
+        "Theorems 5.3,5.5,5.6 and their proof interfaces"
+      ],
+      "use": "A precise cross-domain existence mechanism; not used to supply fixed original arithmetic support.",
+      "unmet_transfer": "Original prime indicators are fixed; no admissible arithmetic signing/2-lift family, averaged characteristic polynomial, or preservation of original N/role windows is proved.",
+      "evidence": "Primary text read; no external proof rebuild or Lean/kernel verification performed."
+    }
+  ],
+  "executed_queries": [
+    "Marcus Spielman Srivastava Interlacing Families I Bipartite Ramanujan Graphs of All Degrees theorem 1.1 arxiv 1304.4132",
+    "Interlacing Families I Bipartite Ramanujan Graphs of All Degrees erratum correction",
+    "\"Interlacing Families I\" \"erratum\"",
+    "\"Interlacing Families I\" \"correction\"",
+    "König edge coloring bipartite multigraph theorem proof original",
+    "König 1916 graphen matrizen original pdf edge colouring"
+  ],
+  "unused_candidate": "König edge coloring was searched but not used; it does not supply positive original overlap mass.",
+  "correction_scope": "No relevant formal erratum located. Author's publication list says journal version slightly improves arXiv version; this is not a claim that no corrections exist.",
+  "author_list": "https://cs-www.cs.yale.edu/homes/spielman/Research/List.html",
+  "computation_scope": "Exact polynomial identities, rational envelope thresholds and four auxiliary finite projective incidence graphs; no original asymptotic prime window certified.",
+  "original_arithmetic_mass_newly_paid": false,
+  "Goldbach_proved": false
+}
+
