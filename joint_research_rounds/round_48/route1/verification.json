@@ -1,0 +1,10 @@
+{
+  "status": "PASS_FINITE_DIAGNOSTICS_ONLY",
+  "exact_divisibility": 414000,
+  "mobius_product": 52823,
+  "restricted_mobius_convolution": 10500,
+  "prime_label_automatic_divisor": 1444,
+  "orientation_partition": 10000,
+  "exponent_audit": "PASS",
+  "note": "integer identities only; asymptotic analytic estimates not independently verified"
+}

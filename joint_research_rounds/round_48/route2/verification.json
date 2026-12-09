@@ -1,0 +1,9 @@
+{
+  "status": "NO_NEW_ARITHMETIC_PAYMENT",
+  "method": "source and fixed-centre transference audit",
+  "sources": [
+    "arXiv:1910.05187",
+    "arXiv:2207.08805"
+  ],
+  "original_ABS": "OPEN"
+}

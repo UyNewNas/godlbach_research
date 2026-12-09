@@ -1,0 +1,60 @@
+{
+  "round": 48,
+  "status": "NOT_PROVED",
+  "parent": "14efc8c63d1405315583864cd34ef9b54b69b5a4",
+  "resource_priority": {
+    "spectral": 60,
+    "ratios": 40,
+    "meaning": "research emphasis; not measured compute"
+  },
+  "subrounds": [
+    {
+      "id": "48.1",
+      "route": "spectrum",
+      "results": [
+        "effective Mobius length Y=K gcd(b,d)/d>=exp((loglog X)^3), selected larger content side, |s|<=exp((loglog X)^(5/4)): original counting fourth arbitrary log saving",
+        "includes true prime labels on selected side with Y_*<=K<=X^.17, including two-short-content blocks",
+        "direct original prime denominator rational fourth moment for K<=X^(7/40)"
+      ],
+      "scope": "fixed separable canonical windows, recovered R42 weight and original full-row Q; historical binding OPEN",
+      "open": [
+        "effective length below threshold including genuinely primitive short contents",
+        "positive-power primitive s and remaining actual signed nonzero source",
+        "historical SOURCE and original external conditions"
+      ],
+      "stop": "retain R45–47; no repeat paid zero/fixed-log or effective-length block, no claim of full nonzero payment",
+      "restart": "actual remaining signed nonzero physical estimates or verified historical mapping with remaining consumers"
+    },
+    {
+      "id": "48.2",
+      "route": "Ratios",
+      "results": [
+        "nonnegative-model Fourier transference direct admission failed for fixed N weighted cr-sparse reflection"
+      ],
+      "new_paid_original_ABS_obligations": 0,
+      "open": [
+        "original ABS, actual B coverage, T4^sep/V^-",
+        "signed fiber energy"
+      ],
+      "stop": "retain R42–47; no new necessary conditions or substitute targets as payment; stop direct exceptional-set model transfer",
+      "restart": "unchanged original fixed-N weighted arithmetic supply paying ABS or original deficit/correlation"
+    }
+  ],
+  "frozen": [
+    {
+      "id": "37.3",
+      "route": "conductor"
+    },
+    {
+      "id": "37.4",
+      "route": "P5/P7"
+    },
+    {
+      "id": "37.5",
+      "route": "quaternion/actual prime graph"
+    }
+  ],
+  "frozen_restart_file": "../round_37/stopping_signals_round37_3_5.json",
+  "verification": "Finite spectral diagnostics executed; Ratios admission audit only. No Lean, independent review or global proof.",
+  "old_rounds_37_50": "cancelled history not inherited"
+}
