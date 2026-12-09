@@ -1,0 +1,8 @@
+{
+  "status": "PASS_FINITE_DIAGNOSTICS_ONLY",
+  "real_reflection_cores": 200,
+  "nonempty_cores": 38,
+  "close_band_tests": 800,
+  "far_pair_geometry": 4652,
+  "weight_note": "integer stand-ins on true prime support; no asymptotic inference"
+}

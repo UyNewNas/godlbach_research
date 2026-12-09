@@ -1,0 +1,11 @@
+{
+  "status": "PASS_FINITE_DIAGNOSTICS_ONLY",
+  "restricted_mobius_convolution": 12000,
+  "primitive_multiplier_regrouping": 1840,
+  "primitive_boxes": 384,
+  "zero_determinant_groupings": 54,
+  "zero_near_exponent": "29/20",
+  "zero_signed_short_exponent": "29/20",
+  "zero_signed_long_exponent": "8/5",
+  "zero_signed_bad_exponent": "1223/800"
+}

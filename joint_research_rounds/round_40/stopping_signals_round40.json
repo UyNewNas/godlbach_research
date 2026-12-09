@@ -1,0 +1,63 @@
+{
+  "round": 40,
+  "status": "NOT_PROVED",
+  "parent": "231948348380a4a72de531a4bb51c59b1a8de8a0",
+  "resource_priority": {
+    "spectral": 60,
+    "ratios": 40,
+    "meaning": "research emphasis, not measured compute"
+  },
+  "subrounds": [
+    {
+      "id": "40.1",
+      "route": "spectrum",
+      "results": [
+        "zero determinant primitive-direction positive envelopes",
+        "zero / nonzero near-delta arbitrary hard pair bound V_nu^2 X^(29/20+eps)",
+        "complete unmasked separable canonical zero determinant signed energy V_nu^2 X^(8/5) log^(-A) for each fixed A"
+      ],
+      "open": [
+        "historical complete SOURCE and actual physical weights/normalization",
+        "zero-zero with additional nonseparable masks, if present",
+        "far delta/nonmatching terms",
+        "actual signed primitive basis covariance",
+        "global counting fourth moment and external hypotheses"
+      ],
+      "stop": "do not repeat paid zero-near and complete smooth zero local energy; no transfer to arbitrary masks or global 13/10 power budget",
+      "restart": "recover actual source and original weights or provide remaining signed covariance/real hard masks/other-delta bounds; original global counting measure retained"
+    },
+    {
+      "id": "40.2",
+      "route": "Ratios",
+      "results": [
+        "paid loglog-near short factor pairs at O(Z_N(1+H_N)/ell), H_N=o(ell)",
+        "separated real short/long four-distinct support"
+      ],
+      "open": [
+        "matching T4^sep upper or direct actual one-sided loss/ABS",
+        "gamma<1/2",
+        "stronger 1/t rate",
+        "signed fiber energy"
+      ],
+      "stop": "no further truncation or first moment work as substitute for actual correlation; no extension to H_N~ell or arbitrary single-edge deletion",
+      "restart": "true fixed-N short/long two-reflection correlation with original weights or sufficient actual deficit bound"
+    }
+  ],
+  "frozen": [
+    {
+      "id": "37.3",
+      "route": "conductor"
+    },
+    {
+      "id": "37.4",
+      "route": "P5/P7"
+    },
+    {
+      "id": "37.5",
+      "route": "quaternion/actual prime graph"
+    }
+  ],
+  "frozen_restart_file": "../round_37/stopping_signals_round37_3_5.json",
+  "verification": "Executed finite JS identity diagnostics; no Lean, independent review or global proof.",
+  "old_rounds_37_50": "cancelled history not inherited"
+}
