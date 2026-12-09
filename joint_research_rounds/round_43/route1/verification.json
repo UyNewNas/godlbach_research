@@ -1,0 +1,35 @@
+{
+  "status": "PASS_FINITE_DIAGNOSTICS_ONLY",
+  "exponents": {
+    "zero": {
+      "units": 800,
+      "sup": -97,
+      "L2_squared": 143,
+      "fourth": -51
+    },
+    "near": {
+      "units": 800,
+      "sup": -217,
+      "L2_squared": -97,
+      "fourth": -531
+    },
+    "wider": {
+      "units": 800,
+      "sup": -87,
+      "L2_squared": 163,
+      "fourth": -11
+    },
+    "complete": {
+      "units": 800,
+      "sup": -57,
+      "L2_squared": 223,
+      "fourth": 109
+    }
+  },
+  "projected_sparse_rank_one_fourth_units_800": -1508,
+  "nondegenerate_row_boxes": 96,
+  "actual_integer_determinant_partner_cases": 19130,
+  "distinct_reduced_fraction_spacing_cases": 35245,
+  "large_prime_divisor_cases": 4901,
+  "projection_cases": 1296
+}

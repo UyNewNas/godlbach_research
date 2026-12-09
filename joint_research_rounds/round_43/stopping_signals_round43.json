@@ -1,0 +1,63 @@
+{
+  "round": 43,
+  "status": "NOT_PROVED",
+  "parent": "7d8be94632736ba7f26eac3506bffd408b92ae80",
+  "resource_priority": {
+    "spectral": 60,
+    "ratios": 40,
+    "meaning": "research emphasis; not measured compute"
+  },
+  "subrounds": [
+    {
+      "id": "43.1",
+      "route": "spectrum",
+      "results": [
+        "actual canonical bad-row zero determinant physical counting fourth moment X^(-51/800+eps)",
+        "bad-row nonzero near X^(-531/800+eps)",
+        "bad-row nonzero delta<=X^(5/16) X^(-11/800+eps)",
+        "complete matching p|N physical fourth moment X^(-1/5)"
+      ],
+      "scope": "fixed R32 canonical matching and original bad rows, reconstructed R42 smooth weight, pre-projection source selection with full-row Q recovery; historical full source binding remains open",
+      "open": [
+        "good-row true signed physical output",
+        "bad-row far delta; full row cap gives positive 109/800",
+        "historical same-source mapping and remaining conditional inputs"
+      ],
+      "stop": "retain R42 stop; no repeat paid sparse physical subblocks; do not extend to arbitrary masks, moving selectors or full good rows",
+      "restart": "actual good-row/remaining far signed physical estimate or complete historical same-source map with remaining original consumers"
+    },
+    {
+      "id": "43.2",
+      "route": "Ratios",
+      "results": [
+        "fixed-short-factor weighted switching admission failed; at-most factor count and crd modulus do not supply original exact-two B",
+        "shift-average and same-long-variable cluster routes not admitted"
+      ],
+      "new_paid_original_ABS_obligations": 0,
+      "open": [
+        "actual fixed-N B coverage or original ABS",
+        "matching T4^sep/V^- and actual conditional parity",
+        "signed fiber energy"
+      ],
+      "stop": "retain R42; stop this switching/cluster invocation; no additional necessary conditions, first moments or truncations as positive payment",
+      "restart": "unchanged R42 true arithmetic supply paying original ABS or true original deficit/correlation"
+    }
+  ],
+  "frozen": [
+    {
+      "id": "37.3",
+      "route": "conductor"
+    },
+    {
+      "id": "37.4",
+      "route": "P5/P7"
+    },
+    {
+      "id": "37.5",
+      "route": "quaternion/actual prime graph"
+    }
+  ],
+  "frozen_restart_file": "../round_37/stopping_signals_round37_3_5.json",
+  "verification": "Executed finite spectral diagnostics; Ratios admission audit only, no new finite stand-in enumeration. No Lean, independent review or global proof.",
+  "old_rounds_37_50": "cancelled history not inherited"
+}
