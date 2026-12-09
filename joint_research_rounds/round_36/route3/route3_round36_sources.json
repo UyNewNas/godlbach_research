@@ -1,0 +1,195 @@
+{
+  "round": 36,
+  "route": "route3",
+  "date": "2026-12-09",
+  "timezone": "Asia/Shanghai",
+  "base_commit": "9802c0750a999fc4865bd2b3ed5a9f4c0fe0cbed",
+  "skill": "goldbach-research-search:goldbach-research-search",
+  "actual_claims": {
+    "p5_p7": "No original fixed-N positive mass gained. Mandatory target prime forms have affine dependence invariant under affine dummy-variable extension.",
+    "quaternion": "Original mod-3 roughness plus mod-d integrality gives 6d within-component spacing; short-window components are stars with exact normalized gap. Binary fixed-primality selection has retained/deleted leverage necessities and a candidate-only connectivity gate.",
+    "goldbach": "NOT_PROVED",
+    "lean": "NOT_RUN"
+  },
+  "sources": [
+    {
+      "id": "GT2010",
+      "title": "Linear equations in primes",
+      "authors": [
+        "Ben Green",
+        "Terence Tao"
+      ],
+      "primary_urls": [
+        "https://arxiv.org/pdf/math/0606088",
+        "https://annals.math.princeton.edu/2010/171-3/p08"
+      ],
+      "version": "arXiv:math/0606088v2, 2008-04-22; Annals 171 (2010), 1753-1850",
+      "read_coverage": [
+        "Definition 1.1 and size norm",
+        "Definition 1.5",
+        "Lemma 1.6 including proof",
+        "Main Theorem",
+        "Theorem 1.8",
+        "Section 3 uniformity statement"
+      ],
+      "exact_inputs": [
+        "nonconstant affine forms",
+        "finite complexity, equivalently no pair of linear parts parallel",
+        "fixed bound for linear coefficients; constants may scale with ambient N",
+        "matrix version excludes nonzero row-space vectors with at most two nonzero entries"
+      ],
+      "mapping": "cu*Y+dv*Z=M gives a nonzero two-support relation. Growth of c,d gives an additional coefficient-uniformity failure. Intermediate gu,gv are not misidentified as primes.",
+      "use": "definition and theorem-scope audit only; no prime-tuple asymptotic imported",
+      "refs": [
+        "turn814603199view0",
+        "turn927471391view0",
+        "turn927471391view1",
+        "turn221351220view1",
+        "turn927471391view3"
+      ],
+      "revision_search": "Exact title with correction/erratum searched. Distinct GTZ 2012 theorem has an actual 2024 erratum, separately recorded."
+    },
+    {
+      "id": "GTZ2012",
+      "title": "An inverse theorem for the Gowers U^(s+1)[N]-norm",
+      "authors": [
+        "Ben Green",
+        "Terence Tao",
+        "Tamar Ziegler"
+      ],
+      "primary_urls": [
+        "https://annals.math.princeton.edu/2012/176-2/p11",
+        "https://arxiv.org/abs/1009.3998"
+      ],
+      "version": "Annals 176 (2012), 1231-1372; paper completion must be read together with 2024 erratum",
+      "read_coverage": [
+        "official publication abstract and finite-complexity prime-tuples consequence",
+        "arXiv abstract note linking erratum"
+      ],
+      "use": "historical completion/quantifier boundary; full 2012 inverse-theorem proof not independently reaudited",
+      "exact_boundary": "Completion of GI(s) does not remove affine dependence in mandatory target forms.",
+      "refs": [
+        "turn443334513view0",
+        "turn443334513academia5"
+      ]
+    },
+    {
+      "id": "GTZ2024_ERRATUM",
+      "title": "Erratum for An inverse theorem for the Gowers U^(s+1)[N]-norm",
+      "authors": [
+        "Ben Green",
+        "Terence Tao",
+        "Tamar Ziegler"
+      ],
+      "primary_urls": [
+        "https://terrytao.wordpress.com/wp-content/uploads/2024/04/erratum-4.pdf",
+        "https://terrytao.wordpress.com/2024/04/25/erratum-for-an-inverse-theorem-for-the-gowers-us1n-norm/"
+      ],
+      "version": "Author-hosted six-page erratum, April 2024; author announcement 2024-04-25",
+      "read_coverage": [
+        "Sections 1-3 problem statements, taut filtration repair, replacement Proposition 3.1 and its use to recover Proposition 7.3",
+        "Section 4 scope and displayed group correction; not a new audit of the whole original proof",
+        "author explanation of the repaired nontrivial issues"
+      ],
+      "found_correction": true,
+      "effect": "Old Proposition 8.3 does not hold as stated; revised factorization supplies needed consequence. Reports do not use the false old proposition and do not claim no erratum exists.",
+      "refs": [
+        "turn305290198view0",
+        "turn221351220view0",
+        "turn305290198view1"
+      ]
+    },
+    {
+      "id": "SS2011",
+      "title": "Graph Sparsification by Effective Resistances",
+      "authors": [
+        "Daniel A. Spielman",
+        "Nikhil Srivastava"
+      ],
+      "primary_urls": [
+        "https://epubs.siam.org/doi/10.1137/080734029",
+        "https://www.cs.cmu.edu/~15859n/RelatedWork/Spielman-Strivastava.pdf",
+        "https://arxiv.org/pdf/0803.0929"
+      ],
+      "version": "SIAM J. Comput. 40 (2011), 1913-1926; arXiv header v4 dated 2009-11-18. Retrieved arXiv PDF also displays a 2024-11-26 front-page date; no claim that this denotes a new theorem version.",
+      "read_coverage": [
+        "Section 1.1 independent with-replacement weighted sampling and Theorem 1",
+        "Section 2.3 effective resistance",
+        "Section 3 Lemma 3 projection matrix and Lemma 4 comparison"
+      ],
+      "exact_inputs": [
+        "random sampling probabilities proportional to w_e R_e",
+        "independent samples with replacement",
+        "chosen conductance scaled by 1/(q p_e) and repeated samples accumulated",
+        "the theorem concludes a probabilistic full quadratic-form approximation"
+      ],
+      "mapping": "Only the projection/effective-resistance representation transfers. The original arithmetic selection I_e is fixed by true primality and retains original weights; sampling/existence theorem is not applied.",
+      "own_derivations": [
+        "retained tau <= (1+epsilon)rho",
+        "deleted tau <= 1-(1-epsilon)rho",
+        "low-leverage subgraph must connect every original candidate component",
+        "sum tau=rank gives a cardinality bound, not an unpriced mass deletion"
+      ],
+      "refs": [
+        "turn814603199view1",
+        "turn814603199view2",
+        "turn814603199view3",
+        "turn443334513view1"
+      ],
+      "revision_search": "Exact title with correction/erratum searched; no formal revision changing the used projection identity retrieved. Not a claim of absence of all errata."
+    },
+    {
+      "id": "TU1964_TRIAGED",
+      "title": "On the representation of large even integers as sums of two almost primes. I",
+      "authors": [
+        "Akiyo Togashi",
+        "Saburo Uchiyama"
+      ],
+      "primary_urls": [
+        "https://eprints.lib.hokudai.ac.jp/repo/huscap/all/56055/JFSHIU_18_N1-2_060-068.pdf"
+      ],
+      "version": "Journal of the Faculty of Science Hokkaido University, Ser. 1 Mathematics, 18(1-2), 060-068 (1964)",
+      "read_coverage": [
+        "opening theorem and definition of total prime-factor count; not full proof audit"
+      ],
+      "exact_conclusion": "Every sufficiently large even integer is a sum of two integers having at most three prime factors.",
+      "rejection_reason": "Does not give exactly three distinct prime factors on each side, prescribed P5/P7 factor windows, or a pair of actual return points with original weights. Not admitted as a positive-mass supplier.",
+      "refs": [
+        "turn131325661view2"
+      ]
+    }
+  ],
+  "searches": [
+    "sum of two E3 numbers prescribed prime factors Goldbach almost primes three prime factors theorem",
+    "\"p_1p_2p_3\" \"p_4p_5p_6\" Goldbach",
+    "\"Goldbach\" \"E_3\" numbers",
+    "\"Spielman\" \"Srivastava\" effective resistance sparsification theorem 1.1 pdf",
+    "Green Tao Ziegler inverse theorem Gowers U s+1 norm Annals 2012 primary theorem linear equations primes",
+    "\"Graph Sparsification by Effective Resistances\" erratum correction",
+    "\"Linear equations in primes\" erratum correction",
+    "\"Green\" \"Tao\" \"Linear equations in primes\" \"correction\"",
+    "\"An inverse theorem for the Gowers\" \"erratum\""
+  ],
+  "verification": {
+    "method": "Python standard library; exact integer primality/factorization, Fraction matrix arithmetic and exponential-series bounds",
+    "finite_box": {
+      "N": 100000570,
+      "d": 83,
+      "e": 89,
+      "I": [
+        307,
+        797
+      ],
+      "J": [
+        809,
+        3001
+      ]
+    },
+    "excluded_claims": [
+      "No extrapolation to sufficiently large N",
+      "No claim full upstream lambda list or inner cover supplied",
+      "No random surrogate for original reflected-prime indicators",
+      "No finite experiment counted as asymptotic prime correlation"
+    ]
+  }
+}

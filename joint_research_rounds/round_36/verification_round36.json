@@ -1,0 +1,96 @@
+{
+  "schema_version": 1,
+  "round": 36,
+  "date": "2026-12-09",
+  "timezone": "Asia/Shanghai",
+  "status": "PASS_REPLAY_AND_BINDINGS",
+  "proof_status": "NOT_PROVED",
+  "base_commit": "9802c0750a999fc4865bd2b3ed5a9f4c0fe0cbed",
+  "runtime": "Python 3.9+ standard library; child interpreters use -I",
+  "execution": "Isolated temporary copy; no network; exact frozen JSON comparison",
+  "jobs": [
+    {
+      "script": "conductor_round36_certificate.py",
+      "certificate": "conductor_round36_certificate.json",
+      "returncode": 0,
+      "certificate_status": "PASS_FINITE_RATIONAL_CHECKS",
+      "frozen_bytes_match": true,
+      "certificate_sha256": "d240a7300a1adb616e65468aec3d3d52a593e3685b2a4019e90f2e7307dfbc51"
+    },
+    {
+      "script": "route1/spectral_round36_certificate.py",
+      "certificate": "route1/spectral_round36_certificate.json",
+      "returncode": 0,
+      "certificate_status": "FINITE_CHECKS_PASS_NOT_GOLDBACH_PROOF",
+      "frozen_bytes_match": true,
+      "certificate_sha256": "50d8c520aaf1b9b168162972dad1be298fba353ea9048d2ee40b0e76d15f2477"
+    },
+    {
+      "script": "route2/ratios_round36_certificate.py",
+      "certificate": "route2/ratios_round36_certificate.json",
+      "returncode": 0,
+      "certificate_status": "PASS",
+      "frozen_bytes_match": true,
+      "certificate_sha256": "465f17f839d6e5a1828cdcb488a82d1bf29e6e909cdde669e2be3d0f32430ac0"
+    },
+    {
+      "script": "route3/route3_round36_certificate.py",
+      "certificate": "route3/route3_round36_certificate.json",
+      "returncode": 0,
+      "certificate_status": "PASS",
+      "frozen_bytes_match": true,
+      "certificate_sha256": "2e20c955c5bc604e2bef1212a1ac890eb022cf40ed006b21204df21e956dbb1c"
+    }
+  ],
+  "manuscript_sha256": {
+    "conductor_round36.md": "942b3b1be2db87f4c25d17d500155f7272b5c5975fe2ffbf5860ab95006890f2",
+    "route1/spectral_round36.md": "ffea9275aac68d8fb2ff2eaa28618c719578e1b3ba70cae588dd219ae711c24a",
+    "route2/ratios_round36.md": "a6c754c41d5b0198a14feb7b532a991a27ffffc7d805bad5cbdaf96c4c95cba7",
+    "route3/p7_round36.md": "992d3ab3f1b7216c77100423fa82ea5e78fdace55ab7d7f054bed0f2cbc53e29",
+    "route3/quaternion_round36.md": "2b73425dd5a2da4ab8d588b31eaec3ffbc1e96a6075eae270091cc422407727e"
+  },
+  "review_bindings": "PASS",
+  "reviews": [
+    {
+      "path": "route1/review_conductor_round36.md",
+      "sha256": "23fc5364bc79f3d05e47a2ac4581ea4525c8c1667c1c49c21a697b63685ec773",
+      "bound_manuscripts": [
+        "conductor_round36.md"
+      ]
+    },
+    {
+      "path": "route2/review_spectral_round36.md",
+      "sha256": "f897f4d4a59280d2cab411b40a91d3d8d61614dc679217a2716b268aea009033",
+      "bound_manuscripts": [
+        "route1/spectral_round36.md"
+      ]
+    },
+    {
+      "path": "route3/review_ratios_round36.md",
+      "sha256": "11dadff0a7fa469c5554fdd421074e18725c44e7fcb4a1020d9a835b475c4d8a",
+      "bound_manuscripts": [
+        "route2/ratios_round36.md"
+      ]
+    },
+    {
+      "path": "review_root_round36.md",
+      "sha256": "54cf6cab12224701b77e70970fa1d8269ffd4cc53fd3d0bced6439562847a202",
+      "bound_manuscripts": [
+        "route1/spectral_round36.md",
+        "route2/ratios_round36.md",
+        "route3/p7_round36.md",
+        "route3/quaternion_round36.md"
+      ]
+    }
+  ],
+  "utf8_and_control_bytes": "PASS",
+  "manifest_policy": "If present, manifest_round36.json is checked before replay, including inventory. Initial archival bootstrap precedes manifest creation.",
+  "limits": [
+    "Finite diagnostics do not prove infinite-parameter prime estimates.",
+    "Manuscript cross-reading by separate agents is not human peer review.",
+    "No Lean, nanoda or external formal supplier was executed.",
+    "Inherited source and normalization dependencies keep their original scope.",
+    "HM12 stays conditional and is unused in the new spectral cubic estimate.",
+    "No fixed-N Goldbach positivity, effective final threshold or complete finite coverage is certified."
+  ]
+}

@@ -6,7 +6,7 @@
 
 ## 最新归档
 
-当前可恢复的联合轮次为 **24—35**。最新报告：[第 35 轮](round_35/Goldbach_Round35_20261209.md)，停止与重开条件：[R35 停止信号](round_35/stopping_signals_round35.json)。第 35 轮的有限检查可直接运行，不依赖先恢复历史；其一般数学输入仍按稿内固定链接继承。
+当前可恢复的联合轮次为 **24—36**。最新报告：[第 36 轮](round_36/Goldbach_Round36_20261209.md)，停止与重开条件：[R36 停止信号](round_36/stopping_signals_round36.json)。第 36 轮的有限检查可直接运行，不依赖先恢复历史；其一般数学输入仍按稿内固定链接继承。
 
 ## 编号与旧分支的关系
 
@@ -27,8 +27,8 @@
 例如从仓库根执行：
 
 ```bash
-python3 tools/restore_joint_round.py 35 /tmp/goldbach-restored-round35
-python3 /tmp/goldbach-restored-round35/reproduce_round35.py
+python3 tools/restore_joint_round.py 36 /tmp/goldbach-restored-round36
+python3 /tmp/goldbach-restored-round36/reproduce_round36.py
 ```
 
 目标目录必须为空。恢复和验证检查文件身份、依赖记录及限定审查绑定，不认证未证的算术命题，不运行 Lean，不把节点数当作证明完成百分比。

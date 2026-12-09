@@ -1,0 +1,484 @@
+{
+  "round": 36,
+  "route": "route3",
+  "base_commit": "9802c0750a999fc4865bd2b3ed5a9f4c0fe0cbed",
+  "status": "PASS",
+  "goldbach": "NOT_PROVED",
+  "proof_scope": "exact finite checks; universal mathematical arguments are in reports",
+  "target_forms": {
+    "target_conservation_polynomial": "IDENTICAL_ZERO",
+    "mandatory_linear_parts": [
+      "2dv",
+      "-2cu"
+    ],
+    "signed_sample": {
+      "c": 5,
+      "d": 7,
+      "u": 1,
+      "v": -2,
+      "x": 31,
+      "z": 11,
+      "M": 1
+    },
+    "local_roots_up_to_97": [
+      {
+        "prime": 2,
+        "bad_residues": 0
+      },
+      {
+        "prime": 3,
+        "bad_residues": 2
+      },
+      {
+        "prime": 5,
+        "bad_residues": 1
+      },
+      {
+        "prime": 7,
+        "bad_residues": 1
+      },
+      {
+        "prime": 11,
+        "bad_residues": 2
+      },
+      {
+        "prime": 13,
+        "bad_residues": 2
+      },
+      {
+        "prime": 17,
+        "bad_residues": 2
+      },
+      {
+        "prime": 19,
+        "bad_residues": 2
+      },
+      {
+        "prime": 23,
+        "bad_residues": 2
+      },
+      {
+        "prime": 29,
+        "bad_residues": 2
+      },
+      {
+        "prime": 31,
+        "bad_residues": 2
+      },
+      {
+        "prime": 37,
+        "bad_residues": 2
+      },
+      {
+        "prime": 41,
+        "bad_residues": 2
+      },
+      {
+        "prime": 43,
+        "bad_residues": 2
+      },
+      {
+        "prime": 47,
+        "bad_residues": 2
+      },
+      {
+        "prime": 53,
+        "bad_residues": 2
+      },
+      {
+        "prime": 59,
+        "bad_residues": 2
+      },
+      {
+        "prime": 61,
+        "bad_residues": 2
+      },
+      {
+        "prime": 67,
+        "bad_residues": 2
+      },
+      {
+        "prime": 71,
+        "bad_residues": 2
+      },
+      {
+        "prime": 73,
+        "bad_residues": 2
+      },
+      {
+        "prime": 79,
+        "bad_residues": 2
+      },
+      {
+        "prime": 83,
+        "bad_residues": 2
+      },
+      {
+        "prime": 89,
+        "bad_residues": 2
+      },
+      {
+        "prime": 97,
+        "bad_residues": 2
+      }
+    ],
+    "scope": "algebra and local root diagnostics, not prime-pair supply"
+  },
+  "mod3": {
+    "admissible_nonzero_mod3_cases": 16,
+    "forced_product_identity": "PASS"
+  },
+  "finite_arithmetic_box": {
+    "N": 100000570,
+    "d": 83,
+    "e": 89,
+    "I": [
+      307,
+      797
+    ],
+    "J": [
+      809,
+      3001
+    ],
+    "Y_check": {
+      "X_exact": "200001140/3",
+      "Y_interval_proved": [
+        "3",
+        "83"
+      ],
+      "exp_43_over_10_upper_below_83": true,
+      "exp_1849_over_100_lower_above_X": true,
+      "method": "rational Taylor sums with explicit geometric remainder"
+    },
+    "candidate_definition": "prime p,q; N/3<=dk<N/2; gcd(dk,epq)=1; squarefree k with least prime factor>83",
+    "common_weight": 1,
+    "edges": [
+      {
+        "p": 331,
+        "q": 1741,
+        "k": 586897,
+        "factors": [
+          586897
+        ],
+        "prime_edge": true
+      },
+      {
+        "p": 331,
+        "q": 2239,
+        "k": 410143,
+        "factors": [
+          410143
+        ],
+        "prime_edge": true
+      },
+      {
+        "p": 347,
+        "q": 1721,
+        "k": 564469,
+        "factors": [
+          163,
+          3463
+        ],
+        "prime_edge": false
+      },
+      {
+        "p": 359,
+        "q": 1823,
+        "k": 503059,
+        "factors": [
+          587,
+          857
+        ],
+        "prime_edge": false
+      },
+      {
+        "p": 389,
+        "q": 1877,
+        "k": 421891,
+        "factors": [
+          421891
+        ],
+        "prime_edge": true
+      },
+      {
+        "p": 457,
+        "q": 1249,
+        "k": 592771,
+        "factors": [
+          613,
+          967
+        ],
+        "prime_edge": false
+      },
+      {
+        "p": 547,
+        "q": 1201,
+        "k": 500389,
+        "factors": [
+          500389
+        ],
+        "prime_edge": true
+      },
+      {
+        "p": 593,
+        "q": 1259,
+        "k": 404269,
+        "factors": [
+          404269
+        ],
+        "prime_edge": true
+      },
+      {
+        "p": 653,
+        "q": 1109,
+        "k": 428299,
+        "factors": [
+          428299
+        ],
+        "prime_edge": true
+      },
+      {
+        "p": 683,
+        "q": 983,
+        "k": 484903,
+        "factors": [
+          97,
+          4999
+        ],
+        "prime_edge": false
+      }
+    ],
+    "vertices": 19,
+    "candidate_components": 9,
+    "actual_components_on_same_vertices": 13,
+    "candidate_edges": 10,
+    "actual_prime_edges": 6,
+    "lambda0_exact": "1",
+    "tau_conn_exact": "1",
+    "leverage_sum_exact": "10",
+    "components": [
+      {
+        "left": [
+          331
+        ],
+        "right": [
+          1741,
+          2239
+        ],
+        "normalized_characteristic_polynomial_desc": [
+          "1",
+          "-3",
+          "2",
+          "0"
+        ],
+        "edge_leverages": [
+          "1",
+          "1"
+        ]
+      },
+      {
+        "left": [
+          347
+        ],
+        "right": [
+          1721
+        ],
+        "normalized_characteristic_polynomial_desc": [
+          "1",
+          "-2",
+          "0"
+        ],
+        "edge_leverages": [
+          "1"
+        ]
+      },
+      {
+        "left": [
+          359
+        ],
+        "right": [
+          1823
+        ],
+        "normalized_characteristic_polynomial_desc": [
+          "1",
+          "-2",
+          "0"
+        ],
+        "edge_leverages": [
+          "1"
+        ]
+      },
+      {
+        "left": [
+          389
+        ],
+        "right": [
+          1877
+        ],
+        "normalized_characteristic_polynomial_desc": [
+          "1",
+          "-2",
+          "0"
+        ],
+        "edge_leverages": [
+          "1"
+        ]
+      },
+      {
+        "left": [
+          457
+        ],
+        "right": [
+          1249
+        ],
+        "normalized_characteristic_polynomial_desc": [
+          "1",
+          "-2",
+          "0"
+        ],
+        "edge_leverages": [
+          "1"
+        ]
+      },
+      {
+        "left": [
+          547
+        ],
+        "right": [
+          1201
+        ],
+        "normalized_characteristic_polynomial_desc": [
+          "1",
+          "-2",
+          "0"
+        ],
+        "edge_leverages": [
+          "1"
+        ]
+      },
+      {
+        "left": [
+          593
+        ],
+        "right": [
+          1259
+        ],
+        "normalized_characteristic_polynomial_desc": [
+          "1",
+          "-2",
+          "0"
+        ],
+        "edge_leverages": [
+          "1"
+        ]
+      },
+      {
+        "left": [
+          653
+        ],
+        "right": [
+          1109
+        ],
+        "normalized_characteristic_polynomial_desc": [
+          "1",
+          "-2",
+          "0"
+        ],
+        "edge_leverages": [
+          "1"
+        ]
+      },
+      {
+        "left": [
+          683
+        ],
+        "right": [
+          983
+        ],
+        "normalized_characteristic_polynomial_desc": [
+          "1",
+          "-2",
+          "0"
+        ],
+        "edge_leverages": [
+          "1"
+        ]
+      }
+    ],
+    "comparison_test": {
+      "rho": "1/4",
+      "epsilon": "1/2",
+      "lower": "1/8",
+      "upper": "3/8",
+      "witnesses": [
+        {
+          "leaf_q": 1741,
+          "candidate_cut_energy": "1",
+          "actual_cut_energy": "1",
+          "violated_side": "upper"
+        },
+        {
+          "leaf_q": 2239,
+          "candidate_cut_energy": "1",
+          "actual_cut_energy": "1",
+          "violated_side": "upper"
+        },
+        {
+          "leaf_q": 1721,
+          "candidate_cut_energy": "1",
+          "actual_cut_energy": "0",
+          "violated_side": "lower"
+        },
+        {
+          "leaf_q": 1823,
+          "candidate_cut_energy": "1",
+          "actual_cut_energy": "0",
+          "violated_side": "lower"
+        },
+        {
+          "leaf_q": 1877,
+          "candidate_cut_energy": "1",
+          "actual_cut_energy": "1",
+          "violated_side": "upper"
+        },
+        {
+          "leaf_q": 1249,
+          "candidate_cut_energy": "1",
+          "actual_cut_energy": "0",
+          "violated_side": "lower"
+        },
+        {
+          "leaf_q": 1201,
+          "candidate_cut_energy": "1",
+          "actual_cut_energy": "1",
+          "violated_side": "upper"
+        },
+        {
+          "leaf_q": 1259,
+          "candidate_cut_energy": "1",
+          "actual_cut_energy": "1",
+          "violated_side": "upper"
+        },
+        {
+          "leaf_q": 1109,
+          "candidate_cut_energy": "1",
+          "actual_cut_energy": "1",
+          "violated_side": "upper"
+        },
+        {
+          "leaf_q": 983,
+          "candidate_cut_energy": "1",
+          "actual_cut_energy": "0",
+          "violated_side": "lower"
+        }
+      ]
+    },
+    "scope": "explicit finite arithmetic box; NOT an asymptotic original inner cover"
+  },
+  "bound_files_sha256": {
+    "p7_round36.md": "992d3ab3f1b7216c77100423fa82ea5e78fdace55ab7d7f054bed0f2cbc53e29",
+    "quaternion_round36.md": "2b73425dd5a2da4ab8d588b31eaec3ffbc1e96a6075eae270091cc422407727e",
+    "route3_round36_sources.json": "b5eab4d6c869acfa74dfafd2cb27523e3307f58cb8e3ff35dd4c0c097ea384bf",
+    "route3_round36_certificate.py": "8d51b23d51f25dc96f8391fcd7ac88e8dc3fe9b22e2d08334c32a580eadc263d"
+  }
+}

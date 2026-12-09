@@ -1,0 +1,77 @@
+{
+  "round": 36,
+  "date": "2026-12-09",
+  "timezone": "Asia/Shanghai",
+  "parent_commit": "9802c0750a999fc4865bd2b3ed5a9f4c0fe0cbed",
+  "status": "PRIMARY_SOURCES_SCOPED_NO_GLOBAL_GOLDBACH_PROOF",
+  "sources": [
+    {
+      "id": "S36-INTERNAL-R35",
+      "kind": "frozen_internal_research_record",
+      "url": "https://github.com/UyNewNas/godlbach_research/blob/9802c0750a999fc4865bd2b3ed5a9f4c0fe0cbed/joint_research_rounds/round_35/route1/spectral_round35.md",
+      "local_sha256": "7426213496faa365c6bbbeec1b8c9bc2894416a2f0f8a06c89f94784ab89d110",
+      "read_scope": "Full relevant manuscript: original canonical F/Q/Z and selectors, positive majorant, wrapped D8/P8, full h4, low-mode price, and conditional HM12 boundary.",
+      "admission": "Input definitions and inherited estimates, with their canonical/ND/near-delta/source limitations explicitly preserved.",
+      "not_admitted": "A full historical source closure, V_nu supplier, or global Goldbach theorem. Prior Shoal observations are not re-verified here."
+    },
+    {
+      "id": "S36-GILBERT-RZESZOTNIK",
+      "kind": "primary_peer_reviewed_mathematical_paper",
+      "authors": ["John Gilbert", "Ziemowit Rzeszotnik"],
+      "title": "The norm of the Fourier transform on finite abelian groups",
+      "version": "Annales de l'Institut Fourier 60(4) (2010), 1317-1346, published PDF",
+      "doi": "10.5802/aif.2556",
+      "url": "https://numdam.org/item/10.5802/aif.2556.pdf",
+      "publication_url": "https://aif.centre-mersenne.org/item/AIF_2010__60_4_1317_0/",
+      "web_ref": "turn254564987view0",
+      "read_scope": "PDF pages 1-7; section 1 counting-measure and unitary-Fourier definitions; Theorem 2.1 on printed p.1320; Riesz-Thorin formulation, Proposition 3.1, and start of Proposition 4.1.",
+      "exact_input": "At domain exponent 3/2 and range exponent 3, the unitary Fourier operator with counting measures has norm |G|^(-1/6). Rescaling the inverse Fourier transform to 1/|G| yields norm 1 from normalized-character L^(3/2) to counting-row l^3.",
+      "transfer_proved_here": "The manuscript also derives this normalization directly by interpolation of the L1-to-l_infinity and L2-to-l2 endpoints. It combines it with arithmetic D8/P8/M6/h4 bounds, rather than attributing arithmetic savings to the universal operator norm.",
+      "negative_check": "A nonprincipal quadratic character gives exact equality even after removing the principal coefficient and even as the center of a nonnegative row function.",
+      "not_admitted": "Any universal extra p^(-eta), any assertion of arithmetic independence, or Euclidean Gaussian stability in the actual prime-product setting."
+    },
+    {
+      "id": "S36-MADIMAN-XU",
+      "kind": "primary_preprint_comparison_only",
+      "authors": ["Mokshay Madiman", "Peng Xu"],
+      "title": "The norm of the Fourier transform on compact or discrete abelian groups",
+      "version": "arXiv:1611.04692v1, 2016-11-15; later J. Fourier Anal. Appl. 26 (2020), 37",
+      "url": "https://arxiv.org/pdf/1611.04692",
+      "doi": "10.1007/s00041-020-09737-7",
+      "web_ref": "turn337460996view0",
+      "read_scope": "Introduction and normalization context, PDF pages 0-3.",
+      "admission": "Cross-domain search comparison only; finite-group result is sourced directly from Gilbert-Rzeszotnik.",
+      "not_admitted": "No theorem from an infinite compact/discrete setting is used as a new prime-correlation estimate."
+    },
+    {
+      "id": "S36-HM12-BOUNDARY",
+      "kind": "inherited_conditional_supplier_not_used",
+      "authors": ["Barnabas Szabo"],
+      "title": "High moments of theta functions and character sums",
+      "version": "arXiv:2303.14561v1; Mathematika 70 (2024), e12242",
+      "url": "https://arxiv.org/pdf/2303.14561",
+      "doi": "10.1112/mtk.12242",
+      "read_scope": "Theorem 3 and scope were read and independently reviewed in R35; R36 inherits that dependency label and does not claim a new theorem audit.",
+      "admission": "Only as the previously recorded conditional GRH supplier for nonprincipal initial-interval moments. R36's new cubic estimate does not use it.",
+      "not_admitted": "No GRH proof, prime-weighted high moment, Mobius-weighted high moment, arbitrary correlated-weight transfer, or unconditional Goldbach conclusion."
+    }
+  ],
+  "search_log": [
+    "Hausdorff Young inequality finite abelian groups normalized Fourier transform sharp subgroup Christ",
+    "finite groups Hausdorff Young inequality nonlinear large deviations convolution arithmetic character sums correction",
+    "Gilbert Rzeszotnik norm of the Fourier transform 2010 Fourier 1317 1346 pdf",
+    "Gilbert Rzeszotnik Fourier finite abelian groups erratum correction"
+  ],
+  "reverse_search_result": "No relevant primary correction to the used finite-group normalization or theorem statement was found in this search. This is a coverage statement, not proof that no correction exists.",
+  "own_new_proofs": [
+    "Uniform no-wrap M6 throughout K>=X^beta with beta>17/120, including the top of the support.",
+    "D8/P8/M6/h4 plus correctly normalized inverse HY gives the centered row cubic estimate.",
+    "Dyadic Minkowski, two-side positive-event transfer, and the same original F/Q/Z low-mode price.",
+    "Exact method-family obstruction at beta<=7/48 for all fixed integer moment allocations and their log-convex interpolations."
+  ],
+  "unverified_or_not_done": [
+    "No Lean compilation in R36 route1.",
+    "No independent admission of external GRH-proof announcements or Shoal implementations.",
+    "No closure of the remaining middle-square event, inverse-F correlation, cross-modulus signed estimate, or global strong Goldbach theorem."
+  ]
+}

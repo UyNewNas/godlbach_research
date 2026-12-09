@@ -1,0 +1,142 @@
+{
+  "round": 36,
+  "route": "ratios",
+  "date": "2026-12-09",
+  "timezone": "Asia/Shanghai",
+  "baseline": "9802c0750a999fc4865bd2b3ed5a9f4c0fe0cbed",
+  "sources": [
+    {
+      "id": "S1",
+      "authors": "Ben Green; Terence Tao",
+      "title": "Restriction theory of the Selberg sieve, with applications",
+      "version": "Journal de théorie des nombres de Bordeaux 18(1), 147–182 (2006); journal PDF, 37 pages including cover",
+      "url": "https://www.numdam.org/item/JTNB_2006__18_1_147_0.pdf",
+      "doi": "10.5802/jtnb.538",
+      "read": "Section 7, Lemmas 7.7 and 7.8, equation (7.16), adjacent finite-weight proofs and G(R) estimate",
+      "verification": "primary full text; selected local proof independently reproduced",
+      "use": "Finite Selberg lambda construction and |lambda_d|<=1. Moving c,N uniformity and deliberately crude interval remainder are established in the R36 report, not assumed from a fixed-polynomial theorem.",
+      "limits": "No lower bound for B_c; no restriction theorem is called to provide the six-prime correlation.",
+      "web_refs": [
+        "turn431181233view0",
+        "turn597409013view4",
+        "turn127225854view0"
+      ]
+    },
+    {
+      "id": "S2",
+      "authors": "Shahar Mendelson",
+      "title": "Learning without concentration",
+      "version": "COLT 2014, PMLR 35:25–39; conference PDF 15 pages",
+      "url": "https://proceedings.mlr.press/v35/mendelson14.pdf",
+      "read": "Introduction independent-sample framework; Definition 2.1; Assumption 2.1; Theorem 2.2",
+      "verification": "primary full text; theorem hypotheses and quantifiers checked",
+      "use": "Cross-domain candidate: lower-tail quadratic control, rather than two-sided concentration. Only the deterministic lower-deficit inequality is used.",
+      "limits": "Independent samples, weak small-ball condition and local multiplier/Rademacher complexities are not verified for the arithmetic family. Randomly resampling cores does not force the fixed population deficit to vanish. The 2015 journal version was not read.",
+      "web_refs": [
+        "turn258030196view0",
+        "turn127225854view1",
+        "turn127225854view2"
+      ]
+    },
+    {
+      "id": "S3",
+      "authors": "Ben Green; Terence Tao",
+      "title": "Linear equations in primes",
+      "version": "Actual retrieved PDF arXiv:math/0606088v2, 22 April 2008; 84 pages",
+      "url": "https://arxiv.org/pdf/math/0606088",
+      "read": "Lemma 1.6, Theorem 1.8 nondegeneracy conditions, fixed-parameter uniformity",
+      "verification": "primary full text; exact admissibility criterion read",
+      "use": "Tests whether four distinct rough primes remove the binary dependence obstruction. After freezing multiplicative variables the pairs s,N-crs have parallel linear parts, so finite complexity fails.",
+      "limits": "No asymptotic theorem from the historical conditional version is used; no claim that the historical conditional status describes the current literature.",
+      "web_refs": [
+        "turn604847290view0",
+        "turn416060499view0",
+        "turn416060499view1"
+      ]
+    },
+    {
+      "id": "S4",
+      "authors": "Alexandru Pascadi",
+      "title": "On the exponents of distribution of primes and smooth numbers",
+      "version": "arXiv:2505.00653v2, 29 June 2025",
+      "url": "https://arxiv.org/html/2505.00653v2",
+      "read": "Definition 1.1 and Theorem 1.3",
+      "verification": "primary full text; theorem scope rechecked from R35",
+      "use": "Checks fixed a, 5/8-epsilon triply well-factorable prime distribution statement; implicit constant retains a dependence.",
+      "limits": "Cannot set fixed a=N uniformly without an additional theorem; smooth-number arbitrary-weight result is a different sequence.",
+      "web_refs": [
+        "turn258030196view2",
+        "turn416060499view2"
+      ]
+    },
+    {
+      "id": "S5",
+      "authors": "Jared Duker Lichtman; appendix with Sary Drappeau",
+      "title": "Primes in arithmetic progressions to large moduli, and Goldbach beyond the square-root barrier",
+      "version": "Actual retrieved PDF arXiv:2309.08522v1, 30 August 2023; not asserted latest",
+      "url": "https://arxiv.org/pdf/2309.08522",
+      "read": "Theorem 1.7 equation (1.7), residue sup 0<|a|<x^(1+epsilon), theta dependence and footnote 4",
+      "verification": "primary full text; exact moving-residue theorem rechecked",
+      "use": "Admissible moving a=N single-prime input at (5-theta)/8-epsilon=153/256-epsilon for theta=7/32, subject to triply well-factorable modulus weights.",
+      "limits": "Does not directly cover gamma>=153/256 cores or the original two-reflection centered moment. No statement of globally best known level.",
+      "web_refs": [
+        "turn258030196view3",
+        "turn604847290view3"
+      ]
+    }
+  ],
+  "search_log": [
+    {
+      "queries": [
+        "\"Learning without Concentration\" Mendelson correction erratum",
+        "\"Restriction theory of the Selberg sieve\" correction erratum"
+      ],
+      "result": "No primary correction affecting the selected statements retrieved. A Green publications-page hit was followed and its 2024 erratum belongs to the inverse Gowers theorem, not the Selberg-sieve paper.",
+      "refs": [
+        "turn431181233search0",
+        "turn597409013view2",
+        "turn127225854view3"
+      ]
+    },
+    {
+      "queries": [
+        "\"Linear equations in primes\" \"erratum\"",
+        "\"2505.00653\" correction erratum",
+        "\"2309.08522\" correction erratum"
+      ],
+      "result": "No primary correction of the cited finite criterion or selected distribution statements retrieved. Adjacent 2014 Green–Tao erratum concerns polynomial orbits, not the present linear algebra lemma. Absence of retrieval does not prove no correction exists.",
+      "refs": [
+        "turn701604750search9",
+        "turn127225854view3"
+      ]
+    },
+    {
+      "queries": [
+        "\"Goldbach\" \"semiprimes\" \"mean square\"",
+        "\"primes\" \"N - crs\"",
+        "\"Goldbach\" \"dispersion\" \"semiprimes\" \"fixed\"",
+        "primes semiprimes dispersion method moving residue well factorable",
+        "Green Tao linear equations primes finite complexity coefficients bounded convex body theorem 2010"
+      ],
+      "result": "No primary theorem with all fixed-N, all-core, original-weight, centered six-prime moment hypotheses was found. Unreviewed claims and third-party proof reports are not arithmetic suppliers.",
+      "refs": [
+        "turn241336741search5",
+        "turn843438204search3",
+        "turn843438204search4"
+      ]
+    }
+  ],
+  "inherited_dependencies": [
+    {
+      "path": "joint_research_rounds/round_29/route2/ratios_round29.md",
+      "claim": "Frozen source normalization Z_N=h_N delta N S(N), h_N->11/27, used only to normalize new positive error bounds.",
+      "verification": "Repository text re-read at baseline; the upstream analytic proof is not re-proved or promoted beyond its recorded status here."
+    },
+    {
+      "path": "joint_research_rounds/round_35/route2/ratios_round35.md",
+      "claim": "Original A,B,A^kappa,J,rho,ABS definitions; all labels and same-N support retained.",
+      "verification": "Full definitions and preceding open gates re-read."
+    }
+  ],
+  "conclusion": "The full arithmetic supplier is not closed. New proofs are the uniform positive envelope, deterministic transfer, and negligible overlapping-rough-prime sectors; the centered all-distinct combination remains open."
+}

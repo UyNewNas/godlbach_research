@@ -1,0 +1,209 @@
+{
+  "round": 36,
+  "route": "ratios",
+  "status": "PASS",
+  "arithmetic": "integers and Fraction only",
+  "scope": "new finite algebra and actual-prime incidence checks, not an asymptotic or a proof of Goldbach",
+  "baseline": "9802c0750a999fc4865bd2b3ed5a9f4c0fe0cbed",
+  "selberg": {
+    "cases": 114,
+    "exact_root_checks": 1654,
+    "all_exact_identities": true,
+    "examples": [
+      {
+        "N": 120,
+        "c": 7,
+        "z": 2,
+        "G": "2",
+        "Q": "1/2",
+        "prime_pairs": 2,
+        "sieve_sum": "3",
+        "error_budget": "4"
+      },
+      {
+        "N": 120,
+        "c": 7,
+        "z": 3,
+        "G": "5/2",
+        "Q": "2/5",
+        "prime_pairs": 2,
+        "sieve_sum": "64/25",
+        "error_budget": "144/25"
+      },
+      {
+        "N": 120,
+        "c": 7,
+        "z": 5,
+        "G": "11/4",
+        "Q": "4/11",
+        "prime_pairs": 2,
+        "sieve_sum": "298/121",
+        "error_budget": "900/121"
+      }
+    ]
+  },
+  "prime_power_guard": {
+    "N": 100,
+    "c": 3,
+    "nu_by_prime_power": {
+      "2": [
+        1,
+        2,
+        2,
+        4
+      ],
+      "5": [
+        1,
+        5,
+        5
+      ]
+    },
+    "point": "nu(p)=1 is not asserted for higher powers"
+  },
+  "lower_deficit": {
+    "cases": 5760,
+    "strict_bad_cut_zero_A_and_all_weights": true
+  },
+  "incidence": {
+    "families": [
+      {
+        "N": 240,
+        "y": 2,
+        "D": 38,
+        "cores": 9,
+        "nonempty": 0,
+        "edges": 0,
+        "diagonal": 0,
+        "shared": 0,
+        "disjoint": 0
+      },
+      {
+        "N": 240,
+        "y": 3,
+        "D": 38,
+        "cores": 9,
+        "nonempty": 0,
+        "edges": 0,
+        "diagonal": 0,
+        "shared": 0,
+        "disjoint": 0
+      },
+      {
+        "N": 240,
+        "y": 5,
+        "D": 38,
+        "cores": 9,
+        "nonempty": 0,
+        "edges": 0,
+        "diagonal": 0,
+        "shared": 0,
+        "disjoint": 0
+      },
+      {
+        "N": 600,
+        "y": 2,
+        "D": 71,
+        "cores": 17,
+        "nonempty": 0,
+        "edges": 0,
+        "diagonal": 0,
+        "shared": 0,
+        "disjoint": 0
+      },
+      {
+        "N": 600,
+        "y": 3,
+        "D": 71,
+        "cores": 17,
+        "nonempty": 0,
+        "edges": 0,
+        "diagonal": 0,
+        "shared": 0,
+        "disjoint": 0
+      },
+      {
+        "N": 600,
+        "y": 5,
+        "D": 71,
+        "cores": 17,
+        "nonempty": 0,
+        "edges": 0,
+        "diagonal": 0,
+        "shared": 0,
+        "disjoint": 0
+      },
+      {
+        "N": 1200,
+        "y": 2,
+        "D": 112,
+        "cores": 28,
+        "nonempty": 0,
+        "edges": 0,
+        "diagonal": 0,
+        "shared": 0,
+        "disjoint": 0
+      },
+      {
+        "N": 1200,
+        "y": 3,
+        "D": 112,
+        "cores": 28,
+        "nonempty": 0,
+        "edges": 0,
+        "diagonal": 0,
+        "shared": 0,
+        "disjoint": 0
+      },
+      {
+        "N": 1200,
+        "y": 5,
+        "D": 112,
+        "cores": 28,
+        "nonempty": 0,
+        "edges": 0,
+        "diagonal": 0,
+        "shared": 0,
+        "disjoint": 0
+      },
+      {
+        "N": 2400,
+        "y": 2,
+        "D": 179,
+        "cores": 44,
+        "nonempty": 5,
+        "edges": 12,
+        "diagonal": 12,
+        "shared": 20,
+        "disjoint": 2
+      },
+      {
+        "N": 2400,
+        "y": 3,
+        "D": 179,
+        "cores": 44,
+        "nonempty": 5,
+        "edges": 12,
+        "diagonal": 12,
+        "shared": 20,
+        "disjoint": 2
+      },
+      {
+        "N": 2400,
+        "y": 5,
+        "D": 179,
+        "cores": 44,
+        "nonempty": 5,
+        "edges": 12,
+        "diagonal": 12,
+        "shared": 20,
+        "disjoint": 2
+      }
+    ],
+    "all_exact_identities_and_integer_bounds": true,
+    "intermediate_sha256": "46e5ed235de6d132d94cfe036dbad7ebfa4ee3690cf6c3fe85eb6e102ed23825",
+    "diagnostic_weights": "H(p)=((p mod 13)+1)/13; f_1(n)=prod_(q|n)(q-1)/q, not original delta/log weights",
+    "diagnostic_reference": "rho=2/3, sigma=2+(c mod 3)/3, m=f_1(c)*(N/c)*(c+1)/(c+2); finite algebra probe only"
+  },
+  "main_sha256": "a6c754c41d5b0198a14feb7b532a991a27ffffc7d805bad5cbdaf96c4c95cba7",
+  "script_sha256": "ccdecdf1de0bb9074df172ad798fb206dfa25d32bb22672f17fd51f81918dca2"
+}

@@ -1,0 +1,139 @@
+{
+  "schema_version": 1,
+  "round": 36,
+  "date": "2026-12-09",
+  "timezone": "Asia/Shanghai",
+  "status": "NOT_PROVED",
+  "scope": "Primary-source admission audit. A read theorem or source announcement is not a verified proof of its transfer to the original fixed-N objects.",
+  "project": {
+    "repository": "UyNewNas/godlbach_research",
+    "branch": "research/joint-rounds-20261209",
+    "base_commit": "9802c0750a999fc4865bd2b3ed5a9f4c0fe0cbed",
+    "base_tree": "01196777f3105b775c65d1a40e4d87d3f69ca937",
+    "previous_joint_round": 35
+  },
+  "sources": [
+    {
+      "id": "S36_HY",
+      "title": "The norm of the Fourier transform on finite abelian groups",
+      "authors": [
+        "John Gilbert",
+        "Ziemowit Rzeszotnik"
+      ],
+      "url": "https://numdam.org/item/10.5802/aif.2556.pdf",
+      "version": "Ann. Inst. Fourier 60(4), 2010; DOI 10.5802/aif.2556",
+      "read_scope": "Spectral author read the normalization, Theorem 2.1 and interpolation proof; root independently opened the primary PDF and checked counting measures, unitary Fourier normalization and Theorem 2.1.",
+      "admission": "The exact finite-group Hausdorff-Young normalization is proved again in the manuscript. The arithmetic D8/P8/M6/h4 estimates and original-selector transfer are separate manuscript deductions.",
+      "limits": "No arithmetic independence or extra p-power is supplied by the universal Fourier norm.",
+      "detail": "route1/sources_round36.json"
+    },
+    {
+      "id": "C36_BC",
+      "title": "Trilinear forms with Kloosterman fractions",
+      "authors": [
+        "Sandro Bettin",
+        "Vorrapan Chandee"
+      ],
+      "url": "https://arxiv.org/pdf/1502.00769",
+      "version": "Actual PDF response v1",
+      "read_scope": "Root and independent spectral reviewer read Theorem 1, its numerator multiplier factor and both exponent terms.",
+      "mapping": "Original favorable separable model: A=H=CM/x, variable lengths M=x^b and C=x^Gamma, multiplier vartheta=-N. Norm price (MC/H)^(1/2).",
+      "result": "Upper-corner exponents 1.086 and 1.06125, both above the needed exponent 1. Source separation and c-dependent hard-band costs remain unpaid.",
+      "admission": "STOP_FOR_THIS_DIRECT_PARAMETER_SUBSTITUTION; not an impossibility theorem for all Kloosterman methods."
+    },
+    {
+      "id": "C36_DRZ",
+      "title": "Bilinear forms with Kloosterman fractions and applications",
+      "authors": [
+        "Anji Dong",
+        "Nicolas Robles",
+        "Dirk Zeindler"
+      ],
+      "url": "https://arxiv.org/html/2601.00292v3",
+      "version": "v3, 2026-11-20, corrected replacement of withdrawn version",
+      "read_scope": "Root read the version record, Theorem 1.1, Lemma 2.2 and section 6.3; independent spectral reviewer also checked the enlarged-numerator section.",
+      "mapping": "Theorem 1.1 requires A<=X^(1/10); section 6.3 enlarges to X^(1/10)<=A<=X^(1/4-eta). X=max(M,C). Original numerator Nh has upper-corner size x^1.13, versus x^.058 or less than x^.145.",
+      "admission": "NOT_ADMITTED_TO_ORIGINAL_CRITICAL_BAND",
+      "limits": "Reducing the numerator separately modulo each c does not preserve the theorem's common-numerator coefficient structure. The fixed-denominator-factor extension is listed by the source as future work. No alleged CRT error is attributed to the corrected primary Lemma 2.2."
+    },
+    {
+      "id": "C36_BG",
+      "title": "Kloosterman sums in residue rings",
+      "authors": [
+        "Jean Bourgain",
+        "Moubariz Garaev"
+      ],
+      "url": "https://arxiv.org/pdf/1309.1124",
+      "version": "Actual PDF response v1",
+      "read_scope": "Root revisited Theorem 3 and Corollary 3, including the prime-weighted version and modulus conditions.",
+      "admission": "DEDUPLICATED_INPUT_CHECK_ONLY",
+      "limits": "No new verified original four-distinct endpoint-sector bound was obtained."
+    },
+    {
+      "id": "C36_INFO",
+      "title": "Controlling Bias in Adaptive Data Analysis Using Information Theory",
+      "authors": [
+        "Daniel Russo",
+        "James Zou"
+      ],
+      "url": "https://proceedings.mlr.press/v51/russo16.pdf",
+      "version": "AISTATS 2016, primary PMLR PDF",
+      "read_scope": "Root read Proposition 1, its centered sub-Gaussian hypothesis, and the related subexponential discussion.",
+      "mapping": "The bound concerns selection bias relative to the individual statistic's mean and needs a probability model. It does not force the mean of a phase-selected arithmetic statistic to vanish.",
+      "admission": "ASSUMPTION_AUDIT_ONLY",
+      "own_result": "Four common binary quarter-arc rules suffice for a large original-endpoint energy. This deterministic construction is proved in conductor_round36.md without invoking the information theorem."
+    },
+    {
+      "id": "R36_ROUTE2",
+      "kind": "route-specific source admission ledger",
+      "path": "route2/ratios_round36_sources.json",
+      "admission": "See the exact original-weight envelope and lower-deficit reduction; no general two-prime asymptotic is imported."
+    },
+    {
+      "id": "P36_Q36_ROUTE3",
+      "kind": "route-specific source admission ledger",
+      "path": "route3/route3_round36_sources.json",
+      "admission": "Finite-complexity prime forms and effective-resistance sparsification are checked against the actual original support and quantifiers."
+    },
+    {
+      "id": "OPENAI_MATH_METADATA",
+      "urls": [
+        "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/README.md",
+        "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/CONTENTS.md",
+        "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/history.md"
+      ],
+      "commit": "231fff3d84657fd4e36282e32c099d048bbe6b68",
+      "read_scope": "R36 rechecked repository HEAD against the R35 snapshot. HEAD remained unchanged; the README, CONTENTS and history read at that same commit in R35 were not re-described as a new full-corpus audit.",
+      "admission": "NO_NEW_ARITHMETIC_INPUT"
+    },
+    {
+      "id": "INHERITED_CONDITIONAL_AND_EXTERNAL_RECORDS",
+      "parent_source_audit": "https://github.com/UyNewNas/godlbach_research/blob/9802c0750a999fc4865bd2b3ed5a9f4c0fe0cbed/joint_research_rounds/round_35/source_audit_round35.json",
+      "read_scope": "Prior HM12, GRH-announcement, Shoal and distribution-theorem boundaries are inherited explicitly. R36 does not claim new external Lean or kernel verification.",
+      "admission": "HM12 stays conditional and is unused in the new unconditional spectral cubic estimate. No external Goldbach proof is admitted."
+    }
+  ],
+  "search_scope": [
+    "Finite-group Fourier norms, sharpness and interpolation",
+    "Kloosterman fractions with large common numerator and critical-band averaging",
+    "Adaptive data analysis, information-based selection bias and phase-dependent masks",
+    "Upper sieve envelopes and weighted lower-deficit second moments",
+    "Finite-complexity linear prime patterns",
+    "Effective resistance, edge leverage and spectral sparsification"
+  ],
+  "corrections": [
+    {
+      "location": "Frozen R35 conductor manuscript, final source note",
+      "issue": "source_cards_round35.md was a filename typo",
+      "correct_entry": "source_audit_round35.json plus per-route sources JSON",
+      "policy": "Record correction here; do not edit the frozen prior round."
+    }
+  ],
+  "boundaries": [
+    "These are targeted searches and primary-source reads, not an exhaustive search of all mathematics.",
+    "Source assumptions, actual arithmetic weights, fixed-N quantifiers and parameter sizes must all match before transfer.",
+    "Finite exact certificates test the stated finite instances and algebra; they do not prove asymptotic prime estimates.",
+    "Separate-agent cross-reading is not human peer review or formal kernel certification.",
+    "No Lean, nanoda, GRH proof closure or final effective Goldbach threshold was verified in this round."
+  ]
+}

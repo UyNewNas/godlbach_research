@@ -1,0 +1,145 @@
+{
+  "schema_version": 1,
+  "round": 36,
+  "date": "2026-12-09",
+  "timezone": "Asia/Shanghai",
+  "status": "NOT_PROVED",
+  "target": "For every even integer N>=4, there are primes p and q with p+q=N.",
+  "semantics": {
+    "local_result": "Manuscript proof with separate-agent cross-reading; not formal kernel certification or human peer review.",
+    "stop": "Stop the displayed method at a proved obstruction or an unsupplied exact input; this does not discard the research route.",
+    "restart": "A concrete new estimate or transformation must preserve original arithmetic weights, quantifiers and its stated cost.",
+    "no_background_promise": true
+  },
+  "routes": [
+    {
+      "id": "S36_CUBIC",
+      "name": "spectral original high-square tail",
+      "status": "LOCAL_UNCONDITIONAL_INCREMENT",
+      "local_result": "Centered row cubic moment <= (X^(15/32)K^(-3/2)+X^(9/40))*X^epsilon, uniformly at every original prime modulus and all effective K>=X^beta for beta>17/120.",
+      "options": [
+        {
+          "beta": "61/400",
+          "bad_row_exponent": "6/25",
+          "cost_exponent": "159/100",
+          "margin_to_8_over_5": "1/100"
+        },
+        {
+          "beta": "3/20",
+          "bad_row_exponent": "39/160",
+          "cost_exponent": "51/32",
+          "margin_to_8_over_5": "1/160"
+        }
+      ],
+      "signal": "Do not combine the smaller cutoff of one option with the cheaper cost of the other.",
+      "scope": "Canonical/ND/near-delta original-source interfaces; the inherited identity price and historical source limitations remain."
+    },
+    {
+      "id": "S36_MOMENT_STOP",
+      "name": "fixed single-factor moment method",
+      "status": "METHOD_OBSTRUCTION_WITHIN_DEFINED_FAMILY",
+      "signal": "For beta<=7/48, all available fixed even single-factor moments, their log-convex interpolations, Holder and Hausdorff-Young fail to produce the strict bad-row exponent <1/4.",
+      "restart": "A genuinely stronger original nonprincipal mixed moment, a new arithmetic single-factor estimate, or a signed/inverse-weight argument outside the defined method family.",
+      "remaining": "Original square labels between Z0=X^(1/400) and the selected new cutoff, historical SOURCE, V_nu supply and other original sectors.",
+      "forbidden_shortcut": "Deleting wrapped/principal contributions, putting square divisibility on actual Mobius atoms, or replacing original F/Q/Z."
+    },
+    {
+      "id": "S36_HM12",
+      "name": "inherited conditional high moments",
+      "status": "CONDITIONAL_ONLY_UNUSED",
+      "signal": "HM12/GRH supplier not independently built or kernel-verified in this round.",
+      "restart": "Verify the exact supplier and hypotheses independently; it cannot remove unrelated open sectors.",
+      "local_result": "R36 cubic estimate uses no HM12 or GRH."
+    },
+    {
+      "id": "C36_BINARY",
+      "name": "conductor original-endpoint binary-mask obstruction",
+      "status": "GENERAL_MANUSCRIPT_CONSTRUCTION",
+      "local_result": "One of four common quarter-arc binary rules yields E>=J^2/64 sum_c(1/L_c); on complete unit-filtered prime windows its four-distinct sector is >=xM/(log x)^6.",
+      "signal": "An upper saving uniform over all such c-dependent, h-independent binary masks is false, despite positivity, pointwise bound 1 and only four candidate rules.",
+      "restart": "Exploit the exact actual source mask or preserve a sufficient separable structure with every transformation cost.",
+      "scope": "Construction is a counterexample only to the enlarged uniform mask class; not the actual source, not a Goldbach counterexample."
+    },
+    {
+      "id": "C36_TRILINEAR",
+      "name": "critical-band Kloosterman transplant",
+      "status": "PARAMETER_COST_STOP",
+      "signal": "Direct Bettin-Chandee substitution in a favorable separable model has upper-corner exponents 1.086 and 1.06125, above target 1. DRZ v3 enlarged numerator range is still much too small for Nh.",
+      "restart": "A legal common-numerator reduction or a stronger estimate for the actual critical band, including all source separation and recombination costs.",
+      "remaining": "Actual four-distinct signed endpoint upper bound remains open; no full original-source arithmetic budget paid."
+    },
+    {
+      "id": "R36_ENVELOPE",
+      "name": "Ratios uniform original-core upper sieve",
+      "status": "LOCAL_UNCONDITIONAL_INCREMENT",
+      "local_result": "A_c<=C_E*m_c uniformly for all 1<c<=D<=N^(2/3), with explicit positive reference m_c and coefficient-uniform finite Selberg calculation.",
+      "signal": "This is an upper envelope for A_c, not a lower supply theorem for B_c.",
+      "restart": "Use the envelope in a correctly normalized actual-source lower-deficit estimate."
+    },
+    {
+      "id": "R36_OVERLAP",
+      "name": "Ratios original second-moment overlap",
+      "status": "LOCAL_UNCONDITIONAL_INCREMENT",
+      "local_result": "D0<<N^(2/3)(log N)^3 and D1<<N(log N)^4/y, hence D0+D1=o(Z_N/t^B) for every fixed B>0 under the frozen Z_N lower-bound input.",
+      "scope": "Same fixed N, true reflected-prime support, original nonnegative weights. Normalization inherits R29."
+    },
+    {
+      "id": "R36_LOWER_DEFICIT",
+      "name": "Ratios remaining centered correlation",
+      "status": "EXACT_REDUCTION_ARITHMETIC_OPEN",
+      "local_result": "G_bad<=C_E*Vminus/d_N^2, d_N~ell; V=D0+D1+R with R=T4-2*T1+T0. Full V=o(Z_N) is sufficient but may be stronger than original ABS.",
+      "signal": "No estimate R=o(Z_N) or direct Vminus=o(Z_N) is proved. Four distinct rough primes and two reflected primes remain in T4.",
+      "restart": "Original weighted one-sided lower-deficit control, or the entire centered R combination at the needed rate and all c.",
+      "forbidden_shortcut": "Separate constant-factor upper bounds on T4 and T1, assumed independent sampling, or a single-prime AP theorem substituted for two reflected primes. Additional 1/t rates need separate payment."
+    },
+    {
+      "id": "R36_SIGNED",
+      "name": "Ratios signed fiber energy",
+      "status": "OPEN",
+      "signal": "Even ABS would not by itself close the original Mobius fiber energy.",
+      "restart": "An original signed adjacent-fiber estimate with all weights and rate retained."
+    },
+    {
+      "id": "P36_FINITE_COMPLEXITY",
+      "name": "P5/P7 mandatory return primes",
+      "status": "SPECIFIC_TRANSPLANT_STOP",
+      "local_result": "Actual target forms Y=x+2dvh and Z=z-2cuh obey cuY+dvZ=M; their linear parts remain proportional under nonconstant affine reparameterization and dummy-variable padding.",
+      "signal": "The required pair has infinite Green-Tao complexity. Growing coefficients and original C-divisor filtering are additional unpaid requirements.",
+      "restart": "A theorem for original weighted positive return mass P_union or singleton mass U_N, or a fully costed original-weight transformation that actually removes the binary dependence.",
+      "remaining": "No original six-prime source positive mass; no full-center coverage beyond inherited R35 cases.",
+      "forbidden_shortcut": "Calling local admissibility or upper return degrees a positive prime supply; mistaking intermediate common-factor variables for target primes."
+    },
+    {
+      "id": "Q36_MOD3",
+      "name": "quaternion actual candidate-component structure",
+      "status": "CONDITIONAL_STRUCTURAL_THEOREM",
+      "conditions": "3 does not divide N*d*e, p,q>3, every candidate k keeps the mod-3 roughness filter.",
+      "local_result": "Same-role labels in each original candidate component differ by multiples of 6d. If diam(I)<6d or diam(J)<6d, every nonempty component is a star, with normalized gap 1 or 2.",
+      "signal": "The theorem does not claim that all original boxes satisfy the hypotheses or short-window condition."
+    },
+    {
+      "id": "Q36_LEVERAGE",
+      "name": "quaternion full spectral-comparison gate",
+      "status": "NECESSARY_CONDITION_AND_STOP",
+      "local_result": "Retained edge requires tau_e<=(1+epsilon)rho; deleted edge requires tau_e<=1-(1-epsilon)rho. Low-leverage edges must connect every original candidate component.",
+      "signal": "Any candidate bridge rules out the full unreweighted-thinning Loewner comparison when 0<rho<=1/2 and epsilon<1. In the star branch, exact positive gap cannot cure this failure.",
+      "restart": "A sufficient original low-leverage candidate core with loss and normalization paid, followed by actual prime degree/codegree estimates; or a weaker comparison that directly controls required positive mass.",
+      "forbidden_shortcut": "Removing vertices isolated by actual prime thinning, importing independent reweighted sparsification, or treating failed full comparison as zero actual mass."
+    },
+    {
+      "id": "Q36_PRIME_SUPPLY",
+      "name": "quaternion remaining arithmetic",
+      "status": "OPEN",
+      "signal": "Original star degrees require q and (N-epq)/d simultaneously prime; codegrees require two reflected primes. No uniform fixed-N supply is proved.",
+      "restart": "An original-weight star-sum lower bound or correctly centered two-reflected-prime codegree control at the stated scales."
+    }
+  ],
+  "global_stop_signal": "No route closes an original fixed-N positive prime-pair bound, an effective final threshold and finite coverage. Global status must remain NOT_PROVED.",
+  "next_priority": [
+    "Original spectral mixed moments or inverse-F correlation below the new high-square cutoff; do not repeat the stopped single-factor optimization.",
+    "Actual conductor source direction and masks in the four-distinct critical-band sector.",
+    "Ratios original one-sided lower deficit or centered six-prime-slot correlation.",
+    "P5/P7 original weighted positive return/source mass with full-center quantifiers.",
+    "Quaternion a weaker mass-specific criterion or an admissible candidate core, followed by actual prime supply."
+  ]
+}

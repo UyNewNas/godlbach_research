@@ -1,0 +1,1013 @@
+{
+  "round": 36,
+  "status": "PASS_FINITE_RATIONAL_CHECKS",
+  "proof_status": "NOT_PROVED",
+  "report_sha256": "942b3b1be2db87f4c25d17d500155f7272b5c5975fe2ffbf5860ab95006890f2",
+  "cases": [
+    {
+      "N": 10000,
+      "a": 4,
+      "b": 12,
+      "J": 48,
+      "events": 144,
+      "rows": [
+        {
+          "c": 287,
+          "H0": "501963/20000",
+          "h_fixed": 26,
+          "band_length": 12,
+          "quarter_counts": [
+            13,
+            18,
+            9,
+            8
+          ],
+          "pair_classification": [
+            {
+              "D": 13,
+              "O": 50,
+              "F": 106
+            },
+            {
+              "D": 18,
+              "O": 88,
+              "F": 218
+            },
+            {
+              "D": 9,
+              "O": 24,
+              "F": 48
+            },
+            {
+              "D": 8,
+              "O": 18,
+              "F": 38
+            }
+          ]
+        },
+        {
+          "c": 301,
+          "H0": "526449/20000",
+          "h_fixed": 27,
+          "band_length": 13,
+          "quarter_counts": [
+            11,
+            17,
+            10,
+            10
+          ],
+          "pair_classification": [
+            {
+              "D": 11,
+              "O": 34,
+              "F": 76
+            },
+            {
+              "D": 17,
+              "O": 72,
+              "F": 200
+            },
+            {
+              "D": 10,
+              "O": 26,
+              "F": 64
+            },
+            {
+              "D": 10,
+              "O": 28,
+              "F": 62
+            }
+          ]
+        },
+        {
+          "c": 329,
+          "H0": "575421/20000",
+          "h_fixed": 29,
+          "band_length": 15,
+          "quarter_counts": [
+            16,
+            14,
+            9,
+            9
+          ],
+          "pair_classification": [
+            {
+              "D": 16,
+              "O": 74,
+              "F": 166
+            },
+            {
+              "D": 14,
+              "O": 54,
+              "F": 128
+            },
+            {
+              "D": 9,
+              "O": 24,
+              "F": 48
+            },
+            {
+              "D": 9,
+              "O": 20,
+              "F": 52
+            }
+          ]
+        }
+      ],
+      "common_quarter": 1,
+      "certified_projection_energy_lower_bound": "3037/195",
+      "general_J_squared_bound": "531/65",
+      "scope": "Finite phases and counts only; the trigonometric projection inequality is proved analytically."
+    },
+    {
+      "N": 10002,
+      "a": 4,
+      "b": 12,
+      "J": 48,
+      "events": 288,
+      "rows": [
+        {
+          "c": 205,
+          "H0": "119515/6668",
+          "h_fixed": 18,
+          "band_length": 9,
+          "quarter_counts": [
+            10,
+            12,
+            16,
+            10
+          ],
+          "pair_classification": [
+            {
+              "D": 10,
+              "O": 26,
+              "F": 64
+            },
+            {
+              "D": 12,
+              "O": 44,
+              "F": 88
+            },
+            {
+              "D": 16,
+              "O": 68,
+              "F": 172
+            },
+            {
+              "D": 10,
+              "O": 26,
+              "F": 64
+            }
+          ]
+        },
+        {
+          "c": 215,
+          "H0": "125345/6668",
+          "h_fixed": 19,
+          "band_length": 10,
+          "quarter_counts": [
+            17,
+            12,
+            9,
+            10
+          ],
+          "pair_classification": [
+            {
+              "D": 17,
+              "O": 82,
+              "F": 190
+            },
+            {
+              "D": 12,
+              "O": 36,
+              "F": 96
+            },
+            {
+              "D": 9,
+              "O": 26,
+              "F": 46
+            },
+            {
+              "D": 10,
+              "O": 26,
+              "F": 64
+            }
+          ]
+        },
+        {
+          "c": 235,
+          "H0": "137005/6668",
+          "h_fixed": 21,
+          "band_length": 10,
+          "quarter_counts": [
+            9,
+            13,
+            10,
+            16
+          ],
+          "pair_classification": [
+            {
+              "D": 9,
+              "O": 22,
+              "F": 50
+            },
+            {
+              "D": 13,
+              "O": 48,
+              "F": 108
+            },
+            {
+              "D": 10,
+              "O": 28,
+              "F": 62
+            },
+            {
+              "D": 16,
+              "O": 66,
+              "F": 174
+            }
+          ]
+        },
+        {
+          "c": 287,
+          "H0": "167321/6668",
+          "h_fixed": 26,
+          "band_length": 12,
+          "quarter_counts": [
+            8,
+            10,
+            14,
+            16
+          ],
+          "pair_classification": [
+            {
+              "D": 8,
+              "O": 16,
+              "F": 40
+            },
+            {
+              "D": 10,
+              "O": 36,
+              "F": 54
+            },
+            {
+              "D": 14,
+              "O": 44,
+              "F": 138
+            },
+            {
+              "D": 16,
+              "O": 76,
+              "F": 164
+            }
+          ]
+        },
+        {
+          "c": 301,
+          "H0": "175483/6668",
+          "h_fixed": 27,
+          "band_length": 13,
+          "quarter_counts": [
+            14,
+            14,
+            14,
+            6
+          ],
+          "pair_classification": [
+            {
+              "D": 14,
+              "O": 50,
+              "F": 132
+            },
+            {
+              "D": 14,
+              "O": 50,
+              "F": 132
+            },
+            {
+              "D": 14,
+              "O": 48,
+              "F": 134
+            },
+            {
+              "D": 6,
+              "O": 10,
+              "F": 20
+            }
+          ]
+        },
+        {
+          "c": 329,
+          "H0": "191807/6668",
+          "h_fixed": 29,
+          "band_length": 15,
+          "quarter_counts": [
+            13,
+            12,
+            16,
+            7
+          ],
+          "pair_classification": [
+            {
+              "D": 13,
+              "O": 50,
+              "F": 106
+            },
+            {
+              "D": 12,
+              "O": 34,
+              "F": 98
+            },
+            {
+              "D": 16,
+              "O": 68,
+              "F": 172
+            },
+            {
+              "D": 7,
+              "O": 14,
+              "F": 28
+            }
+          ]
+        }
+      ],
+      "common_quarter": 2,
+      "certified_projection_energy_lower_bound": "22235/936",
+      "general_J_squared_bound": "1259/65",
+      "scope": "Finite phases and counts only; the trigonometric projection inequality is proved analytically."
+    },
+    {
+      "N": 10006,
+      "a": 4,
+      "b": 12,
+      "J": 48,
+      "events": 288,
+      "rows": [
+        {
+          "c": 205,
+          "H0": "358545/20012",
+          "h_fixed": 18,
+          "band_length": 9,
+          "quarter_counts": [
+            11,
+            14,
+            13,
+            10
+          ],
+          "pair_classification": [
+            {
+              "D": 11,
+              "O": 24,
+              "F": 86
+            },
+            {
+              "D": 14,
+              "O": 48,
+              "F": 134
+            },
+            {
+              "D": 13,
+              "O": 48,
+              "F": 108
+            },
+            {
+              "D": 10,
+              "O": 32,
+              "F": 58
+            }
+          ]
+        },
+        {
+          "c": 215,
+          "H0": "376035/20012",
+          "h_fixed": 19,
+          "band_length": 10,
+          "quarter_counts": [
+            12,
+            11,
+            12,
+            13
+          ],
+          "pair_classification": [
+            {
+              "D": 12,
+              "O": 38,
+              "F": 94
+            },
+            {
+              "D": 11,
+              "O": 28,
+              "F": 82
+            },
+            {
+              "D": 12,
+              "O": 36,
+              "F": 96
+            },
+            {
+              "D": 13,
+              "O": 48,
+              "F": 108
+            }
+          ]
+        },
+        {
+          "c": 235,
+          "H0": "411015/20012",
+          "h_fixed": 21,
+          "band_length": 10,
+          "quarter_counts": [
+            11,
+            12,
+            12,
+            13
+          ],
+          "pair_classification": [
+            {
+              "D": 11,
+              "O": 30,
+              "F": 80
+            },
+            {
+              "D": 12,
+              "O": 36,
+              "F": 96
+            },
+            {
+              "D": 12,
+              "O": 42,
+              "F": 90
+            },
+            {
+              "D": 13,
+              "O": 44,
+              "F": 112
+            }
+          ]
+        },
+        {
+          "c": 287,
+          "H0": "501963/20012",
+          "h_fixed": 26,
+          "band_length": 12,
+          "quarter_counts": [
+            15,
+            11,
+            10,
+            12
+          ],
+          "pair_classification": [
+            {
+              "D": 15,
+              "O": 68,
+              "F": 142
+            },
+            {
+              "D": 11,
+              "O": 26,
+              "F": 84
+            },
+            {
+              "D": 10,
+              "O": 28,
+              "F": 62
+            },
+            {
+              "D": 12,
+              "O": 38,
+              "F": 94
+            }
+          ]
+        },
+        {
+          "c": 301,
+          "H0": "526449/20012",
+          "h_fixed": 27,
+          "band_length": 13,
+          "quarter_counts": [
+            10,
+            16,
+            9,
+            13
+          ],
+          "pair_classification": [
+            {
+              "D": 10,
+              "O": 30,
+              "F": 60
+            },
+            {
+              "D": 16,
+              "O": 70,
+              "F": 170
+            },
+            {
+              "D": 9,
+              "O": 30,
+              "F": 42
+            },
+            {
+              "D": 13,
+              "O": 36,
+              "F": 120
+            }
+          ]
+        },
+        {
+          "c": 329,
+          "H0": "575421/20012",
+          "h_fixed": 29,
+          "band_length": 15,
+          "quarter_counts": [
+            12,
+            12,
+            12,
+            12
+          ],
+          "pair_classification": [
+            {
+              "D": 12,
+              "O": 46,
+              "F": 86
+            },
+            {
+              "D": 12,
+              "O": 32,
+              "F": 100
+            },
+            {
+              "D": 12,
+              "O": 38,
+              "F": 94
+            },
+            {
+              "D": 12,
+              "O": 36,
+              "F": 96
+            }
+          ]
+        }
+      ],
+      "common_quarter": 1,
+      "certified_projection_energy_lower_bound": "205109/9360",
+      "general_J_squared_bound": "1259/65",
+      "scope": "Finite phases and counts only; the trigonometric projection inequality is proved analytically."
+    },
+    {
+      "N": 10012,
+      "a": 4,
+      "b": 12,
+      "J": 48,
+      "events": 288,
+      "rows": [
+        {
+          "c": 205,
+          "H0": "358545/20024",
+          "h_fixed": 18,
+          "band_length": 9,
+          "quarter_counts": [
+            12,
+            9,
+            18,
+            9
+          ],
+          "pair_classification": [
+            {
+              "D": 12,
+              "O": 38,
+              "F": 94
+            },
+            {
+              "D": 9,
+              "O": 18,
+              "F": 54
+            },
+            {
+              "D": 18,
+              "O": 88,
+              "F": 218
+            },
+            {
+              "D": 9,
+              "O": 14,
+              "F": 58
+            }
+          ]
+        },
+        {
+          "c": 215,
+          "H0": "376035/20024",
+          "h_fixed": 19,
+          "band_length": 10,
+          "quarter_counts": [
+            16,
+            12,
+            11,
+            9
+          ],
+          "pair_classification": [
+            {
+              "D": 16,
+              "O": 68,
+              "F": 172
+            },
+            {
+              "D": 12,
+              "O": 36,
+              "F": 96
+            },
+            {
+              "D": 11,
+              "O": 40,
+              "F": 70
+            },
+            {
+              "D": 9,
+              "O": 36,
+              "F": 36
+            }
+          ]
+        },
+        {
+          "c": 235,
+          "H0": "411015/20024",
+          "h_fixed": 21,
+          "band_length": 10,
+          "quarter_counts": [
+            7,
+            13,
+            10,
+            18
+          ],
+          "pair_classification": [
+            {
+              "D": 7,
+              "O": 16,
+              "F": 26
+            },
+            {
+              "D": 13,
+              "O": 42,
+              "F": 114
+            },
+            {
+              "D": 10,
+              "O": 28,
+              "F": 62
+            },
+            {
+              "D": 18,
+              "O": 94,
+              "F": 212
+            }
+          ]
+        },
+        {
+          "c": 287,
+          "H0": "501963/20024",
+          "h_fixed": 26,
+          "band_length": 12,
+          "quarter_counts": [
+            6,
+            15,
+            16,
+            11
+          ],
+          "pair_classification": [
+            {
+              "D": 6,
+              "O": 8,
+              "F": 22
+            },
+            {
+              "D": 15,
+              "O": 66,
+              "F": 144
+            },
+            {
+              "D": 16,
+              "O": 74,
+              "F": 166
+            },
+            {
+              "D": 11,
+              "O": 28,
+              "F": 82
+            }
+          ]
+        },
+        {
+          "c": 301,
+          "H0": "526449/20024",
+          "h_fixed": 27,
+          "band_length": 13,
+          "quarter_counts": [
+            13,
+            15,
+            9,
+            11
+          ],
+          "pair_classification": [
+            {
+              "D": 13,
+              "O": 46,
+              "F": 110
+            },
+            {
+              "D": 15,
+              "O": 64,
+              "F": 146
+            },
+            {
+              "D": 9,
+              "O": 22,
+              "F": 50
+            },
+            {
+              "D": 11,
+              "O": 34,
+              "F": 76
+            }
+          ]
+        },
+        {
+          "c": 329,
+          "H0": "575421/20024",
+          "h_fixed": 29,
+          "band_length": 15,
+          "quarter_counts": [
+            9,
+            13,
+            13,
+            13
+          ],
+          "pair_classification": [
+            {
+              "D": 9,
+              "O": 22,
+              "F": 50
+            },
+            {
+              "D": 13,
+              "O": 38,
+              "F": 118
+            },
+            {
+              "D": 13,
+              "O": 54,
+              "F": 102
+            },
+            {
+              "D": 13,
+              "O": 54,
+              "F": 102
+            }
+          ]
+        }
+      ],
+      "common_quarter": 2,
+      "certified_projection_energy_lower_bound": "12601/520",
+      "general_J_squared_bound": "1259/65",
+      "scope": "Finite phases and counts only; the trigonometric projection inequality is proved analytically."
+    }
+  ],
+  "exponent_corners": [
+    {
+      "pi": "9/50",
+      "rho": "33/100",
+      "u": "7/25",
+      "v": "29/100",
+      "binary_energy_lower_exponent": "157/100",
+      "target_at_omega_zero": "149/100",
+      "power_obstruction": "2/25",
+      "shared_layer_exponent": "129/100",
+      "BC_first": "2097/2000",
+      "BC_second": "813/800",
+      "actual_numerator_exponent": "27/25",
+      "DRZ_allowed_numerator_exponent": "57/1000"
+    },
+    {
+      "pi": "9/50",
+      "rho": "33/100",
+      "u": "7/25",
+      "v": "59/200",
+      "binary_energy_lower_exponent": "63/40",
+      "target_at_omega_zero": "149/100",
+      "power_obstruction": "17/200",
+      "shared_layer_exponent": "259/200",
+      "BC_first": "4213/4000",
+      "BC_second": "817/800",
+      "actual_numerator_exponent": "217/200",
+      "DRZ_allowed_numerator_exponent": "23/400"
+    },
+    {
+      "pi": "9/50",
+      "rho": "33/100",
+      "u": "57/200",
+      "v": "29/100",
+      "binary_energy_lower_exponent": "63/40",
+      "target_at_omega_zero": "149/100",
+      "power_obstruction": "17/200",
+      "shared_layer_exponent": "129/100",
+      "BC_first": "4213/4000",
+      "BC_second": "817/800",
+      "actual_numerator_exponent": "217/200",
+      "DRZ_allowed_numerator_exponent": "23/400"
+    },
+    {
+      "pi": "9/50",
+      "rho": "33/100",
+      "u": "57/200",
+      "v": "59/200",
+      "binary_energy_lower_exponent": "79/50",
+      "target_at_omega_zero": "149/100",
+      "power_obstruction": "9/100",
+      "shared_layer_exponent": "259/200",
+      "BC_first": "529/500",
+      "BC_second": "821/800",
+      "actual_numerator_exponent": "109/100",
+      "DRZ_allowed_numerator_exponent": "29/500"
+    },
+    {
+      "pi": "9/50",
+      "rho": "7/20",
+      "u": "7/25",
+      "v": "29/100",
+      "binary_energy_lower_exponent": "157/100",
+      "target_at_omega_zero": "147/100",
+      "power_obstruction": "1/10",
+      "shared_layer_exponent": "129/100",
+      "BC_first": "17/16",
+      "BC_second": "827/800",
+      "actual_numerator_exponent": "11/10",
+      "DRZ_allowed_numerator_exponent": "57/1000"
+    },
+    {
+      "pi": "9/50",
+      "rho": "7/20",
+      "u": "7/25",
+      "v": "59/200",
+      "binary_energy_lower_exponent": "63/40",
+      "target_at_omega_zero": "147/100",
+      "power_obstruction": "21/200",
+      "shared_layer_exponent": "259/200",
+      "BC_first": "4269/4000",
+      "BC_second": "831/800",
+      "actual_numerator_exponent": "221/200",
+      "DRZ_allowed_numerator_exponent": "23/400"
+    },
+    {
+      "pi": "9/50",
+      "rho": "7/20",
+      "u": "57/200",
+      "v": "29/100",
+      "binary_energy_lower_exponent": "63/40",
+      "target_at_omega_zero": "147/100",
+      "power_obstruction": "21/200",
+      "shared_layer_exponent": "129/100",
+      "BC_first": "4269/4000",
+      "BC_second": "831/800",
+      "actual_numerator_exponent": "221/200",
+      "DRZ_allowed_numerator_exponent": "23/400"
+    },
+    {
+      "pi": "9/50",
+      "rho": "7/20",
+      "u": "57/200",
+      "v": "59/200",
+      "binary_energy_lower_exponent": "79/50",
+      "target_at_omega_zero": "147/100",
+      "power_obstruction": "11/100",
+      "shared_layer_exponent": "259/200",
+      "BC_first": "134/125",
+      "BC_second": "167/160",
+      "actual_numerator_exponent": "111/100",
+      "DRZ_allowed_numerator_exponent": "29/500"
+    },
+    {
+      "pi": "1/5",
+      "rho": "33/100",
+      "u": "7/25",
+      "v": "29/100",
+      "binary_energy_lower_exponent": "157/100",
+      "target_at_omega_zero": "147/100",
+      "power_obstruction": "1/10",
+      "shared_layer_exponent": "129/100",
+      "BC_first": "17/16",
+      "BC_second": "827/800",
+      "actual_numerator_exponent": "11/10",
+      "DRZ_allowed_numerator_exponent": "57/1000"
+    },
+    {
+      "pi": "1/5",
+      "rho": "33/100",
+      "u": "7/25",
+      "v": "59/200",
+      "binary_energy_lower_exponent": "63/40",
+      "target_at_omega_zero": "147/100",
+      "power_obstruction": "21/200",
+      "shared_layer_exponent": "259/200",
+      "BC_first": "4269/4000",
+      "BC_second": "831/800",
+      "actual_numerator_exponent": "221/200",
+      "DRZ_allowed_numerator_exponent": "23/400"
+    },
+    {
+      "pi": "1/5",
+      "rho": "33/100",
+      "u": "57/200",
+      "v": "29/100",
+      "binary_energy_lower_exponent": "63/40",
+      "target_at_omega_zero": "147/100",
+      "power_obstruction": "21/200",
+      "shared_layer_exponent": "129/100",
+      "BC_first": "4269/4000",
+      "BC_second": "831/800",
+      "actual_numerator_exponent": "221/200",
+      "DRZ_allowed_numerator_exponent": "23/400"
+    },
+    {
+      "pi": "1/5",
+      "rho": "33/100",
+      "u": "57/200",
+      "v": "59/200",
+      "binary_energy_lower_exponent": "79/50",
+      "target_at_omega_zero": "147/100",
+      "power_obstruction": "11/100",
+      "shared_layer_exponent": "259/200",
+      "BC_first": "134/125",
+      "BC_second": "167/160",
+      "actual_numerator_exponent": "111/100",
+      "DRZ_allowed_numerator_exponent": "29/500"
+    },
+    {
+      "pi": "1/5",
+      "rho": "7/20",
+      "u": "7/25",
+      "v": "29/100",
+      "binary_energy_lower_exponent": "157/100",
+      "target_at_omega_zero": "29/20",
+      "power_obstruction": "3/25",
+      "shared_layer_exponent": "129/100",
+      "BC_first": "2153/2000",
+      "BC_second": "841/800",
+      "actual_numerator_exponent": "28/25",
+      "DRZ_allowed_numerator_exponent": "57/1000"
+    },
+    {
+      "pi": "1/5",
+      "rho": "7/20",
+      "u": "7/25",
+      "v": "59/200",
+      "binary_energy_lower_exponent": "63/40",
+      "target_at_omega_zero": "29/20",
+      "power_obstruction": "1/8",
+      "shared_layer_exponent": "259/200",
+      "BC_first": "173/160",
+      "BC_second": "169/160",
+      "actual_numerator_exponent": "9/8",
+      "DRZ_allowed_numerator_exponent": "23/400"
+    },
+    {
+      "pi": "1/5",
+      "rho": "7/20",
+      "u": "57/200",
+      "v": "29/100",
+      "binary_energy_lower_exponent": "63/40",
+      "target_at_omega_zero": "29/20",
+      "power_obstruction": "1/8",
+      "shared_layer_exponent": "129/100",
+      "BC_first": "173/160",
+      "BC_second": "169/160",
+      "actual_numerator_exponent": "9/8",
+      "DRZ_allowed_numerator_exponent": "23/400"
+    },
+    {
+      "pi": "1/5",
+      "rho": "7/20",
+      "u": "57/200",
+      "v": "59/200",
+      "binary_energy_lower_exponent": "79/50",
+      "target_at_omega_zero": "29/20",
+      "power_obstruction": "13/100",
+      "shared_layer_exponent": "259/200",
+      "BC_first": "543/500",
+      "BC_second": "849/800",
+      "actual_numerator_exponent": "113/100",
+      "DRZ_allowed_numerator_exponent": "29/500"
+    }
+  ],
+  "counts": {
+    "rational_phase_events": 1008,
+    "centres": 4,
+    "exponent_corners": 16
+  },
+  "limits": [
+    "The chosen quarter masks are diagnostic choices, not the original arithmetic masks.",
+    "The finite prime windows do not instantiate the asymptotic exponent box.",
+    "No floating complex exponential or numerical eigenvalue proves an inequality.",
+    "No finite computation proves the original four-distinct estimate or Goldbach.",
+    "General lower bounds and the sine projection step are proved in the manuscript.",
+    "No Lean or external proof kernel was run."
+  ]
+}
