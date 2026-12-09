@@ -1,0 +1,7 @@
+{
+  "status": "PASS_FINITE_INTEGER_IDENTITIES_ONLY",
+  "crt_kernel_cases": 9440,
+  "residue_degree_cases": 2135,
+  "gcd_degree_cases": 5005,
+  "limitations": "No analytic estimate or actual prime correlation independently certified; finite test not a proof of asymptotics."
+}
