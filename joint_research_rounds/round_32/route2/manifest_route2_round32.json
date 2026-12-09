@@ -1,0 +1,66 @@
+{
+  "round": 32,
+  "route": 2,
+  "date_Asia_Shanghai": "2026-12-08",
+  "status": "frozen after independent review",
+  "main_sha256": "0403edfcb30dcec29e70a3fdf17f21d867ef711ef4b37b8aca78232b8057cd8d",
+  "reviewed_spectral_sha256": "1d805ebb3f7a914e87b3f85c5da6dde0353c0c44cc34d70deb0738729b85c9bd",
+  "files": [
+    {
+      "file": "README.md",
+      "bytes": 2178,
+      "sha256": "d1d4d0ebdf7aa70b93aa6d65090f2d566dd8e3db8fc1da8fffe7926d2e5f3829"
+    },
+    {
+      "file": "ratios_round32.md",
+      "bytes": 19830,
+      "sha256": "0403edfcb30dcec29e70a3fdf17f21d867ef711ef4b37b8aca78232b8057cd8d"
+    },
+    {
+      "file": "ratios_round32_certificate.json",
+      "bytes": 5225,
+      "sha256": "86f2770fc798c5430bc7b0da019f014bd50f07406af151fc4f76cd712a4d0d96"
+    },
+    {
+      "file": "ratios_round32_certificate.py",
+      "bytes": 8188,
+      "sha256": "8e3e0421f17bf9d77f88d62a538fdbbe335f650f2fff90252c19206e85b1060e"
+    },
+    {
+      "file": "ratios_round32_sources.json",
+      "bytes": 8689,
+      "sha256": "49320d1c181d66813f573dd5def901a2bc2b05de59d0fdd41735b69c560e6eb4"
+    },
+    {
+      "file": "review_spectral_round32.md",
+      "bytes": 10162,
+      "sha256": "4250e75f5106d4448b997afeef54802b6acd9e03b0976d42dfae9228adb37f1e"
+    },
+    {
+      "file": "review_spectral_round32_certificate.json",
+      "bytes": 2918,
+      "sha256": "becdd5ebdf4b13ffddb86e05cc448f6fcd2998b7f48bbd4f70c016bddc75e0e9"
+    },
+    {
+      "file": "review_spectral_round32_certificate.py",
+      "bytes": 13345,
+      "sha256": "67cae77c44f653464d3333c86932aa68e4fd46e57988724e41834468f57472cb"
+    },
+    {
+      "file": "review_spectral_round32_sources.json",
+      "bytes": 2685,
+      "sha256": "da1c6ac2ac176aad24fdaf8eff22eba2e50f363c7d88d1b26222b997c17e15e2"
+    }
+  ],
+  "own_main_independent_review": {
+    "relative": "../route3/review_ratios_round32.md",
+    "sha256": "fb5cbeb71be6655e37bdeef5b8a524fe175e5d386cd51483f422e6697ef068c5"
+  },
+  "open": [
+    "NEXT31 and ABS arithmetic supply",
+    "original signed fiber energy",
+    "spectral exceptional/cross costs",
+    "historical SOURCE",
+    "strong Goldbach"
+  ]
+}

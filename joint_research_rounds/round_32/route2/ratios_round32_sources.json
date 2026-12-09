@@ -1,0 +1,194 @@
+{
+  "round": 32,
+  "route": 2,
+  "date_Asia_Shanghai": "2026-12-08",
+  "main_file": "ratios_round32.md",
+  "main_sha256": "0403edfcb30dcec29e70a3fdf17f21d867ef711ef4b37b8aca78232b8057cd8d",
+  "research_skill": "goldbach-research-search/goldbach-research-search; SKILL.md and references/SOURCES.md actually read",
+  "search_engine_used": "system1 only",
+  "global_refresh": {
+    "performed_by": "parent",
+    "scope": "OpenAI/math README, CONTENTS, history and RH/GRH dynamic refresh; not duplicated here",
+    "reported_OpenAI_HEAD": "231fff3d84657fd4e36282e32c099d048bbe6b68"
+  },
+  "frozen_inputs": [
+    {
+      "path_relative_to_research_work": "round31/route2/ratios_round31.md",
+      "sha256": "706a42e6b4eac70f7d133ea41c07698cabbe8a5929a0073b252259a965bb7929",
+      "actually_read": "本轮重读 §§1–3 和 core 定义；冻结全文不改"
+    },
+    {
+      "path_relative_to_research_work": "round31/Goldbach_Round31_20261208.md",
+      "sha256": "8eff6c552080527d6f2b707095c187a5a08b179dcfa1a32a6b5f05c80babeb48",
+      "actually_read": "本轮重读 §7 NEXT31、原标签和零质量约定"
+    },
+    {
+      "path_relative_to_research_work": "round29/route2/ratios_round29.md",
+      "sha256": "e0f8c8a31f92186f4328942b7a4d1536f360e6918d89dcc06cfa7783328b44da",
+      "actually_read": "本轮重读 §2粗因子计数集中、§3已付连续性与§4原κ大标签"
+    },
+    {
+      "path_relative_to_research_work": "round27/dependencies/ratios_round23.md",
+      "sha256": "45fd42db1e1f5a6bcea6398a52b512c96753640560d4832efc5c0087febe81ba",
+      "actually_read": "本轮重读 §§1–3 原wκχ、粗度和原标签下界"
+    }
+  ],
+  "primary_sources": [
+    {
+      "id": "S1",
+      "author": "Terence Tao",
+      "title": "254A, Notes 1: Elementary multiplicative number theory",
+      "date": "2014-11-23",
+      "url": "https://terrytao.wordpress.com/2014/11/23/254a-notes-1-elementary-multiplicative-number-theory/",
+      "refs": [
+        "turn551643064search0",
+        "turn551643064search1",
+        "turn342009771view2",
+        "turn185811900view1",
+        "turn185811900search0"
+      ],
+      "actually_read": "Theorem 15 second Mertens statement; partial-summation discussion; reader correction comments retrieved in reverse search",
+      "admitted": "ordinary reciprocal-prime sum with O(1/log y) uniform lower-end error",
+      "boundary": "moving-endpoint calculation is reproved; the displayed O(1/log x) for 1/log y-1/log x is not used"
+    },
+    {
+      "id": "S2",
+      "author": "Terence Tao",
+      "title": "254A, Notes 2: Complex-analytic multiplicative number theory",
+      "date": "2014-12-09",
+      "url": "https://terrytao.wordpress.com/2014/12/09/254a-notes-2-complex-analytic-multiplicative-number-theory/",
+      "refs": [
+        "turn867969572view0",
+        "turn185811900view0"
+      ],
+      "actually_read": "PNT counting form and classical error stated in Exercise 40, with adjacent context",
+      "admitted": "ordinary prime counts in fixed proportional intervals, all arguments at least a fixed multiple of N^(1/6)",
+      "boundary": "no distribution in growing arithmetic-progression moduli and no reflected-prime-pair lower bound"
+    },
+    {
+      "id": "S3",
+      "authors": [
+        "Kaisa Matomäki",
+        "Sebastian Zuniga Alterman"
+      ],
+      "title": "Weighted sieves with switching",
+      "version": "formal journal 2025; arXiv:2405.19063v3 revised 2025-03-14",
+      "publication_date": "2025-05-28 online",
+      "journal": "Mathematical Proceedings of the Cambridge Philosophical Society 179 (2025), 351–372",
+      "doi": "10.1017/S0305004125000258",
+      "url": "https://www.cambridge.org/core/journals/mathematical-proceedings-of-the-cambridge-philosophical-society/article/weighted-sieves-with-switching/986429394BA969687D48224E177E2F1C",
+      "arxiv": "https://arxiv.org/abs/2405.19063v3",
+      "refs": [
+        "turn639081693search0",
+        "turn405021878view0",
+        "turn551643064view0",
+        "turn342009771view1",
+        "turn867969572view2",
+        "turn185811900search1"
+      ],
+      "actually_read": "Introduction, section 2 rough-number range and Definition 2.4, Lemma 2.5, section 3 Assumption 3.1 A1–A5 and Theorem 3.2",
+      "admitted": "mechanism and exact admission conditions only",
+      "not_admitted": [
+        "fixed epsilon roughness cannot directly be replaced by 1/u_N tending to zero",
+        "at-most P3 does not count exactly two rough primes",
+        "both original and switched distribution hypotheses missing for original c, w, chi"
+      ],
+      "transfer_status": "STOP until actual uniform arithmetic input is established"
+    },
+    {
+      "id": "S4",
+      "authors": [
+        "Alexander E. Holroyd",
+        "Terry Soo"
+      ],
+      "title": "Insertion and deletion tolerance of point processes",
+      "version": "Electronic Journal of Probability 18 (2013), paper 74, final accepted 2013-08-08; supersedes arXiv:1007.3538",
+      "doi": "10.1214/EJP.v18-2621",
+      "url": "https://www.maths.tcd.ie/EMIS/journals/EJP-ECP/article/download/2621/2621-14469-1-PB.pdf",
+      "refs": [
+        "turn405021878view1",
+        "turn551643064view1",
+        "turn342009771view0",
+        "turn867969572view1"
+      ],
+      "actually_read": "definitions and Theorems 1.1–1.5; Example 2.3 and related non-equivalence examples",
+      "admitted": "clarifies that insertion/deletion tolerance and Palm absolute continuity are assumptions or equivalences with extra hypotheses",
+      "not_admitted": "fixed-product reflected-prime factor process has no supplied translation invariance or insertion-tolerance theorem"
+    }
+  ],
+  "search_log": [
+    {
+      "queries": [
+        "Chen theorem general linear forms large coefficient primes almost primes switching weighted lower bound",
+        "size bias Palm distribution entropy deletion insertion Poisson point process theorem",
+        "Chen theorem switching weighted sieve error correction arithmetic progressions large moduli"
+      ],
+      "refs": [
+        "turn639081693search0",
+        "turn639081693search5",
+        "turn639081693search7"
+      ]
+    },
+    {
+      "queries": [
+        "Chen theorem \"exactly two\" primes parity problem paper",
+        "Goldbach prime product two distinct primes \"parity\" Chen theorem"
+      ],
+      "refs": [
+        "turn405021878search0",
+        "turn405021878search1"
+      ],
+      "use": "recall and boundary checks; main switching claims rely on actually read S3"
+    },
+    {
+      "queries": [
+        "site:terrytao.wordpress.com \"Mertens\" \"sum\" \"1/p\" \"254A\"",
+        "\"Weighted sieves with switching\" correction erratum Matomäki",
+        "\"Insertion and deletion tolerance of point processes\" erratum correction"
+      ],
+      "refs": [
+        "turn551643064search0",
+        "turn551643064search3",
+        "turn551643064search4",
+        "turn551643064search5",
+        "turn551643064search6"
+      ],
+      "use": "primary source matching and reverse correction search"
+    },
+    {
+      "queries": [
+        "\"254A, Notes 1\" \"Mertens\" \"typo\"",
+        "\"Weighted sieves with switching\" \"erratum\" OR \"corrigendum\""
+      ],
+      "refs": [
+        "turn185811900search0",
+        "turn185811900search1"
+      ],
+      "use": "actual corrections found in Tao comments; arXiv v3 verified for switching"
+    }
+  ],
+  "negative_search_conclusion": "No retrieved separate correction changes the admitted switching/Palm mechanisms; this is not a claim that no errata exist. The moving-endpoint Mertens remainder is checked independently.",
+  "new_results": [
+    "exact actual weighted upward-core identity, with child cores beyond D retained",
+    "uniform unfiltered rough-prime and distinct-semiprime candidates for all c<=N^(2/3)",
+    "original-weight ratio simplification preserving w and chi on labels",
+    "absolute normalization ell^2 G/(2 Z)=E[w kappa]+o(1) without positive lower bound",
+    "regularized entropy sufficient condition with original-source inputs still unpaid"
+  ],
+  "finite_certificate_scope": {
+    "diagnostic_y": 3,
+    "diagnostic_positive_mass": "uniform counts and separately declared rational marks",
+    "uses_real_same_N_prime_support": true,
+    "original_y_N_or_w_chi_identified_with_diagnostics": false,
+    "asymptotic_core_supply_inferred_from_finite_tests": false
+  },
+  "unpaid": [
+    "NEXT31 relative core supply",
+    "32.NEXT absolute bad-label deletion",
+    "actual reflected-prime survival comparison",
+    "original signed energy o(lambda_N)",
+    "all cuts/Hall",
+    "strong Goldbach"
+  ],
+  "remote_or_Lean_changes": false
+}

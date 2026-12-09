@@ -1,0 +1,227 @@
+{
+  "status": "PASS",
+  "round": 32,
+  "branch": "P5/P7",
+  "main_report_sha256": "583ae2a66b4c37d81c4394118d225d389509608c2419b3e6e54d65c0b3f0e1b8",
+  "prior_report_sha256": "2143d2a1c397ee8874bc32d4c984830e2b38e8567a1614fdfa236779ba94b4e2",
+  "candidate_extraction_uses_factorization_of_t": false,
+  "candidate_extraction_uses_factorization_of_N": false,
+  "upstream_unique_t_cost_not_included": true,
+  "finite_diagnostics_in_original_asymptotic_fine_windows": false,
+  "Goldbach_proved": false,
+  "original_weighted_supply_proved": false,
+  "six_single_candidate_types": 6,
+  "role_table": [
+    {
+      "window": "P7",
+      "type": "12;31",
+      "fixed": "B",
+      "unchanged_roles": [
+        2,
+        3
+      ],
+      "rho": "6787/200000",
+      "unchanged_label_lower": "69613/200000",
+      "rho_minus_lower": "-31413/100000",
+      "at_most_one_k": true
+    },
+    {
+      "window": "P7",
+      "type": "23;31",
+      "fixed": "B",
+      "unchanged_roles": [
+        1,
+        2
+      ],
+      "rho": "3083/20000",
+      "unchanged_label_lower": "3117/20000",
+      "rho_minus_lower": "-17/10000",
+      "at_most_one_k": true
+    },
+    {
+      "window": "P7",
+      "type": "32;11",
+      "fixed": "B",
+      "unchanged_roles": [
+        2,
+        3
+      ],
+      "rho": "9987/200000",
+      "unchanged_label_lower": "69613/200000",
+      "rho_minus_lower": "-29813/100000",
+      "at_most_one_k": true
+    },
+    {
+      "window": "P7",
+      "type": "33;21",
+      "fixed": "B",
+      "unchanged_roles": [
+        1,
+        2
+      ],
+      "rho": "4843/20000",
+      "unchanged_label_lower": "3117/20000",
+      "rho_minus_lower": "863/10000",
+      "at_most_one_k": false
+    },
+    {
+      "window": "P5",
+      "type": "11;32",
+      "fixed": "A",
+      "unchanged_roles": [
+        2,
+        3
+      ],
+      "rho": "201/1250",
+      "unchanged_label_lower": "389/2000",
+      "rho_minus_lower": "-337/10000",
+      "at_most_one_k": true
+    },
+    {
+      "window": "P5",
+      "type": "12;31",
+      "fixed": "A",
+      "unchanged_roles": [
+        2,
+        3
+      ],
+      "rho": "17/20000",
+      "unchanged_label_lower": "389/2000",
+      "rho_minus_lower": "-3873/20000",
+      "at_most_one_k": true
+    },
+    {
+      "window": "P5",
+      "type": "21;33",
+      "fixed": "B",
+      "unchanged_roles": [
+        1,
+        2
+      ],
+      "rho": "509/4000",
+      "unchanged_label_lower": "3901/20000",
+      "rho_minus_lower": "-339/5000",
+      "at_most_one_k": true
+    },
+    {
+      "window": "P5",
+      "type": "31;23",
+      "fixed": "B",
+      "unchanged_roles": [
+        1,
+        2
+      ],
+      "rho": "5097/20000",
+      "unchanged_label_lower": "3901/20000",
+      "rho_minus_lower": "299/5000",
+      "at_most_one_k": false
+    }
+  ],
+  "positive_diagnostic": {
+    "point": [
+      19,
+      199,
+      5,
+      61,
+      71,
+      7
+    ],
+    "t": 99,
+    "Q": 10,
+    "j0": 9,
+    "short_list": [
+      9
+    ],
+    "long_list": [
+      9,
+      19,
+      29,
+      39,
+      49,
+      59,
+      69,
+      79,
+      89,
+      99
+    ],
+    "outcomes": [
+      {
+        "k": 9,
+        "target": 11,
+        "A": 19,
+        "Y": 31,
+        "B": 601,
+        "Z": 11,
+        "s": 12,
+        "h": -639,
+        "r": "6/24611",
+        "status": "valid arithmetic diagnostic; fine-box membership not claimed"
+      },
+      {
+        "k": 19,
+        "rejected_at": "divisibility"
+      },
+      {
+        "k": 29,
+        "rejected_at": "divisibility"
+      },
+      {
+        "k": 39,
+        "rejected_at": "divisibility"
+      },
+      {
+        "k": 49,
+        "rejected_at": "divisibility"
+      },
+      {
+        "k": 59,
+        "rejected_at": "divisibility"
+      },
+      {
+        "k": 69,
+        "rejected_at": "divisibility"
+      },
+      {
+        "k": 79,
+        "rejected_at": "divisibility"
+      },
+      {
+        "k": 89,
+        "rejected_at": "divisibility"
+      },
+      {
+        "k": 99,
+        "target": 1,
+        "rejected_at": "target primality"
+      }
+    ]
+  },
+  "negative_diagnostic": {
+    "point": [
+      61,
+      71,
+      7,
+      19,
+      199,
+      5
+    ],
+    "t": -99,
+    "Q": 10,
+    "list": [
+      -9
+    ],
+    "outcome": {
+      "k": -9,
+      "target": 11,
+      "A": 601,
+      "Y": 11,
+      "B": 19,
+      "Z": 31,
+      "s": -12,
+      "h": 639,
+      "r": "-6/24611",
+      "status": "valid arithmetic diagnostic; fine-box membership not claimed"
+    }
+  },
+  "signed_residue_checks": 800
+}

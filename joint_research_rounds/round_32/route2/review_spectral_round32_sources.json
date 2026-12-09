@@ -1,0 +1,49 @@
+{
+  "round": 32,
+  "route": 2,
+  "purpose": "independent spectral cross-review",
+  "reviewed_main_relative": "../route1/spectral_round32.md",
+  "reviewed_main_sha256": "1d805ebb3f7a914e87b3f85c5da6dde0353c0c44cc34d70deb0738729b85c9bd",
+  "actually_read": [
+    {
+      "path_relative_to_research_work": "round32/route1/spectral_round32.md",
+      "sections": "§§1–8, including final §§0,7,8 corrections",
+      "sha256": "1d805ebb3f7a914e87b3f85c5da6dde0353c0c44cc34d70deb0738729b85c9bd"
+    },
+    {
+      "path_relative_to_research_work": "round30/route1/spectral_round30.md",
+      "sections": "§§1–5 original one-sided interface, K, full Q, row mask, hard-tail-main prerequisites",
+      "sha256": "b1b519a8f6c85531778a9dc477e176f1d3ae0c580ec5c7c3f271e61cdfbe3d5d"
+    },
+    {
+      "path_relative_to_research_work": "round31/route1/spectral_round31.md",
+      "sections": "§§1–3 original atom normalization, full-source and canonical-source distinction, ND and low mode",
+      "sha256": "8741de8b8c89c18d2eff12277bfd86a2b2131ccc53ce3bb41f086009c693f5c2"
+    }
+  ],
+  "primary_source_independently_opened": {
+    "author": "Ramon M. Nunes",
+    "title": "A Note on the least squarefree number in an arithmetic progression",
+    "version": "arXiv:1605.03347v1, 2016-05-11",
+    "url": "https://arxiv.org/pdf/1605.03347",
+    "retrieval_ref": "turn365938392view0",
+    "actually_read": "Theorem 1.1, Lemma 1.3, equation (19), associated short-box hypotheses",
+    "admitted": "direct exponent comparison for the specified absolute h-sum attempt",
+    "not_admitted": "no pointwise large-square tail, no arithmetic independence, no original spectral source identity",
+    "independent_correction_search": "not repeated by reviewer; author source card records its own searches"
+  },
+  "review_corrections_confirmed": [
+    "Poisson formula (32.11) has the explicit +O term",
+    "(32.15) is uniform additive error; relative error only on the common ND interval",
+    "large-square multiplicity sum is distinguished from its union indicator in §7",
+    "exceptional output/input cross-block infinity-to-two and two-to-two prices remain distinct"
+  ],
+  "analytical_scope": "primitive geometry, full dual tail, positive overlap, prime-power L2, small-square sum, fixed-time good rows, original full-Q normalization, exact cross-block limits",
+  "finite_scope": "standard-library exact diagnostic arithmetic, explicitly non-original rational profile; no all-X asymptotic certificate",
+  "remaining_open": [
+    "SQTAIL or adequate exceptional negative moments/signed cross estimates",
+    "historical F/Q/nu atom identity",
+    "full SOURCE",
+    "strong Goldbach"
+  ]
+}

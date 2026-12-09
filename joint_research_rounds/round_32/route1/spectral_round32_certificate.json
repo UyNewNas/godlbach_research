@@ -1,0 +1,73 @@
+{
+  "status": "PASS",
+  "arithmetic": "exact Python integers and fractions.Fraction; no floating comparison",
+  "locks": {
+    "route1/spectral_round32.md": "1d805ebb3f7a914e87b3f85c5da6dde0353c0c44cc34d70deb0738729b85c9bd",
+    "prior_round31/route1/spectral_round31.md": "8741de8b8c89c18d2eff12277bfd86a2b2131ccc53ce3bb41f086009c693f5c2"
+  },
+  "checks": {
+    "primitive_rectangles": 9472,
+    "bad_prime_row_maps": 436,
+    "prime_witness_gcd_checks": 752,
+    "square_union_checks": 4096,
+    "multiple_square_examples": 221,
+    "finite_congruence_atoms": 20800,
+    "fixed_d_h_injections": 480,
+    "matching_projection_profiles": 15,
+    "exact_cross_sign_vectors": 220,
+    "high_row_profiles": 59,
+    "rational_scale_relations": 29
+  },
+  "examples": {
+    "prime_power_gcd_counterexample": {
+      "p": 7,
+      "r": 4,
+      "d": 4,
+      "v": 1,
+      "u": 2
+    },
+    "high_profiles": [
+      {
+        "n": 8,
+        "k": 2,
+        "kappa_squared": "196/121"
+      },
+      {
+        "n": 12,
+        "k": 2,
+        "kappa_squared": "766/361"
+      },
+      {
+        "n": 16,
+        "k": 2,
+        "kappa_squared": "1912/729"
+      },
+      {
+        "n": 32,
+        "k": 2,
+        "kappa_squared": "16096/3481"
+      },
+      {
+        "n": 64,
+        "k": 2,
+        "kappa_squared": "130480/15129"
+      },
+      {
+        "n": 128,
+        "k": 2,
+        "kappa_squared": "1047376/63001"
+      }
+    ]
+  },
+  "scope": [
+    "finite primitive lattice geometry and prime-factor retention",
+    "actual finite squarefree/congruence supports with unit diagnostic coefficients",
+    "exact matching centering, inverse-mass profile, and cross-block norms",
+    "exact rational scale arithmetic"
+  ],
+  "not_proved_by_certificate": [
+    "uniform Poisson asymptotics, ND, PNT, or the infinite Fourier tail",
+    "the historical source equals the declared canonical matching envelope",
+    "the remaining bad-row hard sectors, SQTAIL, or Goldbach"
+  ]
+}

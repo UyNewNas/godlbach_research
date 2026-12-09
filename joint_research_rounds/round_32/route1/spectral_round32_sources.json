@@ -1,0 +1,137 @@
+{
+  "round": 32,
+  "route": "spectral / true matching positive envelope and original inverse low mode",
+  "date": "2026-12-08",
+  "timezone": "Asia/Shanghai",
+  "skill": "goldbach-research-search:goldbach-research-search",
+  "search_engine": "system1 only; direct primary-source open/find also used",
+  "delegated_refresh": "Root performs the current OpenAI/math and RH/GRH front-end refresh. This subroute neither repeats it nor claims independent coverage.",
+  "target": {
+    "object": "R39 explicit separated basic block, predelete only s1=s2, then center each original Poisson atom; actual Lambda and mu labels retained",
+    "goal": "Control matching-internal positive mass and the probability w_r=F_r^{-1}/sum_s F_s^{-1} with the original full-row projection, before adding any further source masks.",
+    "quantifiers": "All sufficiently large X, all p in the fixed p-scale and all nonzero rows r for the upper bounds; fixed uniform cutoff seminorms and the declared common ND window. The lower row bound permits O(p X^{-zeta}) exceptions.",
+    "not_equivalent_to_goldbach": "The proved quantities are positive local envelope/geometry bounds. No prime-pair lower bound or original source equality is assumed or concluded."
+  },
+  "primary_cards": [
+    {
+      "id": "R32-HENK",
+      "authors": ["Martin Henk"],
+      "title": "Successive Minima and Lattice Points",
+      "version": "arXiv:math/0204158v1",
+      "date": "2002-04-12",
+      "url": "https://arxiv.org/pdf/math/0204158",
+      "metadata_url": "https://arxiv.org/abs/math/0204158",
+      "refs": ["turn250071493view0", "turn229848214view4", "turn114226581view1"],
+      "read_scope": "Theorems 1.2–1.5, the stated Conjecture 1.4, section 2 and Lemma 2.1; official version history.",
+      "external_input_used": "No external all-dimensional lattice bound is assumed. The paper is used to check the successive-minima mechanism and the distinction between all lattice points and primitive directions.",
+      "own_exact_lemma": "For r a unit mod prime p, the symmetric rectangle |A|<=A0, |B|<=B0 contains at most 2+8 A0 B0/p primitive solutions rA=B mod p. Angular adjacent determinants are nonzero multiples of p.",
+      "map": "Apply to primitive reductions of (d v,u). Under |u|<d and d truly prime, d survives gcd reduction. This bounds bad prime d with a short dual vector; separated normalized dual points then admit uniform Poisson summation.",
+      "conditions": "Primitive points, two-dimensional symmetric rectangle, prime modulus; true prime d cannot be replaced by arbitrary prime powers at the gcd step.",
+      "admission": "Admitted as a mechanism comparison, with a complete independent proof of the actual local statement in manuscript section 2.",
+      "evidence": "Primary text read; analytic proof independently reviewed; exact finite geometry diagnostic; no Lean proof claimed."
+    },
+    {
+      "id": "R32-LEVERAGE",
+      "authors": ["Petros Drineas", "Malik Magdon-Ismail", "Michael W. Mahoney", "David P. Woodruff"],
+      "title": "Fast Approximation of Matrix Coherence and Statistical Leverage",
+      "publication": "JMLR 13(111), 3475–3506 (2012)",
+      "url": "https://jmlr.org/papers/volume13/drineas12a/drineas12a.pdf",
+      "refs": ["turn250071493view1", "turn229848214view3", "turn839590525view4"],
+      "read_scope": "Definition 1 and Theorem 2; selected proof details about approximating row leverage scores.",
+      "external_input_used": "Leverage is the squared row norm of an orthonormal basis for the relevant column space. The randomized approximation theorem is not used as a distribution theorem.",
+      "own_exact_lemma": "For the original one-dimensional low mode g_r=F_r^{-1/2}, leverage is w_r=F_r^{-1}/sum F^{-1}, and F^{-1/2}QF^{1/2}=I-w 1^T. This identity is proved algebraically in the manuscript.",
+      "map": "The infinity-to-2 cost on row selector I depends on |I| sum_I w_r^2. A true matching row lower bound and full-row reciprocal normalization control this cost on the good rows.",
+      "not_transferred": "A relative approximation algorithm does not imply low coherence, flat w, a squarefree row lower bound, or a valid new source mask.",
+      "admission": "Admitted for the exact structural identification; algorithmic sampling is not invoked to pay the number-theoretic gate.",
+      "evidence": "Primary text read; exact rational counterprofiles and block identities checked; analytic arithmetic claims are separately proved."
+    },
+    {
+      "id": "R32-SQUAREFREE-BOX",
+      "authors": ["Ramon M. Nunes"],
+      "title": "A Note on the least squarefree number in an arithmetic progression",
+      "version": "arXiv:1605.03347v1",
+      "date": "2016-05-11",
+      "url": "https://arxiv.org/pdf/1605.03347",
+      "metadata_url": "https://arxiv.org/abs/1605.03347",
+      "refs": ["turn229848214view0", "turn229848214view1", "turn839590525view0", "turn839590525view2", "turn576638178view0", "turn576638178view1"],
+      "read_scope": "Theorem 1.1; definition of S_{u,v}; Lemma 1.3; symmetry (9); dyadic argument and formula (19).",
+      "exact_content": "The progression asymptotic is uniform for squarefree moduli q coprime to a with q<=Y^(25/36-epsilon). The short-box estimate uses specified powers (1,-2) and (2,-1), one length <=q^(3/4), and the other <q/2. Where both applications are allowed, (19) gives q^epsilon times min(A^(2/3) K^(1/4), A^(1/4) K^(2/3)).",
+      "map": "For ell around X^kappa, write the square-divisible label n=ell^2 m and combine d m as a, allowing a divisor-weight X^epsilon upper bound. Then A=X^(27/40-2kappa), K=X^kappa, and a ell^2=r^{-1}h mod p.",
+      "computed_cost": "Absolute summation over h and the original H amplitude pay HL=p. The resulting exponents are 11/10-13kappa/12 and 131/160+kappa/6, both above 27/40 for 0<=kappa<=1/4 even before short-side restrictions are imposed.",
+      "admission": "Not admitted as payment of SQTAIL. The individual progression range also misses p=M^(13/10)>M. This rejects this precise absolute application, not all square-congruence methods.",
+      "evidence": "Full relevant original theorem/formulas read; parameter substitutions independently derived and rationally checked; no external formal verification claimed."
+    },
+    {
+      "id": "R32-MODIFIED-KLOOSTERMAN-CANDIDATE",
+      "authors": ["Ramon M. Nunes"],
+      "title": "Squarefree integers in large arithmetic progressions",
+      "version": "arXiv:1602.00311v1",
+      "date": "2016-01-31",
+      "url": "https://arxiv.org/pdf/1602.00311",
+      "metadata_url": "https://arxiv.org/abs/1602.00311",
+      "refs": ["turn229848214view2", "turn839590525view3", "turn114226581view0"],
+      "read_scope": "Theorem 1.2 and the defining modified exponential-sum kernel; official version history. Not an audit of the entire paper.",
+      "exact_conditions": "Prime modulus, M<=N^2, N<q, MN^2<q^2; a specified modified quadratic Kloosterman-type kernel with one coefficient sequence and one interval.",
+      "map": "Could only enter after a complete Fourier transform of the actual square-divisor row, including prime log weights and the h averaging; this transform is not completed here.",
+      "admission": "Candidate only. No arbitrary-weight or arbitrary-kernel generalization, no paid tail bound.",
+      "evidence": "Relevant theorem and metadata read; no claim of complete proof audit or formalization."
+    }
+  ],
+  "own_new_results": [
+    "Uniform genuine-prime-tag quadrature: P_r[Phi]=M sum_d log d integral(Phi)+O(B R^(-A)+p R^2 log X).",
+    "True squarefree row caps plus global density 6/pi^2>1/2 give deterministic matching overlap; W_match is comparable to B1 B2 without the full-block mass-transfer penalty.",
+    "Prime-power labels remain in the canonical envelope and are controlled in row L2, with relative square-root loss X^(-1/80) up to logs.",
+    "Small-square Poisson costs p R^2 Z0^3. For 2sigma+3zeta<1/40, all but O(p/Z0) actual rows have M_r>=c B1 B2/p at one fixed ND time.",
+    "With original full-row Q normalization, w_good<=C/p and good-good hard tail-main pays V_nu^2 X^(763/480+epsilon).",
+    "Exact non-symmetric four-block costs keep bad-output rows open. An all-high abstract profile reaches the X^(1/4) inverse-mass loss despite ordinary positive-mass flatness."
+  ],
+  "corrections_during_review": [
+    "Restored the missing + before O in (32.11) and cleaned a control-character display artifact.",
+    "The global squarefree row average is delta p U_i+o(p B_i) uniformly in time. Relative o(1) is only asserted on the fixed ND interval where U_i is comparable to B_i.",
+    "The large-square sum counts multiplicities. Only its union indicator is bounded by the unweighted cap with coefficient one; the multiplicity sum has O_zeta(1) loss.",
+    "The root-provided cross-block 2-to-2 costs were explicitly distinguished from the infinity-to-2 norm required by the R30 interface."
+  ],
+  "reverse_queries": [
+    {
+      "q": "\"Successive Minima and Lattice Points\" Henk correction erratum",
+      "result": "No authoritative correction changing the mechanism used was retrieved. This is not proof that no correction exists."
+    },
+    {
+      "q": "squarefree numbers arithmetic progressions large moduli bilinear forms prime square divisors arxiv Nunes",
+      "result": "Retrieved and read the two distinct Nunes preprints; distinguished individual progression ranges from the actual three-variable weighted congruence."
+    },
+    {
+      "q": "squarefree bilinear congruence prime arxiv",
+      "result": "Used to examine alternatives retaining h averaging, without importing an unproved Fourier bridge."
+    }
+  ],
+  "historical_sources": {
+    "prior_main": "../prior_round31/route1/spectral_round31.md",
+    "prior_main_sha256": "8741de8b8c89c18d2eff12277bfd86a2b2131ccc53ce3bb41f086009c693f5c2",
+    "R39": "../prior_round31/route1/source_snapshots/R39_poisson_appendix.md",
+    "R35": "../prior_round31/route1/source_snapshots/historical_round35.md",
+    "history_manifest": "../prior_round31/route1/source_snapshots/history_manifest.json",
+    "read_scope": "R31 canonical definition and original-F boundary; R39 (P3)–(P8), particularly all four centered terms and denominator p-1; R35 original positive envelope and Q definitions. Existing full historical inventory remains preserved in the frozen R31 snapshot.",
+    "remote_status": "No remote refresh or mutation by this subroute. The earlier frozen fixed-commit record is not described as a newly read remote head."
+  },
+  "conductor_cross_review": {
+    "file": "review_conductor_round32.md",
+    "conductor_sha256": "1f9c58d0ae01115aeda83cff744d15495be6c535615920237a4c9d1a60ef7bc6",
+    "sqtail_sha256": "9bf98b70758e093d74628d351adcc92c0ddc4ff29a15eb16edf92454cd38be5a",
+    "primary_refs": ["turn716894109view0", "turn610346279view0", "turn706464946view1", "turn207092922view1"],
+    "scope": "Actual matrix-mass and sampling-variance derivations, complex BSS pairing, original error exponent, fixed-direction distinction, and the h-averaged square-tail Holder estimate.",
+    "failed_reads": [
+      "https://cs-www.cs.yale.edu/homes/spielman/PAPERS/sirev56-2_315.pdf",
+      "https://www.cs.princeton.edu/courses/archive/spr04/cos598B/bib/DrineasK-montecarlo.pdf"
+    ],
+    "failure_handling": "BSS original arXiv theorem was read successfully; variance identities were rederived. Failed endpoints are not called full reads."
+  },
+  "open_gates": [
+    "S32-SQTAIL: the uniform large-prime-square row tail with coefficient U_i/4",
+    "Bad-output, bad-bad and remaining hard masked cross sectors",
+    "Historical original atomization, F and Q equality with the declared canonical matching object",
+    "Original V_nu, upstream positive-mass accounting and complete SOURCE",
+    "Other delta sectors, all prime-power hard pairings and Goldbach positivity"
+  ],
+  "evidence_boundary": "Analytic proofs and exact finite diagnostics are separate. No Lean or remote changes; no proof of Goldbach; no new full global absolute budget payment."
+}

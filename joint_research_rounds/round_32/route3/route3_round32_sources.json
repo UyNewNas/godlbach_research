@@ -1,0 +1,95 @@
+{
+  "round": 32,
+  "date_local": "2026-12-08",
+  "timezone": "Asia/Shanghai",
+  "search_engine": "system1_search_query only",
+  "third_party_full_text_files_in_deliverable": false,
+  "source_cards": [
+    {
+      "id": "S1",
+      "authors": ["Manindra Agrawal", "Neeraj Kayal", "Nitin Saxena"],
+      "title": "PRIMES is in P",
+      "publication": "Annals of Mathematics 160 (2004), 781–793",
+      "official_url": "https://annals.math.princeton.edu/2004/160-2/p12",
+      "author_full_text_url": "https://cse.iitk.ac.in/users/nitin/papers/annals04.pdf",
+      "doi": "10.4007/annals.2004.160.781",
+      "read": "作者链接的全文 §4 Theorem 4.1，§5 Theorem 5.1；另核官方出版记录。该作者文件不是据页数猜定的出版版。",
+      "used_claim": "确定性、无条件、多项式位复杂度的素性判定；仅用于已经提取出的固定个数候选。",
+      "not_supplied": "整数分解算法、未知候选的存在性、原逐中心素数相关。",
+      "correction_status": "反向检索找到正式 2019 勘误；必须与 S2 一并使用。",
+      "retrieval_refs": ["turn398094627view2", "turn993287479view0", "turn645083821view1"]
+    },
+    {
+      "id": "S2",
+      "authors": ["Manindra Agrawal", "Neeraj Kayal", "Nitin Saxena"],
+      "title": "Errata: PRIMES is in P",
+      "publication": "Annals of Mathematics 189 (2019), 317–318",
+      "official_url": "https://annals.math.princeton.edu/2019/189-1/p06",
+      "full_text_url": "https://annals.math.princeton.edu/wp-content/uploads/annals-v189-n1-p06-s.pdf",
+      "doi": "10.4007/annals.2019.189.1.6",
+      "read": "两页全文；原 Lemma 4.3 的错误与修正证明。",
+      "used_claim": "以完整移除与 n 共享的素数幂来修复模数互素步骤；修正后保留所需模数的多项式界。",
+      "not_supplied": "任何 Goldbach 或原窗口供应。",
+      "retrieval_refs": ["turn993287479search0", "turn645083821view0"]
+    },
+    {
+      "id": "S3",
+      "authors": ["Ben Green", "Terence Tao"],
+      "title": "Linear equations in primes",
+      "publication": "Annals of Mathematics 171 (2010), 1753–1850",
+      "official_url": "https://annals.math.princeton.edu/2010/171-3/p08",
+      "full_text_url": "https://arxiv.org/pdf/math/0606088",
+      "version_read": "arXiv math/0606088v2, 2008-04-22",
+      "doi": "10.4007/annals.2010.171.1753",
+      "read": "全文 Definition 1.5、二元例子、Lemma 1.6，预印本第 7–8 页；核对官方出版记录。",
+      "used_claim": "保留两个仿射相关的非恒定线性式时，不属于该有限复杂度接口。",
+      "not_supplied": "本轮异号一变量二素数系统的正下界；没有把旧稿的历史条件状态当成今日总状态。",
+      "correction_search": "准确标题加 erratum/correction/corrigendum 的 system1 检索未检出该文正式勘误；这不是不存在勘误的证明。",
+      "retrieval_refs": ["turn398094627view0", "turn204121849view0", "turn696131699view0", "turn376569797view1"]
+    },
+    {
+      "id": "S4",
+      "authors": ["James Maynard"],
+      "title": "Dense clusters of primes in subsets",
+      "publication": "Compositio Mathematica 152 (2016), 1517–1554",
+      "official_url": "https://www.cambridge.org/core/journals/compositio-mathematica/article/dense-clusters-of-primes-in-subsets/B49458BB98CB2D9C93ACF3BB09B4B08D",
+      "publisher_full_text_url": "https://compositio.nl/Content/prize2018_maynard.pdf",
+      "doi": "10.1112/S0010437X16007296",
+      "read": "出版页 1518–1519 的 Hypothesis 1、Theorem 3.1 和随后的适用边界；另看 §4 系数记号。",
+      "used_claim": "在指定分布条件下供应若干素数取值的数量；单纯数量输出不规定互补的两角色同时为素数。",
+      "original_source_mapping": "当前系数与原细窗准入没有认证；即便准入，正文自证的匹配计数阈值仍需成对信息。",
+      "correction_search": "准确标题加 erratum/correction，结果中相关 Polymath 文章的勘误不是本文勘误；未检出本文正式勘误。",
+      "retrieval_refs": ["turn398094627view1", "turn696131699view2", "turn376569797search3"]
+    }
+  ],
+  "queries": [
+    "\"Dense clusters of primes in subsets\" correction erratum negative coefficients",
+    "\"Linear equations in primes\" erratum complexity affinely related",
+    "\"PRIMES is in P\" 2004 published pdf Agrawal Kayal Saxena",
+    "site.cse.iitk.ac.in \"PRIMES is in P\" pdf \"2004\"",
+    "\"Dense clusters of primes in subsets\" \"erratum\"",
+    "\"Linear equations in primes\" \"correction\"",
+    "\"PRIMES is in P\" \"erratum\" Agrawal Kayal Saxena",
+    "\"Linear equations in primes\" \"corrigendum\" Green Tao",
+    "\"Dense clusters of primes in subsets\" \"correction\" Maynard"
+  ],
+  "local_inputs": [
+    {
+      "path": "../prior_round31/route3/p7_round31.md",
+      "sha256": "2143d2a1c397ee8874bc32d4c984830e2b38e8567a1614fdfa236779ba94b4e2",
+      "scope": "冻结的唯一首参数分类、原细窗范围、原权分布与拒绝门；不重复为 R32 新结论。"
+    },
+    {
+      "path": "../prior_round31/route3/quaternion_round31.md",
+      "sha256": "062d1f0bd32d54a384dde210c9515722861be2cae9753cd7c389693cd6ee49fd",
+      "scope": "原同中心正源、物理端点不变量及有限真角色诊断；R32 非零剪切改变物理端点。"
+    }
+  ],
+  "mathematical_boundaries": {
+    "P7_candidate_extraction_is_not_prime_supply": true,
+    "local_admissibility_is_not_pair_asymptotic": true,
+    "matching_flag_example_is_not_arithmetic_counterexample": true,
+    "finite_examples_do_not_establish_original_fine_window_membership": true,
+    "Goldbach_proved": false
+  }
+}

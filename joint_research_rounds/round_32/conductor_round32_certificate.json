@@ -1,0 +1,246 @@
+{
+  "round": 32,
+  "status": "PASS",
+  "manuscript_sha256": "1f9c58d0ae01115aeda83cff744d15495be6c535615920237a4c9d1a60ef7bc6",
+  "prior_sha256": "3abdaeb8d97a4ea1c13602c96f73b10b1df1b5428388267ab8b5f5fbe5d20b67",
+  "original_frequency_checks": {
+    "records": [
+      {
+        "c": 5,
+        "nu": 0,
+        "a": 2,
+        "b": 2,
+        "phi": 4,
+        "replacement_numerator": 12,
+        "frame_numerator": 2
+      },
+      {
+        "c": 5,
+        "nu": 1,
+        "a": 2,
+        "b": 2,
+        "phi": 4,
+        "replacement_numerator": 12,
+        "frame_numerator": 2
+      },
+      {
+        "c": 5,
+        "nu": 2,
+        "a": 2,
+        "b": 2,
+        "phi": 4,
+        "replacement_numerator": 12,
+        "frame_numerator": 2
+      },
+      {
+        "c": 5,
+        "nu": 4,
+        "a": 2,
+        "b": 2,
+        "phi": 4,
+        "replacement_numerator": 12,
+        "frame_numerator": 2
+      },
+      {
+        "c": 7,
+        "nu": 0,
+        "a": 2,
+        "b": 2,
+        "phi": 6,
+        "replacement_numerator": 20,
+        "frame_numerator": 2
+      },
+      {
+        "c": 7,
+        "nu": 1,
+        "a": 2,
+        "b": 2,
+        "phi": 6,
+        "replacement_numerator": 20,
+        "frame_numerator": 2
+      },
+      {
+        "c": 7,
+        "nu": 2,
+        "a": 2,
+        "b": 2,
+        "phi": 6,
+        "replacement_numerator": 20,
+        "frame_numerator": 2
+      },
+      {
+        "c": 7,
+        "nu": 6,
+        "a": 2,
+        "b": 2,
+        "phi": 6,
+        "replacement_numerator": 20,
+        "frame_numerator": 2
+      },
+      {
+        "c": 9,
+        "nu": 0,
+        "a": 2,
+        "b": 2,
+        "phi": 6,
+        "replacement_numerator": 20,
+        "frame_numerator": 2
+      },
+      {
+        "c": 9,
+        "nu": 1,
+        "a": 2,
+        "b": 2,
+        "phi": 6,
+        "replacement_numerator": 20,
+        "frame_numerator": 2
+      },
+      {
+        "c": 9,
+        "nu": 2,
+        "a": 2,
+        "b": 2,
+        "phi": 6,
+        "replacement_numerator": 20,
+        "frame_numerator": 2
+      },
+      {
+        "c": 9,
+        "nu": 3,
+        "a": 2,
+        "b": 2,
+        "phi": 6,
+        "replacement_numerator": 20,
+        "frame_numerator": 2
+      },
+      {
+        "c": 9,
+        "nu": 8,
+        "a": 2,
+        "b": 2,
+        "phi": 6,
+        "replacement_numerator": 20,
+        "frame_numerator": 2
+      },
+      {
+        "c": 15,
+        "nu": 0,
+        "a": 2,
+        "b": 2,
+        "phi": 8,
+        "replacement_numerator": 28,
+        "frame_numerator": 2
+      },
+      {
+        "c": 15,
+        "nu": 1,
+        "a": 2,
+        "b": 2,
+        "phi": 8,
+        "replacement_numerator": 28,
+        "frame_numerator": 2
+      },
+      {
+        "c": 15,
+        "nu": 2,
+        "a": 2,
+        "b": 2,
+        "phi": 8,
+        "replacement_numerator": 28,
+        "frame_numerator": 2
+      },
+      {
+        "c": 15,
+        "nu": 5,
+        "a": 2,
+        "b": 2,
+        "phi": 8,
+        "replacement_numerator": 28,
+        "frame_numerator": 2
+      },
+      {
+        "c": 15,
+        "nu": 14,
+        "a": 2,
+        "b": 2,
+        "phi": 8,
+        "replacement_numerator": 28,
+        "frame_numerator": 2
+      },
+      {
+        "c": 21,
+        "nu": 1,
+        "a": 2,
+        "b": 2,
+        "phi": 12,
+        "replacement_numerator": 44,
+        "frame_numerator": 2
+      },
+      {
+        "c": 21,
+        "nu": 20,
+        "a": 2,
+        "b": 2,
+        "phi": 12,
+        "replacement_numerator": 44,
+        "frame_numerator": 2
+      },
+      {
+        "c": 35,
+        "nu": 1,
+        "a": 2,
+        "b": 2,
+        "phi": 24,
+        "replacement_numerator": 92,
+        "frame_numerator": 2
+      },
+      {
+        "c": 35,
+        "nu": 34,
+        "a": 2,
+        "b": 2,
+        "phi": 24,
+        "replacement_numerator": 92,
+        "frame_numerator": 2
+      }
+    ],
+    "matrix_identities": 176,
+    "ordered_sample_outcomes": 981,
+    "subset_outcomes": 1183,
+    "weighted_sample_outcomes": 48,
+    "frame_outcomes": 280,
+    "arithmetic": "Fraction coefficients modulo exact cyclotomic polynomials"
+  },
+  "rational_importance": {
+    "importance_alternatives": 36,
+    "minimizing_probabilities": [
+      "5/23",
+      "5/23",
+      "13/23"
+    ],
+    "scalar_mean": [
+      "-10",
+      "9"
+    ],
+    "scalar_variance": [
+      "348",
+      "0"
+    ],
+    "scope": "Generic exact Hilbert-space identities; not an arithmetic counterexample"
+  },
+  "realification": {
+    "paired_realification_checks": 28,
+    "theorem_boundary": "Does not reprove BSS; verifies the complex-structure symmetrization"
+  },
+  "exponents": {
+    "operator_error_boundary": "4/25",
+    "matrix_sampling_boundary": "21/40",
+    "scalar_sampling_boundary": "23/100",
+    "strict_margin_corner_checks": 32,
+    "without_replacement_threshold_checks": 2165
+  },
+  "goldbach_proved": false,
+  "finite_tests_prove_asymptotic_claims": false,
+  "external_theorems_reproved": false,
+  "lean_kernel_run": false
+}

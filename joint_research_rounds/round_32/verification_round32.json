@@ -1,0 +1,132 @@
+{
+  "round": 32,
+  "status": "PASS",
+  "timestamp": "2026-12-08T23:22:12.172457+08:00",
+  "python": "3.12.16 (main, Oct 26 2026, 14:08:45) [Clang 23.1.3 ]",
+  "finite_scripts_passed": 8,
+  "checks": [
+    {
+      "script": "conductor_round32_certificate.py",
+      "script_sha256": "d7c7842b628e745e60dea4edf4d5ff42f6f7969023a35becd33838c44c56971d",
+      "certificate": "conductor_round32_certificate.json",
+      "certificate_sha256": "5699bfc4197fde4397f37d557437fec8fb8ce8af31cea3078c6306aa43312df4",
+      "status": "PASS",
+      "generated_equals_stored": true,
+      "all_bindings_verified": true,
+      "bindings": {
+        "manuscript_sha256": "conductor_round32.md"
+      }
+    },
+    {
+      "script": "review_root_round32_certificate.py",
+      "script_sha256": "914caa21f07a58546bf420a40eb40972ac7457de9978c0a57b40faaacac4d975",
+      "certificate": "review_root_round32_certificate.json",
+      "certificate_sha256": "281b8a1471b74db01f0427ccdfb5e063141191d51798d79de4b5f72c37facc1a",
+      "status": "PASS",
+      "generated_equals_stored": true,
+      "all_bindings_verified": true,
+      "bindings": {
+        "reviewed_sha256::sqtail_energy_round32.md": "sqtail_energy_round32.md",
+        "reviewed_sha256::route3/p7_round32.md": "route3/p7_round32.md",
+        "reviewed_sha256::route3/quaternion_round32.md": "route3/quaternion_round32.md",
+        "reviewed_sha256::review_root_round32.md": "review_root_round32.md"
+      }
+    },
+    {
+      "script": "route1/spectral_round32_certificate.py",
+      "script_sha256": "d4980f20ae6f31c33a26fe21f20f4d000bfe41d83b928d35adaa7825c4ee450e",
+      "certificate": "route1/spectral_round32_certificate.json",
+      "certificate_sha256": "e8c054804e35636ea29cdbacf60d89d50e28d57a717340fb40b22ad79ba9a1ce",
+      "status": "PASS",
+      "generated_equals_stored": true,
+      "all_bindings_verified": true,
+      "bindings": {
+        "locks::route1/spectral_round32.md": "route1/spectral_round32.md"
+      }
+    },
+    {
+      "script": "route2/ratios_round32_certificate.py",
+      "script_sha256": "8e3e0421f17bf9d77f88d62a538fdbbe335f650f2fff90252c19206e85b1060e",
+      "certificate": "route2/ratios_round32_certificate.json",
+      "certificate_sha256": "86f2770fc798c5430bc7b0da019f014bd50f07406af151fc4f76cd712a4d0d96",
+      "status": "PASS",
+      "generated_equals_stored": true,
+      "all_bindings_verified": true,
+      "bindings": {
+        "main_sha256": "route2/ratios_round32.md"
+      }
+    },
+    {
+      "script": "route2/review_spectral_round32_certificate.py",
+      "script_sha256": "67cae77c44f653464d3333c86932aa68e4fd46e57988724e41834468f57472cb",
+      "certificate": "route2/review_spectral_round32_certificate.json",
+      "certificate_sha256": "becdd5ebdf4b13ffddb86e05cc448f6fcd2998b7f48bbd4f70c016bddc75e0e9",
+      "status": "PASS",
+      "generated_equals_stored": true,
+      "all_bindings_verified": true,
+      "bindings": {
+        "reviewed_source_sha256": "route1/spectral_round32.md"
+      }
+    },
+    {
+      "script": "route3/p7_round32_certificate.py",
+      "script_sha256": "976edd60e2588122fbb24cb34f13994bc46315c9accd3bbc65dd9b04ce005586",
+      "certificate": "route3/p7_round32_certificate.json",
+      "certificate_sha256": "e2cd8565e9267e58c010054ecc5f09681f423b41272964909bb5a8bfd02d0f18",
+      "status": "PASS",
+      "generated_equals_stored": true,
+      "all_bindings_verified": true,
+      "bindings": {
+        "main_report_sha256": "route3/p7_round32.md"
+      }
+    },
+    {
+      "script": "route3/quaternion_round32_certificate.py",
+      "script_sha256": "1a1a569f44eb74acd6be29b16a047cb67b51686d98bacc4de2b2c7dcf47d2ed3",
+      "certificate": "route3/quaternion_round32_certificate.json",
+      "certificate_sha256": "c987f104af1a872e97914a70713a6661d781d6417c85c36eab9669355ede3eb3",
+      "status": "PASS",
+      "generated_equals_stored": true,
+      "all_bindings_verified": true,
+      "bindings": {
+        "main_report_sha256": "route3/quaternion_round32.md"
+      }
+    },
+    {
+      "script": "route3/review_ratios_round32_certificate.py",
+      "script_sha256": "49b32d8a984903eb25e5841158257293d14597c1c6dcb779568f9ca359001457",
+      "certificate": "route3/review_ratios_round32_certificate.json",
+      "certificate_sha256": "0ac30a2c62372ea025b7c17c42b866820f7e059ebff5e9ad3b60f50e3b6c3da8",
+      "status": "PASS",
+      "generated_equals_stored": true,
+      "all_bindings_verified": true,
+      "bindings": {
+        "reviewed_main_sha256": "route2/ratios_round32.md",
+        "review_report_sha256": "route3/review_ratios_round32.md"
+      }
+    }
+  ],
+  "reviewed_source_hashes": {
+    "conductor_round32.md": "1f9c58d0ae01115aeda83cff744d15495be6c535615920237a4c9d1a60ef7bc6",
+    "route1/spectral_round32.md": "1d805ebb3f7a914e87b3f85c5da6dde0353c0c44cc34d70deb0738729b85c9bd",
+    "route2/ratios_round32.md": "0403edfcb30dcec29e70a3fdf17f21d867ef711ef4b37b8aca78232b8057cd8d",
+    "route3/p7_round32.md": "583ae2a66b4c37d81c4394118d225d389509608c2419b3e6e54d65c0b3f0e1b8",
+    "route3/quaternion_round32.md": "624256dc096725ebe327deda0e14a2722f75a3ff59b8d2c7454880aa7a7054a3",
+    "sqtail_energy_round32.md": "9bf98b70758e093d74628d351adcc92c0ddc4ff29a15eb16edf92454cd38be5a",
+    "Goldbach_Round32_20261208.md": "9baf2c41a200a507b448ff95cd3d17952317ee311e2d2e9dce3508660af2cd79",
+    "review_root_round32.md": "45951643c7c401a928269f8a9735efa6fdf9ccf1e655021695cf8123d9708f10",
+    "route1/review_conductor_round32.md": "7c0abfcf1a1b5c41822203a98d41b6d7c6bf8325b4be618b8da0c4363373fa7a",
+    "route2/review_spectral_round32.md": "4250e75f5106d4448b997afeef54802b6acd9e03b0976d42dfae9228adb37f1e",
+    "route3/review_ratios_round32.md": "fb5cbeb71be6655e37bdeef5b8a524fe175e5d386cd51483f422e6697ef068c5",
+    "review_summary_round32.md": "6fd0c7a2cd08c25cb759531034213bb4920317881fd0baab63b3ce930383ce06"
+  },
+  "frozen_round31_file_count": 403,
+  "frozen_round31_unchanged": true,
+  "available_original_round31_matches": true,
+  "inherited_nodes_unchanged": 153,
+  "current_node_count": 191,
+  "goldbach_proved": false,
+  "lean_kernel_run": false,
+  "new_conductor_original_error_budget_paid": 0,
+  "scope": "Exact finite diagnostics, deterministic replay and reviewed-source bindings only. General local statements rely on the manuscript proofs and explicit frozen inputs. Full source bridges, signed arithmetic energy and each-even-N positivity remain open."
+}

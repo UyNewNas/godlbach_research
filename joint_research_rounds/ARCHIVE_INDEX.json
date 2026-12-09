@@ -2494,6 +2494,297 @@
           "sha256": "f1968673826ab3a52ca6336b94b15fc1c7015e0af3c436104c3f69d32dc53e23"
         }
       ]
+    },
+    {
+      "round": 32,
+      "status": "NOT_PROVED",
+      "parent_round": 31,
+      "parent_directory": "prior_round31",
+      "new_file_count": 47,
+      "files": [
+        {
+          "within_round_path": "Goldbach_Round32_20261208.md",
+          "archive_path": "joint_research_rounds/round_32/Goldbach_Round32_20261208.md",
+          "bytes": 18876,
+          "sha256": "9baf2c41a200a507b448ff95cd3d17952317ee311e2d2e9dce3508660af2cd79"
+        },
+        {
+          "within_round_path": "README.md",
+          "archive_path": "joint_research_rounds/round_32/README.md",
+          "bytes": 4563,
+          "sha256": "6f167abec33e612212ac412beb336296397595669fc9c7f3693333f6058c50bc"
+        },
+        {
+          "within_round_path": "conductor_round32.md",
+          "archive_path": "joint_research_rounds/round_32/conductor_round32.md",
+          "bytes": 13547,
+          "sha256": "1f9c58d0ae01115aeda83cff744d15495be6c535615920237a4c9d1a60ef7bc6"
+        },
+        {
+          "within_round_path": "conductor_round32_certificate.json",
+          "archive_path": "joint_research_rounds/round_32/conductor_round32_certificate.json",
+          "bytes": 5059,
+          "sha256": "5699bfc4197fde4397f37d557437fec8fb8ce8af31cea3078c6306aa43312df4"
+        },
+        {
+          "within_round_path": "conductor_round32_certificate.py",
+          "archive_path": "joint_research_rounds/round_32/conductor_round32_certificate.py",
+          "bytes": 11461,
+          "sha256": "d7c7842b628e745e60dea4edf4d5ff42f6f7969023a35becd33838c44c56971d"
+        },
+        {
+          "within_round_path": "frozen_round31_inventory.json",
+          "archive_path": "joint_research_rounds/round_32/frozen_round31_inventory.json",
+          "bytes": 79892,
+          "sha256": "30a1233836194e816b99a9c010386f038e7ff047218db2580972be88ae0c46a2"
+        },
+        {
+          "within_round_path": "ledger_round32.json",
+          "archive_path": "joint_research_rounds/round_32/ledger_round32.json",
+          "bytes": 93029,
+          "sha256": "2f89d7f1c6e7567b454adb3dbfd9e6da7d314cca393ad88f726227a67707eb26"
+        },
+        {
+          "within_round_path": "manifest_round32.json",
+          "archive_path": "joint_research_rounds/round_32/manifest_round32.json",
+          "bytes": 95960,
+          "sha256": "fddf907742e714defa91e679e6d135f2f8062d143d22d8c5302366ba076a03c5"
+        },
+        {
+          "within_round_path": "openai_refresh_round32.json",
+          "archive_path": "joint_research_rounds/round_32/openai_refresh_round32.json",
+          "bytes": 1762,
+          "sha256": "127d9b463c351717d4705164e8ea1433b82bb734eacee6b30c2474834c193b73"
+        },
+        {
+          "within_round_path": "reproduce_round32.py",
+          "archive_path": "joint_research_rounds/round_32/reproduce_round32.py",
+          "bytes": 5387,
+          "sha256": "1c20bf4d647ab46a4b8bc32ed2b758a340ea8f26d281f43fea8b70292a02d57b"
+        },
+        {
+          "within_round_path": "review_root_round32.md",
+          "archive_path": "joint_research_rounds/round_32/review_root_round32.md",
+          "bytes": 5553,
+          "sha256": "45951643c7c401a928269f8a9735efa6fdf9ccf1e655021695cf8123d9708f10"
+        },
+        {
+          "within_round_path": "review_root_round32_certificate.json",
+          "archive_path": "joint_research_rounds/round_32/review_root_round32_certificate.json",
+          "bytes": 9148,
+          "sha256": "281b8a1471b74db01f0427ccdfb5e063141191d51798d79de4b5f72c37facc1a"
+        },
+        {
+          "within_round_path": "review_root_round32_certificate.py",
+          "archive_path": "joint_research_rounds/round_32/review_root_round32_certificate.py",
+          "bytes": 4036,
+          "sha256": "914caa21f07a58546bf420a40eb40972ac7457de9978c0a57b40faaacac4d975"
+        },
+        {
+          "within_round_path": "review_summary_round32.md",
+          "archive_path": "joint_research_rounds/round_32/review_summary_round32.md",
+          "bytes": 4663,
+          "sha256": "6fd0c7a2cd08c25cb759531034213bb4920317881fd0baab63b3ce930383ce06"
+        },
+        {
+          "within_round_path": "route1/README.md",
+          "archive_path": "joint_research_rounds/round_32/route1/README.md",
+          "bytes": 3934,
+          "sha256": "a80e68991c7cc3b0c3bb2acbbff48f583bc6916d8a6da641e86ea7197efc13a6"
+        },
+        {
+          "within_round_path": "route1/manifest.json",
+          "archive_path": "joint_research_rounds/round_32/route1/manifest.json",
+          "bytes": 2083,
+          "sha256": "ae57b13bf8fc0d98571a216e22d1e0aa192d8df53c3c061dc4cfe3bd7a04627f"
+        },
+        {
+          "within_round_path": "route1/review_conductor_round32.md",
+          "archive_path": "joint_research_rounds/round_32/route1/review_conductor_round32.md",
+          "bytes": 7929,
+          "sha256": "7c0abfcf1a1b5c41822203a98d41b6d7c6bf8325b4be618b8da0c4363373fa7a"
+        },
+        {
+          "within_round_path": "route1/spectral_round32.md",
+          "archive_path": "joint_research_rounds/round_32/route1/spectral_round32.md",
+          "bytes": 28243,
+          "sha256": "1d805ebb3f7a914e87b3f85c5da6dde0353c0c44cc34d70deb0738729b85c9bd"
+        },
+        {
+          "within_round_path": "route1/spectral_round32_certificate.json",
+          "archive_path": "joint_research_rounds/round_32/route1/spectral_round32_certificate.json",
+          "bytes": 1977,
+          "sha256": "e8c054804e35636ea29cdbacf60d89d50e28d57a717340fb40b22ad79ba9a1ce"
+        },
+        {
+          "within_round_path": "route1/spectral_round32_certificate.py",
+          "archive_path": "joint_research_rounds/round_32/route1/spectral_round32_certificate.py",
+          "bytes": 9486,
+          "sha256": "d4980f20ae6f31c33a26fe21f20f4d000bfe41d83b928d35adaa7825c4ee450e"
+        },
+        {
+          "within_round_path": "route1/spectral_round32_sources.json",
+          "archive_path": "joint_research_rounds/round_32/route1/spectral_round32_sources.json",
+          "bytes": 12070,
+          "sha256": "6bd7dfffbc6e59d63a8c1a5f9529b490e7b9e8a1cd350e664e5aef36e58b6b4d"
+        },
+        {
+          "within_round_path": "route2/README.md",
+          "archive_path": "joint_research_rounds/round_32/route2/README.md",
+          "bytes": 2178,
+          "sha256": "d1d4d0ebdf7aa70b93aa6d65090f2d566dd8e3db8fc1da8fffe7926d2e5f3829"
+        },
+        {
+          "within_round_path": "route2/manifest_route2_round32.json",
+          "archive_path": "joint_research_rounds/round_32/route2/manifest_route2_round32.json",
+          "bytes": 2143,
+          "sha256": "979a2f080bb153d1db4b275d5d1afece0238b52a234edc27642f574b681d57b2"
+        },
+        {
+          "within_round_path": "route2/ratios_round32.md",
+          "archive_path": "joint_research_rounds/round_32/route2/ratios_round32.md",
+          "bytes": 19830,
+          "sha256": "0403edfcb30dcec29e70a3fdf17f21d867ef711ef4b37b8aca78232b8057cd8d"
+        },
+        {
+          "within_round_path": "route2/ratios_round32_certificate.json",
+          "archive_path": "joint_research_rounds/round_32/route2/ratios_round32_certificate.json",
+          "bytes": 5225,
+          "sha256": "86f2770fc798c5430bc7b0da019f014bd50f07406af151fc4f76cd712a4d0d96"
+        },
+        {
+          "within_round_path": "route2/ratios_round32_certificate.py",
+          "archive_path": "joint_research_rounds/round_32/route2/ratios_round32_certificate.py",
+          "bytes": 8188,
+          "sha256": "8e3e0421f17bf9d77f88d62a538fdbbe335f650f2fff90252c19206e85b1060e"
+        },
+        {
+          "within_round_path": "route2/ratios_round32_sources.json",
+          "archive_path": "joint_research_rounds/round_32/route2/ratios_round32_sources.json",
+          "bytes": 8689,
+          "sha256": "49320d1c181d66813f573dd5def901a2bc2b05de59d0fdd41735b69c560e6eb4"
+        },
+        {
+          "within_round_path": "route2/review_spectral_round32.md",
+          "archive_path": "joint_research_rounds/round_32/route2/review_spectral_round32.md",
+          "bytes": 10162,
+          "sha256": "4250e75f5106d4448b997afeef54802b6acd9e03b0976d42dfae9228adb37f1e"
+        },
+        {
+          "within_round_path": "route2/review_spectral_round32_certificate.json",
+          "archive_path": "joint_research_rounds/round_32/route2/review_spectral_round32_certificate.json",
+          "bytes": 2918,
+          "sha256": "becdd5ebdf4b13ffddb86e05cc448f6fcd2998b7f48bbd4f70c016bddc75e0e9"
+        },
+        {
+          "within_round_path": "route2/review_spectral_round32_certificate.py",
+          "archive_path": "joint_research_rounds/round_32/route2/review_spectral_round32_certificate.py",
+          "bytes": 13345,
+          "sha256": "67cae77c44f653464d3333c86932aa68e4fd46e57988724e41834468f57472cb"
+        },
+        {
+          "within_round_path": "route2/review_spectral_round32_sources.json",
+          "archive_path": "joint_research_rounds/round_32/route2/review_spectral_round32_sources.json",
+          "bytes": 2685,
+          "sha256": "da1c6ac2ac176aad24fdaf8eff22eba2e50f363c7d88d1b26222b997c17e15e2"
+        },
+        {
+          "within_round_path": "route3/README.md",
+          "archive_path": "joint_research_rounds/round_32/route3/README.md",
+          "bytes": 2197,
+          "sha256": "bb8949d7e6e7054ceb543094a47f900d385429f4b09ca36a2fe3cebf9d7b00e7"
+        },
+        {
+          "within_round_path": "route3/p7_round32.md",
+          "archive_path": "joint_research_rounds/round_32/route3/p7_round32.md",
+          "bytes": 11222,
+          "sha256": "583ae2a66b4c37d81c4394118d225d389509608c2419b3e6e54d65c0b3f0e1b8"
+        },
+        {
+          "within_round_path": "route3/p7_round32_certificate.json",
+          "archive_path": "joint_research_rounds/round_32/route3/p7_round32_certificate.json",
+          "bytes": 4518,
+          "sha256": "e2cd8565e9267e58c010054ecc5f09681f423b41272964909bb5a8bfd02d0f18"
+        },
+        {
+          "within_round_path": "route3/p7_round32_certificate.py",
+          "archive_path": "joint_research_rounds/round_32/route3/p7_round32_certificate.py",
+          "bytes": 8084,
+          "sha256": "976edd60e2588122fbb24cb34f13994bc46315c9accd3bbc65dd9b04ce005586"
+        },
+        {
+          "within_round_path": "route3/quaternion_round32.md",
+          "archive_path": "joint_research_rounds/round_32/route3/quaternion_round32.md",
+          "bytes": 12169,
+          "sha256": "624256dc096725ebe327deda0e14a2722f75a3ff59b8d2c7454880aa7a7054a3"
+        },
+        {
+          "within_round_path": "route3/quaternion_round32_certificate.json",
+          "archive_path": "joint_research_rounds/round_32/route3/quaternion_round32_certificate.json",
+          "bytes": 9386,
+          "sha256": "c987f104af1a872e97914a70713a6661d781d6417c85c36eab9669355ede3eb3"
+        },
+        {
+          "within_round_path": "route3/quaternion_round32_certificate.py",
+          "archive_path": "joint_research_rounds/round_32/route3/quaternion_round32_certificate.py",
+          "bytes": 8187,
+          "sha256": "1a1a569f44eb74acd6be29b16a047cb67b51686d98bacc4de2b2c7dcf47d2ed3"
+        },
+        {
+          "within_round_path": "route3/review_ratios_round32.md",
+          "archive_path": "joint_research_rounds/round_32/route3/review_ratios_round32.md",
+          "bytes": 6183,
+          "sha256": "fb5cbeb71be6655e37bdeef5b8a524fe175e5d386cd51483f422e6697ef068c5"
+        },
+        {
+          "within_round_path": "route3/review_ratios_round32_certificate.json",
+          "archive_path": "joint_research_rounds/round_32/route3/review_ratios_round32_certificate.json",
+          "bytes": 4084,
+          "sha256": "0ac30a2c62372ea025b7c17c42b866820f7e059ebff5e9ad3b60f50e3b6c3da8"
+        },
+        {
+          "within_round_path": "route3/review_ratios_round32_certificate.py",
+          "archive_path": "joint_research_rounds/round_32/route3/review_ratios_round32_certificate.py",
+          "bytes": 6531,
+          "sha256": "49b32d8a984903eb25e5841158257293d14597c1c6dcb779568f9ca359001457"
+        },
+        {
+          "within_round_path": "route3/route3_round32_manifest.json",
+          "archive_path": "joint_research_rounds/round_32/route3/route3_round32_manifest.json",
+          "bytes": 1912,
+          "sha256": "a8cd908a7f50aea48eaa8fd44787acd2e676d23e75dc4ed040ab9b22d1c3a20a"
+        },
+        {
+          "within_round_path": "route3/route3_round32_sources.json",
+          "archive_path": "joint_research_rounds/round_32/route3/route3_round32_sources.json",
+          "bytes": 5729,
+          "sha256": "b773d784d07441b0631a21385622e1f311d9b10fe16ce2fca532861c262409f9"
+        },
+        {
+          "within_round_path": "source_cards_round32.md",
+          "archive_path": "joint_research_rounds/round_32/source_cards_round32.md",
+          "bytes": 8349,
+          "sha256": "40458b07bf921f23ec4a4f8d8815c372277281d378fd018a653b66a88dd048aa"
+        },
+        {
+          "within_round_path": "sqtail_energy_round32.md",
+          "archive_path": "joint_research_rounds/round_32/sqtail_energy_round32.md",
+          "bytes": 5612,
+          "sha256": "9bf98b70758e093d74628d351adcc92c0ddc4ff29a15eb16edf92454cd38be5a"
+        },
+        {
+          "within_round_path": "verification_round32.json",
+          "archive_path": "joint_research_rounds/round_32/verification_round32.json",
+          "bytes": 6418,
+          "sha256": "5ed3d216faa9369c0f302496f65ff591394c6f3a112a20efde0363828cd69c50"
+        },
+        {
+          "within_round_path": "verify_manifest.py",
+          "archive_path": "joint_research_rounds/round_32/verify_manifest.py",
+          "bytes": 892,
+          "sha256": "b8f0484da8da9e1a7faa33d940b76fd6e2923e45328d31d167fce31fb04dc774"
+        }
+      ]
     }
   ]
 }

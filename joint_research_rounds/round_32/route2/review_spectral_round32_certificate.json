@@ -1,0 +1,88 @@
+{
+  "status": "PASS",
+  "reviewed_source_sha256": "1d805ebb3f7a914e87b3f85c5da6dde0353c0c44cc34d70deb0738729b85c9bd",
+  "reviewed_source_relative": "../route1/spectral_round32.md",
+  "scope": "independent exact finite diagnostics; all asymptotic assertions reviewed in prose",
+  "geometry": {
+    "primitive_box_cases": 952,
+    "noncollinear_box_cases": 358,
+    "bad_prime_parameter_row_cases": 964,
+    "explicit_prime_survives_normalization_witnesses": 500,
+    "exact_dual_lattice_sign_checks": 31104
+  },
+  "overlap_square_tail": {
+    "pointwise_cap_overlap_checks": 25,
+    "all_binary_overlap_pairs": 5376,
+    "rational_zeta2_upper": "5989/3600",
+    "rational_prime_square_upper": "2539/5400",
+    "actual_congruence_diagnostic_atoms": 35424,
+    "exact_square_deletion_row_checks": 690,
+    "multiplicity_example": {
+      "p": 2003,
+      "d": 11,
+      "n": 1225,
+      "h": 1457,
+      "tail_cutoff": 3,
+      "multiplicity": 2
+    },
+    "scope": "rational diagnostic weights; no claim of finite Poisson accuracy"
+  },
+  "matching_low_mode": {
+    "canonical_mass_cases": 21,
+    "real_cube_tests": 3396,
+    "exact_cross_rank_one_tests": 174,
+    "sharp_single_row_equalities": 7,
+    "high_row_concentration_examples": [
+      {
+        "n": 16,
+        "k": 2,
+        "kappa_squared": "1912/729",
+        "good_to_bad_l2_norm_squared": "24367/11664",
+        "bad_to_good_l2_norm_squared": "343/11664"
+      },
+      {
+        "n": 32,
+        "k": 4,
+        "kappa_squared": "8128/3025",
+        "good_to_bad_l2_norm_squared": "26047/12100",
+        "bad_to_good_l2_norm_squared": "343/12100"
+      },
+      {
+        "n": 64,
+        "k": 4,
+        "kappa_squared": "66376/14161",
+        "good_to_bad_l2_norm_squared": "945015/226576",
+        "bad_to_good_l2_norm_squared": "3375/226576"
+      },
+      {
+        "n": 128,
+        "k": 8,
+        "kappa_squared": "269536/57121",
+        "good_to_bad_l2_norm_squared": "960135/228484",
+        "bad_to_good_l2_norm_squared": "3375/228484"
+      }
+    ],
+    "scope": "complex infinity norm upper bound is analytic; real-cube tests are diagnostics"
+  },
+  "exponents": {
+    "sigma": "1/400",
+    "zeta": "1/400",
+    "small_square_cost_gap": "1/80",
+    "prime_power_squared_l2_relative_exponent": "-1/40",
+    "matching_W_exponent": "27/20",
+    "F_floor_exponent": "1/20",
+    "F_average_exponent": "7/10",
+    "high_row_t0_exponent": "3/20",
+    "remaining_reverse_projection_cost_exponent": "1/4",
+    "good_good_hard_exponent": "763/480",
+    "hard_margin": "1/96",
+    "Nunes_absolute_h_candidates_both_fail": true
+  },
+  "open_boundaries": [
+    "ND must hold for the actual fixed cutoffs",
+    "exceptional-output and exceptional-exceptional signed hard pairings",
+    "uniform large-square tail or an adequate negative-moment substitute",
+    "historical F/Q/nu atom and cutoff identity",
+    "full SOURCE and strong Goldbach"
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "round": 32,
+  "date": "2026-12-08",
+  "timezone": "Asia/Shanghai",
+  "head": {
+    "sha": "231fff3d84657fd4e36282e32c099d048bbe6b68",
+    "date": "2026-12-05T01:03:54Z",
+    "message": "Merge pull request #7 from openai/codex/update-12-04\n\nAdd six manuscripts on exotic four-spheres and the accompanying Lean formalization",
+    "url": "https://github.com/openai/math/commit/231fff3d84657fd4e36282e32c099d048bbe6b68"
+  },
+  "readme_read": "full text",
+  "history_read": "full text",
+  "contents_chars": 652637,
+  "contents_read": "full catalogue fetched and mechanism-keyword scanned; not all manuscripts read",
+  "unchanged_from_round31": true,
+  "catalogue_counts_as_stated": {
+    "manuscripts": 736,
+    "families": 376
+  },
+  "candidates": [
+    {
+      "family": "113",
+      "scope": "matching entropy conditions on feasible marginals; sent to Ratios for source reading",
+      "admitted_as_arithmetic_input": false
+    },
+    {
+      "family": "077",
+      "scope": "continuous restriction lacks original finite inverse-matrix bridge; previously screened",
+      "admitted_as_arithmetic_input": false
+    },
+    {
+      "family": "238",
+      "scope": "random coordinate and shuffle family already considered R28; no new original deterministic distribution input",
+      "admitted_as_arithmetic_input": false
+    }
+  ],
+  "status_refreshes": [
+    {
+      "source": "https://math.uwaterloo.ca/~mrubinst/alpoge_claude_grh/",
+      "read": "status and scope, no external kernel replay",
+      "imported": false
+    },
+    {
+      "source": "https://github.com/RaymondVoldemortFu/li-liu-spectral-hypotheses-lean",
+      "read": "README status and S criterion, not used as proof input",
+      "imported": false
+    }
+  ],
+  "goldbach_proved": false
+}

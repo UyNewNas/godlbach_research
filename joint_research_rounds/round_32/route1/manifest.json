@@ -1,0 +1,66 @@
+{
+  "round": 32,
+  "route": 1,
+  "date": "2026-12-08",
+  "status": "frozen",
+  "files": [
+    {
+      "path": "spectral_round32.md",
+      "size": 28243,
+      "sha256": "1d805ebb3f7a914e87b3f85c5da6dde0353c0c44cc34d70deb0738729b85c9bd"
+    },
+    {
+      "path": "spectral_round32_sources.json",
+      "size": 12070,
+      "sha256": "6bd7dfffbc6e59d63a8c1a5f9529b490e7b9e8a1cd350e664e5aef36e58b6b4d"
+    },
+    {
+      "path": "spectral_round32_certificate.py",
+      "size": 9486,
+      "sha256": "d4980f20ae6f31c33a26fe21f20f4d000bfe41d83b928d35adaa7825c4ee450e"
+    },
+    {
+      "path": "spectral_round32_certificate.json",
+      "size": 1977,
+      "sha256": "e8c054804e35636ea29cdbacf60d89d50e28d57a717340fb40b22ad79ba9a1ce"
+    },
+    {
+      "path": "review_conductor_round32.md",
+      "size": 7929,
+      "sha256": "7c0abfcf1a1b5c41822203a98d41b6d7c6bf8325b4be618b8da0c4363373fa7a"
+    },
+    {
+      "path": "README.md",
+      "size": 3934,
+      "sha256": "a80e68991c7cc3b0c3bb2acbbff48f583bc6916d8a6da641e86ea7197efc13a6"
+    }
+  ],
+  "dependencies": [
+    {
+      "path": "prior_round31/route1/spectral_round31.md",
+      "size": 21959,
+      "sha256": "8741de8b8c89c18d2eff12277bfd86a2b2131ccc53ce3bb41f086009c693f5c2"
+    },
+    {
+      "path": "prior_round31/route1/source_snapshots/R39_poisson_appendix.md",
+      "size": 10600,
+      "sha256": "dd3c1a551f1ead7295e8807a3eac7c483fcbc2a499b5c6e9da88b91a1ad20809"
+    },
+    {
+      "path": "prior_round31/route1/source_snapshots/historical_round35.md",
+      "size": 6018,
+      "sha256": "c774aab8a9e1b9739f9abec5feeac79ef7e9b1c94ce6003cc332ba45bccc17c8"
+    },
+    {
+      "path": "conductor_round32.md",
+      "size": 13547,
+      "sha256": "1f9c58d0ae01115aeda83cff744d15495be6c535615920237a4c9d1a60ef7bc6"
+    },
+    {
+      "path": "sqtail_energy_round32.md",
+      "size": 5612,
+      "sha256": "9bf98b70758e093d74628d351adcc92c0ddc4ff29a15eb16edf92454cd38be5a"
+    }
+  ],
+  "scope": "Local analytic progress and exact finite diagnostics only; all original source and global proof gates remain explicit."
+}

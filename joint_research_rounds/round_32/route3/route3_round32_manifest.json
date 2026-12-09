@@ -1,0 +1,34 @@
+{
+  "round": 32,
+  "branch": "route3",
+  "date_local": "2026-12-08",
+  "timezone": "Asia/Shanghai",
+  "status": "route3 content frozen; root integration pending",
+  "Goldbach_proved": false,
+  "old_budgets_changed": false,
+  "remote_or_Lean_changed": false,
+  "third_party_full_texts_in_deliverable": false,
+  "files": {
+    "README.md": "bb8949d7e6e7054ceb543094a47f900d385429f4b09ca36a2fe3cebf9d7b00e7",
+    "p7_round32.md": "583ae2a66b4c37d81c4394118d225d389509608c2419b3e6e54d65c0b3f0e1b8",
+    "p7_round32_certificate.json": "e2cd8565e9267e58c010054ecc5f09681f423b41272964909bb5a8bfd02d0f18",
+    "p7_round32_certificate.py": "976edd60e2588122fbb24cb34f13994bc46315c9accd3bbc65dd9b04ce005586",
+    "quaternion_round32.md": "624256dc096725ebe327deda0e14a2722f75a3ff59b8d2c7454880aa7a7054a3",
+    "quaternion_round32_certificate.json": "c987f104af1a872e97914a70713a6661d781d6417c85c36eab9669355ede3eb3",
+    "quaternion_round32_certificate.py": "1a1a569f44eb74acd6be29b16a047cb67b51686d98bacc4de2b2c7dcf47d2ed3",
+    "review_ratios_round32.md": "fb5cbeb71be6655e37bdeef5b8a524fe175e5d386cd51483f422e6697ef068c5",
+    "review_ratios_round32_certificate.json": "0ac30a2c62372ea025b7c17c42b866820f7e059ebff5e9ad3b60f50e3b6c3da8",
+    "review_ratios_round32_certificate.py": "49b32d8a984903eb25e5841158257293d14597c1c6dcb779568f9ca359001457",
+    "route3_round32_sources.json": "b773d784d07441b0631a21385622e1f311d9b10fe16ce2fca532861c262409f9"
+  },
+  "bindings": {
+    "p7_prior31": "2143d2a1c397ee8874bc32d4c984830e2b38e8567a1614fdfa236779ba94b4e2",
+    "quaternion_prior31": "062d1f0bd32d54a384dde210c9515722861be2cae9753cd7c389693cd6ee49fd",
+    "ratios_round32": "0403edfcb30dcec29e70a3fdf17f21d867ef711ef4b37b8aca78232b8057cd8d"
+  },
+  "certificates": {
+    "p7_round32_certificate.json": "PASS",
+    "quaternion_round32_certificate.json": "PASS",
+    "review_ratios_round32_certificate.json": "PASS"
+  }
+}
