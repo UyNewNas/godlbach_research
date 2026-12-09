@@ -1,0 +1,8 @@
+{
+  "status": "PASS_FINITE_DIAGNOSTICS_ONLY",
+  "exact_centering_residue_cases": 1728,
+  "prime_power_divisor_inequalities": 121,
+  "residue_fourth_moment_cases": 192,
+  "nu_inverse_p_exponent": "-1/20",
+  "nu_threshold_exponent": "-3/5"
+}

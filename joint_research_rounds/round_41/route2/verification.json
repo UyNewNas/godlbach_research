@@ -1,0 +1,10 @@
+{
+  "status": "PASS_FINITE_DIAGNOSTICS_ONLY",
+  "actual_reflection_endpoints": 793,
+  "one_factor_labels": 1692,
+  "two_factor_labels": 400,
+  "pure_parity_restriction_checks": 16,
+  "weighted_lower_loss_Cauchy_checks": 31744,
+  "signed_product_checks": 10,
+  "note": "y=3 and positive integer stand-in weights; parity restriction is a diagnostic on actual finite support, not the original full source or a counterexample to the asymptotic conjecture."
+}

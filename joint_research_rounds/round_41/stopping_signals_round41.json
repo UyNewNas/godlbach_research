@@ -1,0 +1,62 @@
+{
+  "round": 41,
+  "status": "NOT_PROVED",
+  "parent": "080241d624382b8507f57dee8a8a0bd9fe6e9ad4",
+  "resource_priority": {
+    "spectral": 60,
+    "ratios": 40,
+    "meaning": "research emphasis; not measured compute"
+  },
+  "subrounds": [
+    {
+      "id": "41.1",
+      "route": "spectrum",
+      "results": [
+        "exact three physical centering corrections relative to nonzero match",
+        "unconditional weighted counting-fourth bound X^(5/4) log^(-A) sum |nu|/p^2",
+        "sufficient original weight gate sup |nu| <= X^(-3/5) polylog; nu<<1/p recovers X^(-1/20), not asserted actual"
+      ],
+      "open": [
+        "historical nu_H definition and full SOURCE",
+        "far delta and remaining true signed matching",
+        "actual physical normalization and all conditional inputs"
+      ],
+      "stop": "no repeated Gram/cap for the three recovered smooth corrections; do not mark paid until actual weight/source match",
+      "restart": "recover actual nu_H and exact source masks or prove remaining signed covariance/global consumer; keep counting norm"
+    },
+    {
+      "id": "41.2",
+      "route": "Ratios",
+      "results": [
+        "reference rough-parity balance by explicit Euler product",
+        "necessary true marked rough-parity bound from V^-",
+        "original ABS weak parity-layer necessary condition"
+      ],
+      "new_paid_original_ABS_obligations": 0,
+      "open": [
+        "actual S_N,D=o(Z_N) not sufficient alone",
+        "matched T4^sep upper or direct original ABS",
+        "signed fiber energy"
+      ],
+      "stop": "no more first moments/truncations as substitute; do not infer actual parity cancellation from positive concentration or reference Euler law; necessary conditions are not payment",
+      "restart": "actual fixed-N marked parity cancellation plus remaining lower-loss estimates, or direct original weighted ABS; all original weights retained"
+    }
+  ],
+  "frozen": [
+    {
+      "id": "37.3",
+      "route": "conductor"
+    },
+    {
+      "id": "37.4",
+      "route": "P5/P7"
+    },
+    {
+      "id": "37.5",
+      "route": "quaternion/actual prime graph"
+    }
+  ],
+  "frozen_restart_file": "../round_37/stopping_signals_round37_3_5.json",
+  "verification": "Executed finite integer diagnostics only; no Lean, independent review or global proof.",
+  "old_rounds_37_50": "cancelled history not inherited"
+}
