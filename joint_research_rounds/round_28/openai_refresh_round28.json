@@ -1,0 +1,51 @@
+{
+  "round": 28,
+  "checked_date": "2026-12-08",
+  "timezone": "Asia/Shanghai",
+  "repository": "https://github.com/openai/math",
+  "head": "231fff3d84657fd4e36282e32c099d048bbe6b68",
+  "head_committer_time": "2026-12-05T01:03:54Z",
+  "head_changed_from_round27": false,
+  "readme": {
+    "read": "full",
+    "characters": 4411
+  },
+  "history": {
+    "read": "full",
+    "characters": 7119
+  },
+  "contents": {
+    "characters": 652637,
+    "coverage": "Mechanism scan for Gram, Schatten, nonbacktracking, coherence, RIP and related keywords; matching family descriptions read; not full manuscript corpus."
+  },
+  "new_manuscript": {
+    "title": "Conditional coordinate sweeps and analytic transfer",
+    "path": "preprints/Conditional-coordinate-sweeps-and-analytic-transfer-September-26-2026",
+    "sections_read": [
+      "01-introduction.tex",
+      "03-paths.tex",
+      "07-analytic.tex"
+    ],
+    "unread_proof_core": [
+      "04-sparse.tex",
+      "05-density.tex",
+      "06-induction.tex"
+    ],
+    "whole_paper_certified": false,
+    "admission": "Mechanism only: independent conditional line laws and complex-disk contraction absent for the original arithmetic kernel.",
+    "new_goldbach_input": false
+  },
+  "external_status": {
+    "rh_grh": {
+      "url": "https://www.math.uwaterloo.ca/~mrubinst/alpoge_claude_grh/",
+      "root_ref": "turn104691831view0",
+      "read": "official records refreshed; independent kernel records Nov21, shorter proof Nov26, human outline v1.5 Nov27; not rerun or imported"
+    },
+    "goldbach_spectral_issue": {
+      "url": "https://shoal.club/shoal/goldbach-spectral-bridge/issues/16",
+      "root_ref": "turn104691831view1",
+      "read": "Open issue; PR209/210 inverse criterion, not an analytic proof; no imported Goldbach result"
+    }
+  },
+  "policy": "External declarations/Lean records are tracked separately from local proof and actual imported inputs; no global theorem inferred from them."
+}

@@ -1,0 +1,78 @@
+{
+  "status": "PASS",
+  "scope": "Finite arithmetic / algebra regression only; not an asymptotic or Goldbach proof.",
+  "main_document_sha256": "7768aa2711c3b3f00cbfb919148c1a111de0af3ae2b3fad873317a028035762d",
+  "cases": [
+    {
+      "p": 5,
+      "B": 6,
+      "h_abs_limit": 10,
+      "Delta": 4,
+      "physical_columns": 86,
+      "physical_atoms": 368,
+      "max_partner_fiber": 7,
+      "max_actual_norm_over_explicit_bound": 0.009214676380387988
+    },
+    {
+      "p": 7,
+      "B": 8,
+      "h_abs_limit": 12,
+      "Delta": 5,
+      "physical_columns": 162,
+      "physical_atoms": 848,
+      "max_partner_fiber": 9,
+      "max_actual_norm_over_explicit_bound": 0.009554153247766494
+    },
+    {
+      "p": 11,
+      "B": 9,
+      "h_abs_limit": 15,
+      "Delta": 6,
+      "physical_columns": 234,
+      "physical_atoms": 1528,
+      "max_partner_fiber": 11,
+      "max_actual_norm_over_explicit_bound": 0.009794816637786577
+    }
+  ],
+  "counts": {
+    "internal_atoms": 2744,
+    "same_row_edges": 7868,
+    "nonempty_content_blocks": 864,
+    "ordinary_operator_norm_checks": 200,
+    "cross_row_degree_checks": 4820,
+    "exact_gram_pair_checks": 134,
+    "exact_source_scaling_checks": 2304
+  },
+  "q_and_source": {
+    "atoms": 48,
+    "rows": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "Omega": "55/376",
+    "exact_abs_gram_sum": "22986407247860015509535/88279193616531222356064",
+    "numerical_schur_upper_bound": 1.772347187849788,
+    "rank_one_squared_mass": "15444624381462259893521/176558387233062444712128"
+  },
+  "exponents": {
+    "thin_base_powers": [
+      "8/5",
+      "61/40",
+      "8/5",
+      "19/20"
+    ],
+    "explicit_log_powers": [
+      "4",
+      "13/2",
+      "2",
+      "13"
+    ],
+    "balanced_kappa": "1/48",
+    "balanced_exponent": "763/480",
+    "power_margin": "1/96",
+    "simple_exponent": "159/100"
+  },
+  "numerics": "Only matrix operator norms and final Schur comparison use floating point, tolerance 1e-8; all divisibility, content, C1, H1 Cauchy, projection, source scaling and exponents are exact."
+}

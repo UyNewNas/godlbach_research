@@ -1,0 +1,1242 @@
+{
+  "status": "PASS",
+  "scope": "finite endpoint identity, 36-type envelope classification, gcd gate counts",
+  "manuscript_sha256": "638c965686ccbd9a447fd12605a4715ec9c97ca79afbcbf96d0616a2e5bf258b",
+  "R27_example_recomputed_not_original_window": {
+    "N": 3584476860370,
+    "delta": -24,
+    "t": "213789",
+    "r": "-12/1792238430185",
+    "h": "-195717",
+    "g": 3584476860370,
+    "s": "-24"
+  },
+  "original_necessary_envelope_coverage": {
+    "P7": {
+      "total_types": 36,
+      "excluded": 24,
+      "remaining": 12,
+      "minimum_used_gap": "2/125",
+      "height_exponent": "1249/2000",
+      "large_gcd_exponent": "243/2000",
+      "candidate_count_exponent": "503/1000",
+      "types": [
+        {
+          "outer_type": [
+            1,
+            1
+          ],
+          "middle_type": [
+            2,
+            2
+          ],
+          "fixed_roles": [
+            3,
+            3
+          ],
+          "excluded_by": [
+            "middle_a",
+            "middle_b"
+          ]
+        },
+        {
+          "outer_type": [
+            1,
+            1
+          ],
+          "middle_type": [
+            2,
+            3
+          ],
+          "fixed_roles": [
+            3,
+            2
+          ],
+          "excluded_by": []
+        },
+        {
+          "outer_type": [
+            1,
+            2
+          ],
+          "middle_type": [
+            2,
+            1
+          ],
+          "fixed_roles": [
+            3,
+            3
+          ],
+          "excluded_by": [
+            "middle_a"
+          ]
+        },
+        {
+          "outer_type": [
+            1,
+            2
+          ],
+          "middle_type": [
+            2,
+            3
+          ],
+          "fixed_roles": [
+            3,
+            1
+          ],
+          "excluded_by": [
+            "middle_a",
+            "both_outer_fixed"
+          ]
+        },
+        {
+          "outer_type": [
+            1,
+            3
+          ],
+          "middle_type": [
+            2,
+            1
+          ],
+          "fixed_roles": [
+            3,
+            2
+          ],
+          "excluded_by": []
+        },
+        {
+          "outer_type": [
+            1,
+            3
+          ],
+          "middle_type": [
+            2,
+            2
+          ],
+          "fixed_roles": [
+            3,
+            1
+          ],
+          "excluded_by": [
+            "middle_a",
+            "middle_b"
+          ]
+        },
+        {
+          "outer_type": [
+            1,
+            1
+          ],
+          "middle_type": [
+            3,
+            2
+          ],
+          "fixed_roles": [
+            2,
+            3
+          ],
+          "excluded_by": [
+            "middle_b"
+          ]
+        },
+        {
+          "outer_type": [
+            1,
+            1
+          ],
+          "middle_type": [
+            3,
+            3
+          ],
+          "fixed_roles": [
+            2,
+            2
+          ],
+          "excluded_by": []
+        },
+        {
+          "outer_type": [
+            1,
+            2
+          ],
+          "middle_type": [
+            3,
+            1
+          ],
+          "fixed_roles": [
+            2,
+            3
+          ],
+          "excluded_by": []
+        },
+        {
+          "outer_type": [
+            1,
+            2
+          ],
+          "middle_type": [
+            3,
+            3
+          ],
+          "fixed_roles": [
+            2,
+            1
+          ],
+          "excluded_by": [
+            "middle_a",
+            "both_outer_fixed"
+          ]
+        },
+        {
+          "outer_type": [
+            1,
+            3
+          ],
+          "middle_type": [
+            3,
+            1
+          ],
+          "fixed_roles": [
+            2,
+            2
+          ],
+          "excluded_by": []
+        },
+        {
+          "outer_type": [
+            1,
+            3
+          ],
+          "middle_type": [
+            3,
+            2
+          ],
+          "fixed_roles": [
+            2,
+            1
+          ],
+          "excluded_by": [
+            "middle_a",
+            "middle_b"
+          ]
+        },
+        {
+          "outer_type": [
+            2,
+            1
+          ],
+          "middle_type": [
+            1,
+            2
+          ],
+          "fixed_roles": [
+            3,
+            3
+          ],
+          "excluded_by": [
+            "middle_b"
+          ]
+        },
+        {
+          "outer_type": [
+            2,
+            1
+          ],
+          "middle_type": [
+            1,
+            3
+          ],
+          "fixed_roles": [
+            3,
+            2
+          ],
+          "excluded_by": []
+        },
+        {
+          "outer_type": [
+            2,
+            2
+          ],
+          "middle_type": [
+            1,
+            1
+          ],
+          "fixed_roles": [
+            3,
+            3
+          ],
+          "excluded_by": [
+            "both_outer_fixed"
+          ]
+        },
+        {
+          "outer_type": [
+            2,
+            2
+          ],
+          "middle_type": [
+            1,
+            3
+          ],
+          "fixed_roles": [
+            3,
+            1
+          ],
+          "excluded_by": [
+            "middle_a",
+            "both_outer_fixed"
+          ]
+        },
+        {
+          "outer_type": [
+            2,
+            3
+          ],
+          "middle_type": [
+            1,
+            1
+          ],
+          "fixed_roles": [
+            3,
+            2
+          ],
+          "excluded_by": []
+        },
+        {
+          "outer_type": [
+            2,
+            3
+          ],
+          "middle_type": [
+            1,
+            2
+          ],
+          "fixed_roles": [
+            3,
+            1
+          ],
+          "excluded_by": [
+            "middle_a",
+            "middle_b"
+          ]
+        },
+        {
+          "outer_type": [
+            2,
+            1
+          ],
+          "middle_type": [
+            3,
+            2
+          ],
+          "fixed_roles": [
+            1,
+            3
+          ],
+          "excluded_by": [
+            "middle_b"
+          ]
+        },
+        {
+          "outer_type": [
+            2,
+            1
+          ],
+          "middle_type": [
+            3,
+            3
+          ],
+          "fixed_roles": [
+            1,
+            2
+          ],
+          "excluded_by": [
+            "middle_b"
+          ]
+        },
+        {
+          "outer_type": [
+            2,
+            2
+          ],
+          "middle_type": [
+            3,
+            1
+          ],
+          "fixed_roles": [
+            1,
+            3
+          ],
+          "excluded_by": [
+            "both_outer_fixed"
+          ]
+        },
+        {
+          "outer_type": [
+            2,
+            2
+          ],
+          "middle_type": [
+            3,
+            3
+          ],
+          "fixed_roles": [
+            1,
+            1
+          ],
+          "excluded_by": [
+            "middle_a",
+            "middle_b",
+            "both_outer_fixed"
+          ]
+        },
+        {
+          "outer_type": [
+            2,
+            3
+          ],
+          "middle_type": [
+            3,
+            1
+          ],
+          "fixed_roles": [
+            1,
+            2
+          ],
+          "excluded_by": []
+        },
+        {
+          "outer_type": [
+            2,
+            3
+          ],
+          "middle_type": [
+            3,
+            2
+          ],
+          "fixed_roles": [
+            1,
+            1
+          ],
+          "excluded_by": [
+            "middle_a",
+            "middle_b",
+            "both_outer_fixed"
+          ]
+        },
+        {
+          "outer_type": [
+            3,
+            1
+          ],
+          "middle_type": [
+            1,
+            2
+          ],
+          "fixed_roles": [
+            2,
+            3
+          ],
+          "excluded_by": [
+            "middle_b"
+          ]
+        },
+        {
+          "outer_type": [
+            3,
+            1
+          ],
+          "middle_type": [
+            1,
+            3
+          ],
+          "fixed_roles": [
+            2,
+            2
+          ],
+          "excluded_by": []
+        },
+        {
+          "outer_type": [
+            3,
+            2
+          ],
+          "middle_type": [
+            1,
+            1
+          ],
+          "fixed_roles": [
+            2,
+            3
+          ],
+          "excluded_by": []
+        },
+        {
+          "outer_type": [
+            3,
+            2
+          ],
+          "middle_type": [
+            1,
+            3
+          ],
+          "fixed_roles": [
+            2,
+            1
+          ],
+          "excluded_by": [
+            "middle_a",
+            "both_outer_fixed"
+          ]
+        },
+        {
+          "outer_type": [
+            3,
+            3
+          ],
+          "middle_type": [
+            1,
+            1
+          ],
+          "fixed_roles": [
+            2,
+            2
+          ],
+          "excluded_by": []
+        },
+        {
+          "outer_type": [
+            3,
+            3
+          ],
+          "middle_type": [
+            1,
+            2
+          ],
+          "fixed_roles": [
+            2,
+            1
+          ],
+          "excluded_by": [
+            "middle_a",
+            "middle_b"
+          ]
+        },
+        {
+          "outer_type": [
+            3,
+            1
+          ],
+          "middle_type": [
+            2,
+            2
+          ],
+          "fixed_roles": [
+            1,
+            3
+          ],
+          "excluded_by": [
+            "middle_a",
+            "middle_b"
+          ]
+        },
+        {
+          "outer_type": [
+            3,
+            1
+          ],
+          "middle_type": [
+            2,
+            3
+          ],
+          "fixed_roles": [
+            1,
+            2
+          ],
+          "excluded_by": [
+            "middle_b"
+          ]
+        },
+        {
+          "outer_type": [
+            3,
+            2
+          ],
+          "middle_type": [
+            2,
+            1
+          ],
+          "fixed_roles": [
+            1,
+            3
+          ],
+          "excluded_by": [
+            "middle_a"
+          ]
+        },
+        {
+          "outer_type": [
+            3,
+            2
+          ],
+          "middle_type": [
+            2,
+            3
+          ],
+          "fixed_roles": [
+            1,
+            1
+          ],
+          "excluded_by": [
+            "middle_a",
+            "middle_b",
+            "both_outer_fixed"
+          ]
+        },
+        {
+          "outer_type": [
+            3,
+            3
+          ],
+          "middle_type": [
+            2,
+            1
+          ],
+          "fixed_roles": [
+            1,
+            2
+          ],
+          "excluded_by": []
+        },
+        {
+          "outer_type": [
+            3,
+            3
+          ],
+          "middle_type": [
+            2,
+            2
+          ],
+          "fixed_roles": [
+            1,
+            1
+          ],
+          "excluded_by": [
+            "middle_a",
+            "middle_b",
+            "both_outer_fixed"
+          ]
+        }
+      ]
+    },
+    "P5": {
+      "total_types": 36,
+      "excluded": 20,
+      "remaining": 16,
+      "minimum_used_gap": "1/10000",
+      "height_exponent": "2443/4000",
+      "large_gcd_exponent": "2003/20000",
+      "candidate_count_exponent": "2553/5000",
+      "types": [
+        {
+          "outer_type": [
+            1,
+            1
+          ],
+          "middle_type": [
+            2,
+            2
+          ],
+          "fixed_roles": [
+            3,
+            3
+          ],
+          "excluded_by": [
+            "middle_a",
+            "middle_b"
+          ]
+        },
+        {
+          "outer_type": [
+            1,
+            1
+          ],
+          "middle_type": [
+            2,
+            3
+          ],
+          "fixed_roles": [
+            3,
+            2
+          ],
+          "excluded_by": []
+        },
+        {
+          "outer_type": [
+            1,
+            2
+          ],
+          "middle_type": [
+            2,
+            1
+          ],
+          "fixed_roles": [
+            3,
+            3
+          ],
+          "excluded_by": [
+            "middle_a",
+            "both_outer_fixed"
+          ]
+        },
+        {
+          "outer_type": [
+            1,
+            2
+          ],
+          "middle_type": [
+            2,
+            3
+          ],
+          "fixed_roles": [
+            3,
+            1
+          ],
+          "excluded_by": [
+            "middle_a"
+          ]
+        },
+        {
+          "outer_type": [
+            1,
+            3
+          ],
+          "middle_type": [
+            2,
+            1
+          ],
+          "fixed_roles": [
+            3,
+            2
+          ],
+          "excluded_by": []
+        },
+        {
+          "outer_type": [
+            1,
+            3
+          ],
+          "middle_type": [
+            2,
+            2
+          ],
+          "fixed_roles": [
+            3,
+            1
+          ],
+          "excluded_by": [
+            "middle_a",
+            "middle_b"
+          ]
+        },
+        {
+          "outer_type": [
+            1,
+            1
+          ],
+          "middle_type": [
+            3,
+            2
+          ],
+          "fixed_roles": [
+            2,
+            3
+          ],
+          "excluded_by": []
+        },
+        {
+          "outer_type": [
+            1,
+            1
+          ],
+          "middle_type": [
+            3,
+            3
+          ],
+          "fixed_roles": [
+            2,
+            2
+          ],
+          "excluded_by": []
+        },
+        {
+          "outer_type": [
+            1,
+            2
+          ],
+          "middle_type": [
+            3,
+            1
+          ],
+          "fixed_roles": [
+            2,
+            3
+          ],
+          "excluded_by": []
+        },
+        {
+          "outer_type": [
+            1,
+            2
+          ],
+          "middle_type": [
+            3,
+            3
+          ],
+          "fixed_roles": [
+            2,
+            1
+          ],
+          "excluded_by": []
+        },
+        {
+          "outer_type": [
+            1,
+            3
+          ],
+          "middle_type": [
+            3,
+            1
+          ],
+          "fixed_roles": [
+            2,
+            2
+          ],
+          "excluded_by": []
+        },
+        {
+          "outer_type": [
+            1,
+            3
+          ],
+          "middle_type": [
+            3,
+            2
+          ],
+          "fixed_roles": [
+            2,
+            1
+          ],
+          "excluded_by": []
+        },
+        {
+          "outer_type": [
+            2,
+            1
+          ],
+          "middle_type": [
+            1,
+            2
+          ],
+          "fixed_roles": [
+            3,
+            3
+          ],
+          "excluded_by": [
+            "middle_a",
+            "middle_b"
+          ]
+        },
+        {
+          "outer_type": [
+            2,
+            1
+          ],
+          "middle_type": [
+            1,
+            3
+          ],
+          "fixed_roles": [
+            3,
+            2
+          ],
+          "excluded_by": []
+        },
+        {
+          "outer_type": [
+            2,
+            2
+          ],
+          "middle_type": [
+            1,
+            1
+          ],
+          "fixed_roles": [
+            3,
+            3
+          ],
+          "excluded_by": [
+            "middle_a",
+            "both_outer_fixed"
+          ]
+        },
+        {
+          "outer_type": [
+            2,
+            2
+          ],
+          "middle_type": [
+            1,
+            3
+          ],
+          "fixed_roles": [
+            3,
+            1
+          ],
+          "excluded_by": [
+            "both_outer_fixed"
+          ]
+        },
+        {
+          "outer_type": [
+            2,
+            3
+          ],
+          "middle_type": [
+            1,
+            1
+          ],
+          "fixed_roles": [
+            3,
+            2
+          ],
+          "excluded_by": []
+        },
+        {
+          "outer_type": [
+            2,
+            3
+          ],
+          "middle_type": [
+            1,
+            2
+          ],
+          "fixed_roles": [
+            3,
+            1
+          ],
+          "excluded_by": [
+            "middle_b"
+          ]
+        },
+        {
+          "outer_type": [
+            2,
+            1
+          ],
+          "middle_type": [
+            3,
+            2
+          ],
+          "fixed_roles": [
+            1,
+            3
+          ],
+          "excluded_by": [
+            "middle_b",
+            "both_outer_fixed"
+          ]
+        },
+        {
+          "outer_type": [
+            2,
+            1
+          ],
+          "middle_type": [
+            3,
+            3
+          ],
+          "fixed_roles": [
+            1,
+            2
+          ],
+          "excluded_by": []
+        },
+        {
+          "outer_type": [
+            2,
+            2
+          ],
+          "middle_type": [
+            3,
+            1
+          ],
+          "fixed_roles": [
+            1,
+            3
+          ],
+          "excluded_by": [
+            "middle_b",
+            "both_outer_fixed"
+          ]
+        },
+        {
+          "outer_type": [
+            2,
+            2
+          ],
+          "middle_type": [
+            3,
+            3
+          ],
+          "fixed_roles": [
+            1,
+            1
+          ],
+          "excluded_by": [
+            "both_outer_fixed"
+          ]
+        },
+        {
+          "outer_type": [
+            2,
+            3
+          ],
+          "middle_type": [
+            3,
+            1
+          ],
+          "fixed_roles": [
+            1,
+            2
+          ],
+          "excluded_by": [
+            "middle_b"
+          ]
+        },
+        {
+          "outer_type": [
+            2,
+            3
+          ],
+          "middle_type": [
+            3,
+            2
+          ],
+          "fixed_roles": [
+            1,
+            1
+          ],
+          "excluded_by": [
+            "middle_b"
+          ]
+        },
+        {
+          "outer_type": [
+            3,
+            1
+          ],
+          "middle_type": [
+            1,
+            2
+          ],
+          "fixed_roles": [
+            2,
+            3
+          ],
+          "excluded_by": [
+            "middle_a"
+          ]
+        },
+        {
+          "outer_type": [
+            3,
+            1
+          ],
+          "middle_type": [
+            1,
+            3
+          ],
+          "fixed_roles": [
+            2,
+            2
+          ],
+          "excluded_by": []
+        },
+        {
+          "outer_type": [
+            3,
+            2
+          ],
+          "middle_type": [
+            1,
+            1
+          ],
+          "fixed_roles": [
+            2,
+            3
+          ],
+          "excluded_by": [
+            "middle_a"
+          ]
+        },
+        {
+          "outer_type": [
+            3,
+            2
+          ],
+          "middle_type": [
+            1,
+            3
+          ],
+          "fixed_roles": [
+            2,
+            1
+          ],
+          "excluded_by": []
+        },
+        {
+          "outer_type": [
+            3,
+            3
+          ],
+          "middle_type": [
+            1,
+            1
+          ],
+          "fixed_roles": [
+            2,
+            2
+          ],
+          "excluded_by": []
+        },
+        {
+          "outer_type": [
+            3,
+            3
+          ],
+          "middle_type": [
+            1,
+            2
+          ],
+          "fixed_roles": [
+            2,
+            1
+          ],
+          "excluded_by": []
+        },
+        {
+          "outer_type": [
+            3,
+            1
+          ],
+          "middle_type": [
+            2,
+            2
+          ],
+          "fixed_roles": [
+            1,
+            3
+          ],
+          "excluded_by": [
+            "middle_a",
+            "middle_b"
+          ]
+        },
+        {
+          "outer_type": [
+            3,
+            1
+          ],
+          "middle_type": [
+            2,
+            3
+          ],
+          "fixed_roles": [
+            1,
+            2
+          ],
+          "excluded_by": []
+        },
+        {
+          "outer_type": [
+            3,
+            2
+          ],
+          "middle_type": [
+            2,
+            1
+          ],
+          "fixed_roles": [
+            1,
+            3
+          ],
+          "excluded_by": [
+            "middle_a",
+            "middle_b"
+          ]
+        },
+        {
+          "outer_type": [
+            3,
+            2
+          ],
+          "middle_type": [
+            2,
+            3
+          ],
+          "fixed_roles": [
+            1,
+            1
+          ],
+          "excluded_by": [
+            "middle_a"
+          ]
+        },
+        {
+          "outer_type": [
+            3,
+            3
+          ],
+          "middle_type": [
+            2,
+            1
+          ],
+          "fixed_roles": [
+            1,
+            2
+          ],
+          "excluded_by": [
+            "middle_b"
+          ]
+        },
+        {
+          "outer_type": [
+            3,
+            3
+          ],
+          "middle_type": [
+            2,
+            2
+          ],
+          "fixed_roles": [
+            1,
+            1
+          ],
+          "excluded_by": [
+            "middle_a",
+            "middle_b"
+          ]
+        }
+      ]
+    }
+  },
+  "gcd_frequency_test": {
+    "N": 2310,
+    "residues": 2310,
+    "interval_count": 30,
+    "interval_bound": "352"
+  },
+  "original_window_prime_family_proved": false,
+  "goldbach_proved": false
+}

@@ -1,0 +1,150 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-08",
+  "timezone": "Asia/Shanghai",
+  "task": "Round28 route1: actual thin determinant graph, original rank-one Hilbert interface, local R39 source bridge",
+  "status": "Local hard-mask gate proved in the explicit same-source tail-tail interface; global SOURCE and Goldbach remain open.",
+  "main_document_sha256": "7768aa2711c3b3f00cbfb919148c1a111de0af3ae2b3fad873317a028035762d",
+  "remote_sources": [
+    {
+      "title": "round_35.md",
+      "url": "https://github.com/UyNewNas/godlbach_research/blob/research/route-1-true-direction-spectral-20261128/route_1_true_direction_spectral/round_35.md",
+      "modified_date_returned": "2026-11-28T18:13:09Z",
+      "tool": "mcp__codex_apps__github_fetch",
+      "snapshot": "source_snapshots/route1_round_35_remote_20261208.md",
+      "sha256": "c774aab8a9e1b9739f9abec5feeac79ef7e9b1c94ce6003cc332ba45bccc17c8",
+      "version_note": "Freshly read branch file; fetch returned modified date and contents, not a commit SHA. Snapshot hash is exact."
+    },
+    {
+      "title": "round_36.md",
+      "url": "https://github.com/UyNewNas/godlbach_research/blob/research/route-1-true-direction-spectral-20261128/route_1_true_direction_spectral/round_36.md",
+      "modified_date_returned": "2026-11-28T18:13:40Z",
+      "tool": "mcp__codex_apps__github_fetch",
+      "snapshot": "source_snapshots/route1_round_36_remote_20261208.md",
+      "sha256": "3701b8fc3260c99f1e5ace93474cb7097301e1b8e464bb77ebae2593e78e40d6",
+      "version_note": "Freshly read branch file; fetch returned modified date and contents, not a commit SHA. Snapshot hash is exact."
+    }
+  ],
+  "frozen_dependencies": [
+    {
+      "path": "../../round27/route1/spectral_round27.md",
+      "sha256": "708a4c1597953cd78aa75f2858a7a549109bc412c75b7914f29e22c0c18e9e79",
+      "scope": "Actual Mellin bound, original F/Q and Fourier average, §§2–6.2"
+    },
+    {
+      "path": "../../round26/route1/spectral_round26.md",
+      "sha256": "b34efaec94609b791da68cfae9b27c2de29afd549268a348e0a647a294b9df1a",
+      "scope": "Frozen fixed-h mean and zero-mode limitation"
+    },
+    {
+      "path": "../../inputs/round24_bundle/research_round24/spectral_round24.md",
+      "sha256": "7599c5cc69ca491b7e07c03a3546e2a175bd272292aa42c87d44573dbf63ff46",
+      "scope": "Actual basic amplitude, Hilbert transfer (24.27)–(24.30), hard mask"
+    },
+    {
+      "path": "../../inputs/round24_bundle/research_round24/spectral_source_snapshots/route1_round_39_poisson_appendix.md",
+      "sha256": "dd3c1a551f1ead7295e8807a3eac7c483fcbc2a499b5c6e9da88b91a1ad20809",
+      "scope": "P1–P11, especially actual cutoffs, Poisson sign, p factor, nu weight, and unclosed centering sources"
+    },
+    {
+      "path": "../../round26/dependencies/spectral_round10.md",
+      "sha256": "0bc43ab71e493a13be48d679eb58bf8dc6239ea6dc8b60014d5fb7b3a6165abb",
+      "scope": "Basic mother, sampling and physical coefficients"
+    },
+    {
+      "path": "../../round26/dependencies/spectral_round23.md",
+      "sha256": "18a0107226fe64d9319e2ab0a0850bb01afeaa81f188ff9f6ebb4632f8582a78",
+      "scope": "Actual content layers and square-tail arithmetic support"
+    }
+  ],
+  "primary_literature": [
+    {
+      "title": "The local geometry of idempotent Schur multipliers",
+      "authors": "Javier Parcet; Mikael de la Salle; Eduardo Tablate",
+      "version": "arXiv:2312.02895v2 (2024-04-10); published Forum of Mathematics, Pi 13 (2025), e14",
+      "url": "https://www.cambridge.org/core/journals/forum-of-mathematics-pi/article/local-geometry-of-idempotent-schur-multipliers/8A68B1A1D919C7C2E4C3525BD56EE549",
+      "pdf": "https://arxiv.org/pdf/2312.02895",
+      "read": "Theorem A; local transverse boundary; Schatten norm vs ordinary adjacency norm",
+      "refs": [
+        "turn299670768view0",
+        "turn659413248view0",
+        "turn697449812view1"
+      ],
+      "admission": "Diagnostic local obstruction to free continuous Schur multiplier bound; not used to prove the arithmetic graph lemma."
+    },
+    {
+      "title": "A semi-algebraic version of Zarankiewicz's problem",
+      "authors": "Jacob Fox; János Pach; Adam Sheffer; Andrew Suk; Joshua Zahl",
+      "version": "arXiv:1407.5705v2 (2015-11-22)",
+      "url": "https://arxiv.org/pdf/1407.5705",
+      "read": "Theorems 1.1 and 1.2, required K_(k,k)/K_(s,t)-free hypotheses",
+      "refs": [
+        "turn593612927view0",
+        "turn299670768view1",
+        "turn659413248view2"
+      ],
+      "admission": "No free application: required forbidden biclique condition is not supplied for the actual thin graph."
+    },
+    {
+      "title": "Bilinear forms with Kloosterman fractions and applications",
+      "authors": "Anji Dong; Nicolas Robles; Dirk Zeindler",
+      "version": "arXiv:2601.00292v3 (2026-11-20)",
+      "url": "https://arxiv.org/html/2601.00292v3",
+      "official_record": "https://arxiv.org/abs/2601.00292",
+      "read": "Theorem 1.1; Corollary 1.1; Theorem 1.3; §6.3; revision acknowledgments",
+      "refs": [
+        "turn259881486view0",
+        "turn259881486view1",
+        "turn593612927view2",
+        "turn659413248view1",
+        "turn697449812view0",
+        "turn697449812view2"
+      ],
+      "admission": "Revised v3 assessed on its own; whole Z_jh numerator range, joint weights and unbalanced determinant windows do not fit a direct substitution."
+    },
+    {
+      "title": "The road to deterministic matrices with the restricted isometry property",
+      "authors": "Afonso S. Bandeira; Matthew Fickus; Dustin G. Mixon; Percy Wong",
+      "version": "arXiv:1202.1234v2 (2012-02-23)",
+      "url": "https://arxiv.org/pdf/1202.1234",
+      "read": "Definition 12, Theorem 13, Lemma 11, appendix; only for independent review of conductor §§1–4",
+      "refs": [
+        "turn573256386view0",
+        "turn119845285view0",
+        "turn119845285view1",
+        "turn119845285view2",
+        "turn926393468view0",
+        "turn926393468view1"
+      ],
+      "admission": "FRO implication valid after kappa/b normalization; actual arithmetic flat input is not proved."
+    }
+  ],
+  "correction_and_negative_queries": [
+    "\"2601.00292\" corrected withdrawn v3 November 2026",
+    "\"A semi-algebraic version of Zarankiewicz\" correction erratum",
+    "\"The local geometry of idempotent Schur multipliers\" correction erratum"
+  ],
+  "review": {
+    "spectral_independent": "../route2/review_route1_round28.md",
+    "spectral_review_sha256": "04e2329bef2312a83fc886a9ef179143805d5b050eee57fa76e19d1f8d5d46ba",
+    "spectral_scope": "§§2–7, original source normalization and Vnu gate included",
+    "conductor_target": "../conductor_round28.md",
+    "conductor_sha256": "7f6f67f7ed4e07e02e9bce08c84573982b65cdb7b04032f010b848bd744c49c4",
+    "conductor_review": "review_conductor_round28.md",
+    "conductor_scope": "§§1–4 only; no independent validation of the entire external shuffle manuscript in §5"
+  },
+  "finite_certificate": {
+    "script": "spectral_round28_certificate.py",
+    "result": "spectral_round28_certificate.json",
+    "limitation": "Exact finite regression plus marked floating operator-norm checks; not proof of asymptotic estimates."
+  },
+  "outstanding": [
+    "full historical W source identity",
+    "actual nu(p) weight gate if not independently supplied",
+    "unit-group centering other three terms",
+    "prime-power labels from full Vaughan identity",
+    "tail-main cross term",
+    "global Goldbach assembly"
+  ]
+}
+

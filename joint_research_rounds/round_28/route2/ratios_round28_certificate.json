@@ -1,0 +1,54 @@
+{
+  "status": "PASS",
+  "report_sha256": "25d4105d31cd2540d81228ea014fe92f749e4bee603281978245615d74906536",
+  "scope": "Finite exact TV/Dirichlet identities, actual arithmetic support and rational-weight fibre algebra. No macro-interval asymptotic or original signed o(lambda) is established by this code.",
+  "rational_diagnostic_note": "Fibre tests retain prime reflection, squarefreeness and gcd. For exact arithmetic they set delta=1, replace log(p) by p, and use a fixed rational nonnegative kappa mark. The manuscript's analytic identities hold with the original real weights.",
+  "checks": {
+    "L2_energy_continuity_bounds": 9,
+    "good_edge_conductance_comparisons": 574,
+    "TV_to_real_Dirichlet_comparisons": 81,
+    "revealment_OR_bounds": 3,
+    "whole_vs_interval_countermodels": 3,
+    "exact_fibre_mass_factorizations": 288,
+    "nonempty_fibre_determinants_and_couplings": 26,
+    "complete_real_Dirichlet_fibre_sums": 3,
+    "exhaustive_weight_duality_vertices": 256,
+    "actual_support_weight_duality_identities": 3,
+    "Bayes_channel_chi_square_isometries": 3
+  },
+  "arithmetic_support_models": [
+    {
+      "N": 98,
+      "actual_source_points": 8,
+      "small_primes": [
+        3,
+        5,
+        11,
+        13
+      ]
+    },
+    {
+      "N": 500,
+      "actual_source_points": 26,
+      "small_primes": [
+        3,
+        7,
+        11,
+        13
+      ]
+    },
+    {
+      "N": 2246,
+      "actual_source_points": 91,
+      "small_primes": [
+        3,
+        5,
+        7,
+        11,
+        13
+      ]
+    }
+  ],
+  "arithmetic_influence_budget_proved": false,
+  "goldbach_proved": false
+}

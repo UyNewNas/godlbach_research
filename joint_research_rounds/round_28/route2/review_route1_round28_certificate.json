@@ -1,0 +1,104 @@
+{
+  "status": "PASS",
+  "scope": "Independent exact diagnostics of R28 spectral sections 2-7",
+  "source_main": "../route1/spectral_round28.md",
+  "source_main_sha256": "7768aa2711c3b3f00cbfb919148c1a111de0af3ae2b3fad873317a028035762d",
+  "review_sha256": "04e2329bef2312a83fc886a9ef179143805d5b050eee57fa76e19d1f8d5d46ba",
+  "certificate_sha256": "2e11780f3fa5773a3e8c270ff82cdbc6da970cf0553bdacc79fbcff88c648cd8",
+  "geometry_cases": [
+    {
+      "p": 5,
+      "B": 8,
+      "H": 20,
+      "Delta": 5,
+      "S": 4,
+      "w": "1",
+      "columns": 254,
+      "ordered_internal_atoms": 1176,
+      "masked_source_atoms": 784,
+      "same_row_thin_edges": 374,
+      "all_row_thin_edges": 1324,
+      "content_block_checks": 374,
+      "max_atom_fiber": 8,
+      "max_same_degree": 6,
+      "max_cross_degree": 22,
+      "active_rows": 5,
+      "rank_one_trace": "1590076006209/3958201953875",
+      "two_Omega": "1218/247",
+      "unbounded_height_status": "analytic proof, not inferred from this truncation"
+    },
+    {
+      "p": 7,
+      "B": 10,
+      "H": 24,
+      "Delta": 6,
+      "S": 7,
+      "w": "1/2",
+      "columns": 446,
+      "ordered_internal_atoms": 3000,
+      "masked_source_atoms": 2000,
+      "same_row_thin_edges": 178,
+      "all_row_thin_edges": 1698,
+      "content_block_checks": 178,
+      "max_atom_fiber": 11,
+      "max_same_degree": 2,
+      "max_cross_degree": 15,
+      "active_rows": 7,
+      "rank_one_trace": "2368824781451/6435641871750",
+      "two_Omega": "1218/247",
+      "unbounded_height_status": "analytic proof, not inferred from this truncation"
+    },
+    {
+      "p": 11,
+      "B": 12,
+      "H": 28,
+      "Delta": 8,
+      "S": 8,
+      "w": "2",
+      "columns": 634,
+      "ordered_internal_atoms": 5788,
+      "masked_source_atoms": 3858,
+      "same_row_thin_edges": 1888,
+      "all_row_thin_edges": 16008,
+      "content_block_checks": 1888,
+      "max_atom_fiber": 15,
+      "max_same_degree": 12,
+      "max_cross_degree": 90,
+      "active_rows": 11,
+      "rank_one_trace": "63645996769/164854178775",
+      "two_Omega": "1218/247",
+      "unbounded_height_status": "analytic proof, not inferred from this truncation"
+    }
+  ],
+  "cost_checks": {
+    "costs_X_log": {
+      "diagonal_width_theta_half": [
+        "8/5",
+        "4"
+      ],
+      "diagonal_integer_grid": [
+        "61/40",
+        "13/2"
+      ],
+      "rank_one_width_theta": [
+        "8/5",
+        "2"
+      ],
+      "rank_one_integer_grid": [
+        "19/20",
+        "13"
+      ]
+    },
+    "simple_kappa": "1/50",
+    "simple_exponent": "159/100",
+    "optimal_kappa": "1/48",
+    "optimal_exponent": "763/480",
+    "optimal_margin_to_8_over_5": "1/96"
+  },
+  "not_certified_by_finite_experiment": [
+    "unbounded h and all asymptotic X: supported by the reviewed analytic proof",
+    "Schwartz/Fourier analytic bounds: supported by the reviewed fixed-mode proof",
+    "actual historical nu size, complete SOURCE and tail-main terms remain open",
+    "no assertion of strong Goldbach or new Mobius cancellation"
+  ]
+}

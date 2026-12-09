@@ -1,0 +1,95 @@
+{
+  "date": "2026-12-08",
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Strong Data Processing Inequalities and Phi-Sobolev Inequalities for Discrete Channels",
+      "url": "https://arxiv.org/pdf/1411.3575",
+      "version": "v4, 2016-03-30",
+      "read": [
+        "Definition 3.1",
+        "Proposition 3.1",
+        "Theorem 3.2"
+      ],
+      "refs": [
+        "turn892770713view1",
+        "turn408512021view2",
+        "turn333642210view1"
+      ],
+      "admission": "Definitions and normalization only; the actual Bayes kernel has exact contraction coefficient 1."
+    },
+    {
+      "id": "S2",
+      "title": "Spectral Independence in High-Dimensional Expanders and Applications to the Hardcore Model",
+      "url": "https://arxiv.org/pdf/2001.00303",
+      "version": "v3, 2020-09-17",
+      "read": [
+        "Definitions 1.1-1.2",
+        "Glauber definition",
+        "Theorem 1.3"
+      ],
+      "refs": [
+        "turn901589461view1",
+        "turn408512021view0",
+        "turn892770713search4"
+      ],
+      "admission": "All-pinnings hypotheses not supplied; mixing does not imply the target observable energy upper bound."
+    },
+    {
+      "id": "S3",
+      "title": "Noise stability of functions with low influences: Invariance and optimality",
+      "url": "https://annals.math.princeton.edu/wp-content/uploads/annals-v171-n1-p05-p.pdf",
+      "version": "Annals 171 (2010), 295-341",
+      "read": [
+        "Hypotheses 2-3",
+        "Theorems 3.18-3.20",
+        "atom parameter dependence"
+      ],
+      "refs": [
+        "turn901589461view2",
+        "turn193953763view1",
+        "turn193953763view2"
+      ],
+      "admission": "Small individual influences automatic in sparse biases; atom/degree/smoothing costs cannot be discarded."
+    },
+    {
+      "id": "S4",
+      "title": "Every decision tree has an influential variable",
+      "url": "https://www.cs.columbia.edu/~rocco/Public/focs05osss.pdf",
+      "version": "Author PDF dated 2005-12-22",
+      "read": [
+        "main variance-revealment inequality",
+        "query probability definition"
+      ],
+      "refs": [
+        "turn193953763view0",
+        "turn333642210search1"
+      ],
+      "admission": "Main inequality direction retained; weighted query upper bound is proved separately in R28."
+    }
+  ],
+  "correction_searches": [
+    "Full titles plus erratum/correction",
+    "spectral independence conditional distributions",
+    "MOO minimum atom and smoothed theorem"
+  ],
+  "scope": "No absence-of-errata claim. Primary definitions checked; no external theorem replaces arithmetic signed estimates.",
+  "frozen_inputs": [
+    {
+      "path": "research_work/round27/dependencies/ratios_round23.md",
+      "sha256": "45fd42db1e1f5a6bcea6398a52b512c96753640560d4832efc5c0087febe81ba"
+    },
+    {
+      "path": "research_work/inputs/round24_bundle/research_round24/ratios_round24.md",
+      "sha256": "f21ce91e71b0a71fc69ea46f8cd91bf49740013852a5ca58c88c6fa97d0288a2"
+    },
+    {
+      "path": "research_work/round26/route2/ratios_round26.md",
+      "sha256": "80a57e05f83ec80fee1c1d25deb4767cded01bb50a2432fc8ff23663d97205d3"
+    },
+    {
+      "path": "research_work/round27/route2/ratios_round27.md",
+      "sha256": "b777895106e83dfc0180064a6d05c8d7af9e5fd132f1ce58ddbd036d0a522a97"
+    }
+  ]
+}

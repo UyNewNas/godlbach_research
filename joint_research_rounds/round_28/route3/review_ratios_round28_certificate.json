@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "reviewed_manuscript_sha256": "25d4105d31cd2540d81228ea014fe92f749e4bee603281978245615d74906536",
+  "review_sha256": "2a954dd87a712bade99a3c90627f2f1d84e89f003042beae564275f56e1c22c5",
+  "scope": "probability and algebra diagnostics only, no original arithmetic o(lambda) claim",
+  "edge_tests": 9,
+  "TV": "300/391",
+  "fiber_energy": "1058/10353",
+  "bounded_weight_sup": "47/90",
+  "arithmetic_gate_proved": false,
+  "goldbach_proved": false
+}

@@ -1,0 +1,62 @@
+{
+  "round": 28,
+  "route": "route3",
+  "date": "2026-12-08",
+  "timezone": "Asia/Shanghai",
+  "scope": "2–5 relevant primary texts; local proofs self-contained; no external full-proof certification",
+  "primary_sources": [
+    {
+      "authors": "Jean Bourgain, Alex Gamburd, Peter Sarnak",
+      "title": "Affine linear sieve, expanders, and sum-product",
+      "version": "Inventiones mathematicae 179 (2010), 559–644; published online 2009-11-26",
+      "url": "https://www.ias.edu/sites/default/files/math/Bourgain_Gamburd_Sarnak_Affine.pdf",
+      "doi": "10.1007/s00222-009-0225-3",
+      "read": "Theorems 1.1 and 1.2; prime saturation conjecture and distinction from bounded-prime-factor saturation",
+      "exact_migration": "SL2 congruence expansion can supply modular distribution on a specified orbit; it does not supply all six prime coordinates in the original growing anisotropic windows.",
+      "used_as_new_arithmetic_input": false
+    },
+    {
+      "authors": "Amos Nevo, Peter Sarnak",
+      "title": "Prime and Almost Prime Integral Points on Principal Homogeneous Spaces",
+      "version": "arXiv:0902.0692v1, 2009-02-04; manuscript dated 2008-11-09",
+      "url": "https://arxiv.org/pdf/0902.0692",
+      "published_url": "https://projecteuclid.org/journals/acta-mathematica/volume-205/issue-2/Prime-and-almost-prime-integral-points-on-principal-homogeneous-spaces/10.1007/s11511-010-0057-4.pdf",
+      "read": "Theorem 1.4 and Remark 1.5; Theorems 1.1–1.2 for contrast with almost primes",
+      "exact_migration": "The all-prime matrix theorem explicitly requires matrix size at least 3. It is not an input for the present 2 by 2 rational gate or a pointwise original-window lower bound.",
+      "used_as_new_arithmetic_input": false
+    },
+    {
+      "authors": "Anji Dong, Nicolas Robles, Dirk Zeindler",
+      "title": "Bilinear forms with Kloosterman fractions and applications",
+      "version": "arXiv:2601.00292v3, 2026-11-20; official page states corrected replacement of withdrawn v2",
+      "url": "https://arxiv.org/html/2601.00292v3",
+      "version_url": "https://arxiv.org/abs/2601.00292",
+      "read": "Theorem 1.3, equations (1.6)–(1.8); official version history; main theorem context",
+      "exact_migration": "Determinant count gives arbitrary coefficients on n1,n2 but fixed smooth weights on m1,m2, with all four variables on the same scale. Direct original four-prime gate application loses two true-prime indicators and lacks scale matching.",
+      "used_as_new_arithmetic_input": false,
+      "old_withdrawal_not_misclassified_as_current": true
+    },
+    {
+      "authors": "Jean B. Lasserre",
+      "title": "A new look at nonnegativity on closed sets and polynomial optimization",
+      "version": "arXiv:1009.0125v3, 2011-05-12",
+      "url": "https://arxiv.org/pdf/1009.0125",
+      "read": "Theorem 3.2, equations (3.3)–(3.4), full support and all-order quantifiers",
+      "exact_migration": "The finite CRT localizing criterion tests pointwise nonnegativity. The actual positive-role probe has negative nodes and, on a shared-prime component, a negative first-order localizing diagonal. General nonconstant moment duals remain open.",
+      "used_as_new_arithmetic_input": false
+    }
+  ],
+  "negative_queries": [
+    "\"Affine linear sieve, expanders, and sum-product\" erratum correction",
+    "\"Prime and almost prime integral points on principal homogeneous spaces\" correction erratum",
+    "\"A new look at nonnegativity on closed sets\" erratum correction",
+    "Official version history for arXiv:2601.00292"
+  ],
+  "negative_query_conclusion": "No retrieved formal correction changes the interfaces consumed here; this is a coverage statement, not a claim that no correction exists.",
+  "local_source_boundary": [
+    "Frozen R24 p7_round24.md gives necessary coordinate envelopes, not a replacement full-window definition.",
+    "Frozen conductor_round9.md section 6 confirms original N=ell*a*b+p*r*s and original comparison/reflection restrictions.",
+    "DETERMINANT_CONNECTED_ERROR.md gives original integer-line P/S2 indicators; AUDIT_DET_JOINT_PENALTY_GAIN.md keeps actual intersections distinct from marginal products and leaves the stated sufficient coefficient unaudited."
+  ],
+  "goldbach_proved": false
+}

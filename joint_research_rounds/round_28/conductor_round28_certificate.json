@@ -1,0 +1,202 @@
+{
+  "round": 28,
+  "status": "PASS",
+  "goldbach_proved": false,
+  "new_source_paid": false,
+  "scope": "Exact finite unit-modulus countermodels and finite Fourier identities; no actual inverse-prime high-moment upper bound.",
+  "unit_modulus_models": [
+    {
+      "a": 2,
+      "b": 3,
+      "M": 1,
+      "ell": 1,
+      "even_moments_2_to_10": [
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "max_gram_eigenvalue": 4,
+      "tenth_to_natural_scale": "1/7776"
+    },
+    {
+      "a": 2,
+      "b": 6,
+      "M": 2,
+      "ell": 2,
+      "even_moments_2_to_10": [
+        8,
+        32,
+        128,
+        512,
+        2048
+      ],
+      "max_gram_eigenvalue": 8,
+      "tenth_to_natural_scale": "1/243"
+    },
+    {
+      "a": 2,
+      "b": 13,
+      "M": 5,
+      "ell": 3,
+      "even_moments_2_to_10": [
+        18,
+        162,
+        1458,
+        13122,
+        118098
+      ],
+      "max_gram_eigenvalue": 16,
+      "tenth_to_natural_scale": "59049/11881376"
+    },
+    {
+      "a": 4,
+      "b": 6,
+      "M": 1,
+      "ell": 2,
+      "even_moments_2_to_10": [
+        48,
+        1344,
+        46848,
+        1680384,
+        60469248
+      ],
+      "max_gram_eigenvalue": 12,
+      "tenth_to_natural_scale": "4921/2592"
+    },
+    {
+      "a": 4,
+      "b": 10,
+      "M": 2,
+      "ell": 2,
+      "even_moments_2_to_10": [
+        48,
+        1344,
+        46848,
+        1680384,
+        60469248
+      ],
+      "max_gram_eigenvalue": 16,
+      "tenth_to_natural_scale": "14763/100000"
+    },
+    {
+      "a": 4,
+      "b": 24,
+      "M": 5,
+      "ell": 4,
+      "even_moments_2_to_10": [
+        192,
+        21504,
+        2998272,
+        430178304,
+        61920509952
+      ],
+      "max_gram_eigenvalue": 36,
+      "tenth_to_natural_scale": "4921/2592"
+    },
+    {
+      "a": 8,
+      "b": 10,
+      "M": 1,
+      "ell": 2,
+      "even_moments_2_to_10": [
+        224,
+        38528,
+        7529984,
+        1475790848,
+        289254662144
+      ],
+      "max_gram_eigenvalue": 24,
+      "tenth_to_natural_scale": "35309407/3200000"
+    },
+    {
+      "a": 8,
+      "b": 20,
+      "M": 2,
+      "ell": 4,
+      "even_moments_2_to_10": [
+        896,
+        616448,
+        481918976,
+        377802457088,
+        296196774035456
+      ],
+      "max_gram_eigenvalue": 48,
+      "tenth_to_natural_scale": "35309407/100000"
+    },
+    {
+      "a": 8,
+      "b": 46,
+      "M": 5,
+      "ell": 6,
+      "even_moments_2_to_10": [
+        2016,
+        3120768,
+        5489358336,
+        9682663753728,
+        17080198544941056
+      ],
+      "max_gram_eigenvalue": 88,
+      "tenth_to_natural_scale": "2084985173943/6590815232"
+    },
+    {
+      "a": 16,
+      "b": 20,
+      "M": 1,
+      "ell": 4,
+      "even_moments_2_to_10": [
+        3840,
+        12963840,
+        46656061440,
+        167961600983040,
+        604661760015728640
+      ],
+      "max_gram_eigenvalue": 80,
+      "tenth_to_natural_scale": "7208129883/640000"
+    },
+    {
+      "a": 16,
+      "b": 37,
+      "M": 2,
+      "ell": 5,
+      "even_moments_2_to_10": [
+        6000,
+        31650000,
+        177978750000,
+        1001129156250000,
+        5631351471093750000
+      ],
+      "max_gram_eigenvalue": 112,
+      "tenth_to_natural_scale": "351959466943359375/72712409055232"
+    },
+    {
+      "a": 16,
+      "b": 88,
+      "M": 5,
+      "ell": 8,
+      "even_moments_2_to_10": [
+        15360,
+        207421440,
+        2985987932160,
+        42998169851658240,
+        619173642256106127360
+      ],
+      "max_gram_eigenvalue": 208,
+      "tenth_to_natural_scale": "36040649415/5153632"
+    }
+  ],
+  "even_moment_identities": 60,
+  "double_fourier_histogram_checks": 160,
+  "single_fourier_cyclotomic_checks": 160,
+  "gates": {
+    "coherence_lower_corner": "403/400",
+    "coherence_upper_corner": "169/160",
+    "flat_kappa_upper_corner_threshold": "8/25",
+    "first_term_upper_corner": "79/80",
+    "conditional_tenth_moment": "3997/4000"
+  },
+  "original_tenth_moment_proved": false,
+  "remaining_target": "0.000191335",
+  "manuscript_sha256": "7f6f67f7ed4e07e02e9bce08c84573982b65cdb7b04032f010b848bd744c49c4"
+}

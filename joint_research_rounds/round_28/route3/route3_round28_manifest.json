@@ -1,0 +1,39 @@
+{
+  "round": 28,
+  "route": "route3",
+  "date": "2026-12-08",
+  "timezone": "Asia/Shanghai",
+  "files": {
+    "README.md": "a35732e03fbdff152cfc1db17c20b5173f5006f712e93f59c9d2f2d705a19158",
+    "p7_round28.md": "638c965686ccbd9a447fd12605a4715ec9c97ca79afbcbf96d0616a2e5bf258b",
+    "p7_round28_certificate.json": "e83863bae2bc4ee7276f46f0f741be1deff00d7b97aff10862d977eef27c0fc7",
+    "p7_round28_certificate.py": "6c7825f35086aa8c56c90533839402f488a039956a012e2c765bfba4d8560fcd",
+    "quaternion_round28.md": "aa8c198ab5ab4304f4000b004e4ff164473c93dd86bb75d30a5ce70b6924689d",
+    "quaternion_round28_certificate.json": "61d1c51823bd381def4e78f9826e78bb2e1b5926e5f72a6114c04be34fb6710f",
+    "quaternion_round28_certificate.py": "bcce46c0cb700f8e7efa34e55b53c22090c42b741ad25d3adaa54a5ca9fe1e88",
+    "review_ratios_round28.md": "2a954dd87a712bade99a3c90627f2f1d84e89f003042beae564275f56e1c22c5",
+    "review_ratios_round28_certificate.json": "cbb64efaefa24ef0839bba4ff20bae50f6c8f73be010dcf0f5f5c1eda7174387",
+    "review_ratios_round28_certificate.py": "6ad2aad367b86611c53aa15987ff48f9cbe9ebe75344c07d13811f7f1eec2a13",
+    "route3_round28_sources.json": "85269595a2bdc0e78f4a6af49368d61ea7b1d3ac2174e980244fdec51597a8fb"
+  },
+  "certificates": {
+    "p7_round28": {
+      "status": "PASS",
+      "manuscript_sha256": "638c965686ccbd9a447fd12605a4715ec9c97ca79afbcbf96d0616a2e5bf258b"
+    },
+    "quaternion_round28": {
+      "status": "PASS",
+      "manuscript_sha256": "aa8c198ab5ab4304f4000b004e4ff164473c93dd86bb75d30a5ce70b6924689d"
+    },
+    "review_ratios_round28": {
+      "status": "PASS",
+      "source_sha256": "25d4105d31cd2540d81228ea014fe92f749e4bee603281978245615d74906536"
+    }
+  },
+  "R27_route3_frozen_files_verified": 10,
+  "root_review": "Both main reports independently read; two wording clarifications accepted and incorporated. Final mathematical scope remains local.",
+  "original_ledger_changed": false,
+  "lean_changed": false,
+  "remote_changed": false,
+  "goldbach_proved": false
+}

@@ -1,0 +1,118 @@
+{
+  "round": 28,
+  "status": "PASS",
+  "timestamp": "2026-12-08T20:04:34.613276+08:00",
+  "python": "3.12.16 (main, Oct 26 2026, 14:08:45) [Clang 23.1.3 ]",
+  "finite_scripts_passed": 7,
+  "checks": [
+    {
+      "script": "conductor_round28_certificate.py",
+      "script_sha256": "e65cd915429f88eca27f3730313ed4e74392fa32d3b15cc2dddf5c85023ddd05",
+      "certificate": "conductor_round28_certificate.json",
+      "certificate_sha256": "b1c26dc4f13900cbe9230e46ec1dfe0e68c5c9688d1a17e3cd0753418680693f",
+      "status": "PASS",
+      "generated_equals_stored": true,
+      "all_bindings_verified": true,
+      "bindings": {
+        "manuscript_sha256": "conductor_round28.md"
+      }
+    },
+    {
+      "script": "route1/spectral_round28_certificate.py",
+      "script_sha256": "aad16db640abd43096264662c0e221af5802ff33fe47ef573562cb0355789d73",
+      "certificate": "route1/spectral_round28_certificate.json",
+      "certificate_sha256": "2df679b14b78c577d3a3fe889d5b88a7a97ba6ab36679b8cc1b12536b9338b78",
+      "status": "PASS",
+      "generated_equals_stored": true,
+      "all_bindings_verified": true,
+      "bindings": {
+        "main_document_sha256": "route1/spectral_round28.md"
+      }
+    },
+    {
+      "script": "route2/ratios_round28_certificate.py",
+      "script_sha256": "a44c8b21b41b27ba622594ec16cb529bfe5801154b77365453e31f057e196d86",
+      "certificate": "route2/ratios_round28_certificate.json",
+      "certificate_sha256": "5d2b37b020671bbbfd43c45c0a6ffc06f31de92e83d635f6cea1e8a32834e52c",
+      "status": "PASS",
+      "generated_equals_stored": true,
+      "all_bindings_verified": true,
+      "bindings": {
+        "report_sha256": "route2/ratios_round28.md"
+      }
+    },
+    {
+      "script": "route2/review_route1_round28_certificate.py",
+      "script_sha256": "2e11780f3fa5773a3e8c270ff82cdbc6da970cf0553bdacc79fbcff88c648cd8",
+      "certificate": "route2/review_route1_round28_certificate.json",
+      "certificate_sha256": "0835f93b053f93c61b887efbca8ce17726ebc7b4163ce9f7d0da30e981887ae7",
+      "status": "PASS",
+      "generated_equals_stored": true,
+      "all_bindings_verified": true,
+      "bindings": {
+        "source_main_sha256": "route1/spectral_round28.md",
+        "review_sha256": "route2/review_route1_round28.md"
+      }
+    },
+    {
+      "script": "route3/p7_round28_certificate.py",
+      "script_sha256": "6c7825f35086aa8c56c90533839402f488a039956a012e2c765bfba4d8560fcd",
+      "certificate": "route3/p7_round28_certificate.json",
+      "certificate_sha256": "e83863bae2bc4ee7276f46f0f741be1deff00d7b97aff10862d977eef27c0fc7",
+      "status": "PASS",
+      "generated_equals_stored": true,
+      "all_bindings_verified": true,
+      "bindings": {
+        "manuscript_sha256": "route3/p7_round28.md"
+      }
+    },
+    {
+      "script": "route3/quaternion_round28_certificate.py",
+      "script_sha256": "bcce46c0cb700f8e7efa34e55b53c22090c42b741ad25d3adaa54a5ca9fe1e88",
+      "certificate": "route3/quaternion_round28_certificate.json",
+      "certificate_sha256": "61d1c51823bd381def4e78f9826e78bb2e1b5926e5f72a6114c04be34fb6710f",
+      "status": "PASS",
+      "generated_equals_stored": true,
+      "all_bindings_verified": true,
+      "bindings": {
+        "manuscript_sha256": "route3/quaternion_round28.md"
+      }
+    },
+    {
+      "script": "route3/review_ratios_round28_certificate.py",
+      "script_sha256": "6ad2aad367b86611c53aa15987ff48f9cbe9ebe75344c07d13811f7f1eec2a13",
+      "certificate": "route3/review_ratios_round28_certificate.json",
+      "certificate_sha256": "cbb64efaefa24ef0839bba4ff20bae50f6c8f73be010dcf0f5f5c1eda7174387",
+      "status": "PASS",
+      "generated_equals_stored": true,
+      "all_bindings_verified": true,
+      "bindings": {
+        "reviewed_manuscript_sha256": "route2/ratios_round28.md",
+        "review_sha256": "route3/review_ratios_round28.md"
+      }
+    }
+  ],
+  "reviewed_source_hashes": {
+    "conductor_round28.md": "7f6f67f7ed4e07e02e9bce08c84573982b65cdb7b04032f010b848bd744c49c4",
+    "route1/spectral_round28.md": "7768aa2711c3b3f00cbfb919148c1a111de0af3ae2b3fad873317a028035762d",
+    "route2/ratios_round28.md": "25d4105d31cd2540d81228ea014fe92f749e4bee603281978245615d74906536",
+    "route3/p7_round28.md": "638c965686ccbd9a447fd12605a4715ec9c97ca79afbcbf96d0616a2e5bf258b",
+    "route3/quaternion_round28.md": "aa8c198ab5ab4304f4000b004e4ff164473c93dd86bb75d30a5ce70b6924689d",
+    "route1/review_conductor_round28.md": "fad52f4f25142110a0ff88588b52ad2b309b893ca738befe1a9530e8055b36e5",
+    "route2/review_route1_round28.md": "04e2329bef2312a83fc886a9ef179143805d5b050eee57fa76e19d1f8d5d46ba",
+    "route3/review_ratios_round28.md": "2a954dd87a712bade99a3c90627f2f1d84e89f003042beae564275f56e1c22c5",
+    "review_root_round28.md": "0614e5868beb33fa162efc020675d74bc6e45e932c75776214c9a06aaf394c0e"
+  },
+  "frozen_round27_file_count": 208,
+  "frozen_round27_unchanged": true,
+  "available_original_round27_matches": true,
+  "goldbach_proved": false,
+  "lean_kernel_run": false,
+  "new_conductor_source_paid": false,
+  "local_hard_gate": {
+    "exponent": "763/480",
+    "margin": "1/96",
+    "source": "explicit frozen basic same-source tail-tail interface"
+  },
+  "scope": "Finite arithmetic/probability checks and source bindings. Author spectral diagnostic includes explicitly flagged floating-point operator norms; all asymptotic claims rely on the reviewed proofs and stated dependencies."
+}

@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-08",
+  "timezone": "Asia/Shanghai",
+  "main_document_sha256": "7768aa2711c3b3f00cbfb919148c1a111de0af3ae2b3fad873317a028035762d",
+  "certificate_status": "PASS",
+  "independent_review_status": "PASS",
+  "independent_review_certificate_sha256": "0835f93b053f93c61b887efbca8ce17726ebc7b4163ce9f7d0da30e981887ae7",
+  "files": [
+    {
+      "path": "review_conductor_round28.md",
+      "bytes": 4963,
+      "sha256": "fad52f4f25142110a0ff88588b52ad2b309b893ca738befe1a9530e8055b36e5"
+    },
+    {
+      "path": "source_snapshots/route1_round_35_remote_20261208.md",
+      "bytes": 6018,
+      "sha256": "c774aab8a9e1b9739f9abec5feeac79ef7e9b1c94ce6003cc332ba45bccc17c8"
+    },
+    {
+      "path": "source_snapshots/route1_round_36_remote_20261208.md",
+      "bytes": 7278,
+      "sha256": "3701b8fc3260c99f1e5ace93474cb7097301e1b8e464bb77ebae2593e78e40d6"
+    },
+    {
+      "path": "spectral_round28.md",
+      "bytes": 23617,
+      "sha256": "7768aa2711c3b3f00cbfb919148c1a111de0af3ae2b3fad873317a028035762d"
+    },
+    {
+      "path": "spectral_round28_certificate.json",
+      "bytes": 2070,
+      "sha256": "2df679b14b78c577d3a3fe889d5b88a7a97ba6ab36679b8cc1b12536b9338b78"
+    },
+    {
+      "path": "spectral_round28_certificate.py",
+      "bytes": 11127,
+      "sha256": "aad16db640abd43096264662c0e221af5802ff33fe47ef573562cb0355789d73"
+    },
+    {
+      "path": "spectral_round28_sources.json",
+      "bytes": 7514,
+      "sha256": "204b95ba28b990fca3ccf9eb8b6fafa0226e955a758ecaba79cb7fec0902a5cc"
+    }
+  ],
+  "self_hash_excluded": true
+}
