@@ -3709,6 +3709,45 @@
           "sha256": "6f1553736ae20f3d7aa8505bcc8f56c41ab3c21ace47d4319b1e36a0b0b6118f"
         }
       ]
+    },
+    {
+      "round": 37,
+      "status": "NOT_PROVED",
+      "parent_round": 36,
+      "parent_directory": "prior_round36",
+      "new_file_count": 5,
+      "files": [
+        {
+          "within_round_path": "Goldbach_Round37_20261209.md",
+          "archive_path": "joint_research_rounds/round_37/Goldbach_Round37_20261209.md",
+          "bytes": 10861,
+          "sha256": "386681d24b45eba24885291408d1409952ab666f6020a22d48b7bb329c08629c"
+        },
+        {
+          "within_round_path": "check.py",
+          "archive_path": "joint_research_rounds/round_37/check.py",
+          "bytes": 3264,
+          "sha256": "f034afeb394ebc7758b2ebfb3a0a846f3e075e2d451070f325b254be8a1cb3e4"
+        },
+        {
+          "within_round_path": "verification.json",
+          "archive_path": "joint_research_rounds/round_37/verification.json",
+          "bytes": 370,
+          "sha256": "a01e469525b9ed1a6c8d714159016008593c464808c0b23349e90c7a246829f0"
+        },
+        {
+          "within_round_path": "stopping_signals_round37.json",
+          "archive_path": "joint_research_rounds/round_37/stopping_signals_round37.json",
+          "bytes": 1646,
+          "sha256": "edcb9eeaccc19536aee8d879c5400ca0acdfaff647a76a940f54c7da99c3143c"
+        },
+        {
+          "within_round_path": "manifest_round37.json",
+          "archive_path": "joint_research_rounds/round_37/manifest_round37.json",
+          "bytes": 803,
+          "sha256": "3a49dfbd4f9002a0a9a06ef3d212e0a5c8dd403ef0a90ffab8afe5b43640b0aa"
+        }
+      ]
     }
   ]
 }

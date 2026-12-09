@@ -1,0 +1,13 @@
+{
+  "constructed_multi_exception": true,
+  "inherited_identity_exponent": "763/480",
+  "lattice_cases": 1740,
+  "low_mode_exponent": "1263/800",
+  "margin": "1/96",
+  "max_exceptions_in_grid": 1,
+  "minimum_box_saving": "1/800",
+  "multi_exception_rows_in_grid": 0,
+  "row_exponent": "183/800",
+  "short_vector_cases": 1040,
+  "status": "PASS_FINITE_DIAGNOSTICS_ONLY"
+}

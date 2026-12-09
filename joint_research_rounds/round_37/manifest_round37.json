@@ -1,0 +1,28 @@
+{
+  "round": 37,
+  "status": "NOT_PROVED",
+  "base_commit": "a4407a905d99e0fbe879884d508bdd286625e6c9",
+  "scope": "SHA256 file identity, not mathematical truth",
+  "files": [
+    {
+      "path": "Goldbach_Round37_20261209.md",
+      "bytes": 10861,
+      "sha256": "386681d24b45eba24885291408d1409952ab666f6020a22d48b7bb329c08629c"
+    },
+    {
+      "path": "check.py",
+      "bytes": 3264,
+      "sha256": "f034afeb394ebc7758b2ebfb3a0a846f3e075e2d451070f325b254be8a1cb3e4"
+    },
+    {
+      "path": "verification.json",
+      "bytes": 370,
+      "sha256": "a01e469525b9ed1a6c8d714159016008593c464808c0b23349e90c7a246829f0"
+    },
+    {
+      "path": "stopping_signals_round37.json",
+      "bytes": 1646,
+      "sha256": "edcb9eeaccc19536aee8d879c5400ca0acdfaff647a76a940f54c7da99c3143c"
+    }
+  ]
+}

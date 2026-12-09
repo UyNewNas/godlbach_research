@@ -6,7 +6,7 @@
 
 ## 最新归档
 
-当前可恢复的联合轮次为 **24—36**。最新报告：[第 36 轮](round_36/Goldbach_Round36_20261209.md)，停止与重开条件：[R36 停止信号](round_36/stopping_signals_round36.json)。第 36 轮的有限检查可直接运行，不依赖先恢复历史；其一般数学输入仍按稿内固定链接继承。
+当前可恢复的联合轮次为 **24—37**。最新报告：[新第 37 轮（仅谱线）](round_37/Goldbach_Round37_20261209.md)，[停止信号](round_37/stopping_signals_round37.json)。应用户要求，旧 37–50 轮已取消，分支回滚至 R36 后重新研究。新 R37 的有限检查：python3 joint_research_rounds/round_37/check.py。其他路线冻结在 R36。
 
 ## 编号与旧分支的关系
 

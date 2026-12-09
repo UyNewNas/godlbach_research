@@ -1,0 +1,44 @@
+{
+  "round": 37,
+  "revision": "restart_from_R36_spectrum_only",
+  "status": "NOT_PROVED",
+  "base": "a4407a905d99e0fbe879884d508bdd286625e6c9",
+  "invalidated_old_head": "27fe43ccc40ffdd8ecc96496c83bb324eabc1ee0",
+  "nodes": [
+    {
+      "id": "S36-MID-F",
+      "state": "CLOSED_FOR_FROZEN_POSITIVE_BAD_EVENT",
+      "proof": "37.1, 37.11",
+      "stop": "no further moment redistribution in this block"
+    },
+    {
+      "id": "S37-E-HARD",
+      "state": "PAID_WITH_FROZEN_UPSTREAM_SCOPE",
+      "proof": "37.2",
+      "stop": "low-mode improvements cannot reduce inherited identity-dominated price; reopen if inherited interface invalid or new block differs"
+    },
+    {
+      "id": "S37-LATTICE-SCOPE",
+      "state": "RESTRICTED",
+      "stop": "do not extend beyond nonzero short coordinates, mutually coprime prime labels, |v|<ell, no wrap and explicit scale margins",
+      "reopen": "new uniform lattice count with original weights and paid wrap terms"
+    },
+    {
+      "id": "S36-SOURCE",
+      "state": "OPEN",
+      "next": "audit original atom/source/predeletion maps and original F,Q,nu"
+    },
+    {
+      "id": "S36-SIGNED",
+      "state": "OPEN",
+      "next": "remaining signed low-mode/cross-modulus obligations with true weights and hard windows"
+    },
+    {
+      "id": "S37-GLOBAL",
+      "state": "OPEN",
+      "next": "other delta, prime-power hard sources, F^2/V_nu budget, positive prime pair bound for every even N, effective threshold and finite coverage"
+    }
+  ],
+  "other_routes": "Frozen at R36; no changes.",
+  "verification": "Finite diagnostics and self-audit only; no independent reviewer or Lean."
+}
