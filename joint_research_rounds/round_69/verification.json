@@ -1,0 +1,5 @@
+{
+  "status": "PASS_FINITE_CONVOLUTION_IDENTITY_ONLY",
+  "cases": 10415,
+  "limitations": "Synthetic algebra only; no real arithmetic asymptotic or external theorem certified."
+}
