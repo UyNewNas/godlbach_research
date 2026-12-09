@@ -1,0 +1,14 @@
+{
+  "status": "PASS",
+  "reviewed_manuscript_sha256": "b777895106e83dfc0180064a6d05c8d7af9e5fd132f1ce58ddbd036d0a522a97",
+  "review_sha256": "bfd184467ecbc4aa4c0b70ffa82381029102ac8b6be4308c316fdf969f0a23ea",
+  "method": "exact generator Poisson equation, independent of source Fourier code",
+  "V": "1477264/2393209",
+  "poisson_energy": "1477264/2393209",
+  "outside_test_centered_correlation": "-399690/2393209",
+  "outside_test_energy": "30876991/181883884",
+  "extension_event_mass": "3/133",
+  "extension_energy": "345336/2393209",
+  "arithmetic_o_lambda_estimate_proved": false,
+  "goldbach_proved": false
+}

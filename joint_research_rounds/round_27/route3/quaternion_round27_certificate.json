@@ -1,0 +1,387 @@
+{
+  "status": "PASS",
+  "scope": "exact finite CRT integration and rational positive cubature",
+  "manuscript_sha256": "2ee6da31a1ab460146a79869df91949a6753f70f9299e4f9b99e2f0fd6941b63",
+  "conditioning": {
+    "period": 1155,
+    "original_variance": "48078958858144307/51943731840",
+    "mean": "806161/720720",
+    "stages": [
+      {
+        "D": 1,
+        "remaining_period": 1155,
+        "variance": "48078958858144307/51943731840",
+        "aggregated_moduli": 15
+      },
+      {
+        "D": 3,
+        "remaining_period": 385,
+        "variance": "15966436892652647/51943731840",
+        "aggregated_moduli": 8
+      },
+      {
+        "D": 15,
+        "remaining_period": 77,
+        "variance": "44388539954663/21643221600",
+        "aggregated_moduli": 4
+      },
+      {
+        "D": 105,
+        "remaining_period": 11,
+        "variance": "719692632409/480960480",
+        "aggregated_moduli": 2
+      },
+      {
+        "D": 1155,
+        "remaining_period": 1,
+        "variance": "0",
+        "aggregated_moduli": 1
+      }
+    ],
+    "single_modulus_example": {
+      "n": 105,
+      "D": 15,
+      "before": 6614,
+      "after": 48
+    }
+  },
+  "cubature": {
+    "primes": [
+      3,
+      5,
+      7,
+      11,
+      13,
+      17
+    ],
+    "negative_witnesses": [
+      1,
+      1,
+      2,
+      1,
+      1,
+      2
+    ],
+    "period": 255255,
+    "stage_sizes": [
+      {
+        "primes": 1,
+        "before_compression": 2,
+        "after_compression": 2,
+        "upper": 2
+      },
+      {
+        "primes": 2,
+        "before_compression": 4,
+        "after_compression": 4,
+        "upper": 4
+      },
+      {
+        "primes": 3,
+        "before_compression": 8,
+        "after_compression": 7,
+        "upper": 7
+      },
+      {
+        "primes": 4,
+        "before_compression": 14,
+        "after_compression": 11,
+        "upper": 11
+      },
+      {
+        "primes": 5,
+        "before_compression": 22,
+        "after_compression": 16,
+        "upper": 16
+      },
+      {
+        "primes": 6,
+        "before_compression": 32,
+        "after_compression": 22,
+        "upper": 22
+      }
+    ],
+    "nodes": [
+      {
+        "t": 0,
+        "signs": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "weight": "1739/34034"
+      },
+      {
+        "t": 135135,
+        "signs": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          -1
+        ],
+        "weight": "57269/1531530"
+      },
+      {
+        "t": 157080,
+        "signs": [
+          1,
+          1,
+          1,
+          1,
+          -1,
+          1
+        ],
+        "weight": "127/6435"
+      },
+      {
+        "t": 83370,
+        "signs": [
+          1,
+          1,
+          1,
+          -1,
+          -1,
+          -1
+        ],
+        "weight": "29/1155"
+      },
+      {
+        "t": 51051,
+        "signs": [
+          1,
+          -1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "weight": "1/105"
+      },
+      {
+        "t": 124476,
+        "signs": [
+          1,
+          -1,
+          -1,
+          1,
+          -1,
+          -1
+        ],
+        "weight": "13/385"
+      },
+      {
+        "t": 133926,
+        "signs": [
+          1,
+          -1,
+          -1,
+          -1,
+          1,
+          1
+        ],
+        "weight": "503/9009"
+      },
+      {
+        "t": 35751,
+        "signs": [
+          1,
+          -1,
+          -1,
+          -1,
+          -1,
+          1
+        ],
+        "weight": "31663/1531530"
+      },
+      {
+        "t": 170886,
+        "signs": [
+          1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "weight": "122833/1531530"
+      },
+      {
+        "t": 253540,
+        "signs": [
+          -1,
+          1,
+          1,
+          -1,
+          -1,
+          -1
+        ],
+        "weight": "4/105"
+      },
+      {
+        "t": 108460,
+        "signs": [
+          -1,
+          1,
+          -1,
+          1,
+          -1,
+          1
+        ],
+        "weight": "29891/510510"
+      },
+      {
+        "t": 243595,
+        "signs": [
+          -1,
+          1,
+          -1,
+          1,
+          -1,
+          -1
+        ],
+        "weight": "1097/72930"
+      },
+      {
+        "t": 132925,
+        "signs": [
+          -1,
+          1,
+          -1,
+          -1,
+          1,
+          -1
+        ],
+        "weight": "866/9009"
+      },
+      {
+        "t": 154870,
+        "signs": [
+          -1,
+          1,
+          -1,
+          -1,
+          -1,
+          1
+        ],
+        "weight": "241/4095"
+      },
+      {
+        "t": 2926,
+        "signs": [
+          -1,
+          -1,
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "weight": "89/1155"
+      },
+      {
+        "t": 12376,
+        "signs": [
+          -1,
+          -1,
+          1,
+          -1,
+          1,
+          1
+        ],
+        "weight": "25807/510510"
+      },
+      {
+        "t": 147511,
+        "signs": [
+          -1,
+          -1,
+          1,
+          -1,
+          1,
+          -1
+        ],
+        "weight": "75409/1531530"
+      },
+      {
+        "t": 169456,
+        "signs": [
+          -1,
+          -1,
+          1,
+          -1,
+          -1,
+          1
+        ],
+        "weight": "3188/45045"
+      },
+      {
+        "t": 2431,
+        "signs": [
+          -1,
+          -1,
+          -1,
+          1,
+          1,
+          1
+        ],
+        "weight": "3494/69615"
+      },
+      {
+        "t": 137566,
+        "signs": [
+          -1,
+          -1,
+          -1,
+          1,
+          1,
+          -1
+        ],
+        "weight": "47161/765765"
+      },
+      {
+        "t": 159511,
+        "signs": [
+          -1,
+          -1,
+          -1,
+          1,
+          -1,
+          1
+        ],
+        "weight": "6332/255255"
+      },
+      {
+        "t": 39391,
+        "signs": [
+          -1,
+          -1,
+          -1,
+          1,
+          -1,
+          -1
+        ],
+        "weight": "12097/765765"
+      }
+    ],
+    "P_S2_test_count": 21,
+    "weighted_target": "806678413/764889840",
+    "weighted_quadrature": "806678413/764889840",
+    "three_factor_out_of_scope": {
+      "factors": [
+        3,
+        5,
+        7
+      ],
+      "n": 105,
+      "quadrature_value": "63",
+      "true_mu": -1,
+      "error": "64"
+    }
+  },
+  "original_role_supply_proved": false,
+  "goldbach_proved": false
+}

@@ -1,0 +1,24 @@
+{
+  "round": 27,
+  "route": "spectral",
+  "status": "SOFT_MASK_PAID_WITH_SOURCE_INTERFACE; HARD_MASK_OPEN; GOLDBACH_NOT_PROVED",
+  "files": {
+    "review_conductor_round27.md": "94e808c4a56db1339c3101c4ec169fd4ba0c92f797f849b4a0ed409ee11f4f47",
+    "source_admission_round27.json": "18cf79d579bbda27bada36d8fe3a109b5f11cc91bb354c6f2f48b93e33493bc7",
+    "spectral_round27.md": "708a4c1597953cd78aa75f2858a7a549109bc412c75b7914f29e22c0c18e9e79",
+    "spectral_round27_certificate.json": "37c42ed78c73bd9eba5387b1d7c5440db27bad6e36bfa4fa80533851f375a914",
+    "verify_spectral_round27.py": "a56f7623d6ca349e11df71432aec91ef05049da465e1560694076c40691e6507"
+  },
+  "primary_result": "fixed smooth four-window same-source square-tail bound X^(127/80+epsilon)",
+  "strongest_transition_result": "theta=X^(-kappa), fixed kappa<1/40; kappa=1/50 preserves exponent127/80",
+  "conductor_audit": "PASS for deterministic sections2-5; candidate central Gram moment not proved",
+  "cross_review": {
+    "path": "research_work/round27/route2/review_spectral_round27.md",
+    "sha256": "40f6d730457a115fd9a291f17de73fe8e486a9b23eddf34115cf9d2139110890",
+    "certificate_path": "research_work/round27/route2/review_spectral_round27_certificate.json",
+    "certificate_sha256": "1121333eaed14da6265b15e2f7b3ec4abf79cbbe4fc2e7231b77b71bbf0e5b29",
+    "status": "PASS",
+    "accepted_report_sha256": "708a4c1597953cd78aa75f2858a7a549109bc412c75b7914f29e22c0c18e9e79"
+  },
+  "portability_note": "Root changed only frozen-input path lookup to prefer bundled prior_round26; mathematical assertions and emitted certificate unchanged."
+}

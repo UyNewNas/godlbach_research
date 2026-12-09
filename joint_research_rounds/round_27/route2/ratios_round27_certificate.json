@@ -1,0 +1,24 @@
+{
+  "status": "PASS",
+  "scope": "Finite exact identities and genuine central-window support checks only; no arithmetic o(lambda) claim.",
+  "report_sha256": "b777895106e83dfc0180064a6d05c8d7af9e5fd132f1ce58ddbd036d0a522a97",
+  "checks": {
+    "parity_coefficients": 240,
+    "degree_distributions": 4,
+    "reciprocal_degree_lower_bound": 4,
+    "Walsh_reconstruction_states": 1200,
+    "direct_vs_spectral_energy": 20,
+    "Dirichlet_dual_inequalities": 20,
+    "direct_noise_kernel_states": 720,
+    "noise_energy_inequalities": 60,
+    "centered_difference_identities": 110,
+    "noise_parity_norms": 16,
+    "parity_obstruction": 4,
+    "extension_energy_bounds": 12,
+    "pairwise_TV_countermodel": 22,
+    "central_insertion_no_edge": 4026,
+    "central_deletion_no_edge": 540,
+    "actual_prime_reflection_source_points": 671,
+    "uniform_residue_centering": 28
+  }
+}

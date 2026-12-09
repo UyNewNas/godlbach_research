@@ -1,0 +1,112 @@
+{
+  "round": 27,
+  "status": "PASS",
+  "python": "3.12.16 (main, Oct 26 2026, 14:08:45) [Clang 23.1.3 ]",
+  "timestamp": "2026-12-08T19:23:37.722422+08:00",
+  "finite_scripts_passed": 7,
+  "checks": [
+    {
+      "script": "conductor_round27_certificate.py",
+      "script_sha256": "d8bf9bcf2b54539706b7d372d8072109653b94377d9a5d2028dd258623fa9f9f",
+      "certificate": "conductor_round27_certificate.json",
+      "certificate_status": "PASS",
+      "certificate_sha256": "ed6152b67213522c05a5e184f49b4c892d510e587de6024b07e31e0dc33e0044",
+      "generated_equals_stored": true,
+      "bindings": {
+        "manuscript_sha256": "conductor_round27.md"
+      },
+      "all_bindings_verified": true
+    },
+    {
+      "script": "route1/verify_spectral_round27.py",
+      "script_sha256": "a56f7623d6ca349e11df71432aec91ef05049da465e1560694076c40691e6507",
+      "certificate": "route1/spectral_round27_certificate.json",
+      "certificate_status": "PASS",
+      "certificate_sha256": "37c42ed78c73bd9eba5387b1d7c5440db27bad6e36bfa4fa80533851f375a914",
+      "generated_equals_stored": true,
+      "bindings": {
+        "report_sha256": "route1/spectral_round27.md"
+      },
+      "all_bindings_verified": true
+    },
+    {
+      "script": "route2/ratios_round27_certificate.py",
+      "script_sha256": "eb47f328635eeab4f6620d2d5e5703e5248a3ce6a133d92158642d4abd86ba80",
+      "certificate": "route2/ratios_round27_certificate.json",
+      "certificate_status": "PASS",
+      "certificate_sha256": "fc0a6bf543fbe78d58c55a6b545e08b8cf68e99e507a6d2ce58a59a0c8125910",
+      "generated_equals_stored": true,
+      "bindings": {
+        "report_sha256": "route2/ratios_round27.md"
+      },
+      "all_bindings_verified": true
+    },
+    {
+      "script": "route2/review_spectral_round27_certificate.py",
+      "script_sha256": "32b1e6a62e202e605139a7d955a33e083ede95f504da9d233602164f04ca2400",
+      "certificate": "route2/review_spectral_round27_certificate.json",
+      "certificate_status": "PASS",
+      "certificate_sha256": "1121333eaed14da6265b15e2f7b3ec4abf79cbbe4fc2e7231b77b71bbf0e5b29",
+      "generated_equals_stored": true,
+      "bindings": {
+        "source_sha256": "route1/spectral_round27.md",
+        "review_sha256": "route2/review_spectral_round27.md"
+      },
+      "all_bindings_verified": true
+    },
+    {
+      "script": "route3/p7_round27_certificate.py",
+      "script_sha256": "302560c0124ec271cdbf11196317143ab40e6d5a8011b5e05f9ebe2d65b34667",
+      "certificate": "route3/p7_round27_certificate.json",
+      "certificate_status": "PASS",
+      "certificate_sha256": "e5c81c66d6201739ee7c82ba688f68767a6f875ad3a8de0ba92d154ba1ecf515",
+      "generated_equals_stored": true,
+      "bindings": {
+        "manuscript_sha256": "route3/p7_round27.md"
+      },
+      "all_bindings_verified": true
+    },
+    {
+      "script": "route3/quaternion_round27_certificate.py",
+      "script_sha256": "bb5c70c7af692ac56b4419c8d28c0ae66b44e485755993f3c087b03382c33e5d",
+      "certificate": "route3/quaternion_round27_certificate.json",
+      "certificate_status": "PASS",
+      "certificate_sha256": "ee497d50522dec45a8cf9040e3deab9adfa8f14223c467d345c516b9a6b5465d",
+      "generated_equals_stored": true,
+      "bindings": {
+        "manuscript_sha256": "route3/quaternion_round27.md"
+      },
+      "all_bindings_verified": true
+    },
+    {
+      "script": "route3/review_ratios_round27_certificate.py",
+      "script_sha256": "39638ec2c008d99e502cefb8e4c1b17bbe9b2d3799394e31f120cec715254b67",
+      "certificate": "route3/review_ratios_round27_certificate.json",
+      "certificate_status": "PASS",
+      "certificate_sha256": "0ff285c426806cfcca1f248b0b3510882d7d4cf9a20bf8b517fa4da0be8c6578",
+      "generated_equals_stored": true,
+      "bindings": {
+        "reviewed_manuscript_sha256": "route2/ratios_round27.md",
+        "review_sha256": "route3/review_ratios_round27.md"
+      },
+      "all_bindings_verified": true
+    }
+  ],
+  "reviewed_source_hashes": {
+    "conductor_round27.md": "2b62483ad2666b9139ebd542980f4112bca2dab7c330b37ec317c5110abe13c3",
+    "route1/spectral_round27.md": "708a4c1597953cd78aa75f2858a7a549109bc412c75b7914f29e22c0c18e9e79",
+    "route2/ratios_round27.md": "b777895106e83dfc0180064a6d05c8d7af9e5fd132f1ce58ddbd036d0a522a97",
+    "route3/p7_round27.md": "e8c42ce88e911b8d5793fc4e42e487b23dc14ee95b2e86d5ee3d0101c532ffe4",
+    "route3/quaternion_round27.md": "2ee6da31a1ab460146a79869df91949a6753f70f9299e4f9b99e2f0fd6941b63",
+    "route1/review_conductor_round27.md": "94e808c4a56db1339c3101c4ec169fd4ba0c92f797f849b4a0ed409ee11f4f47",
+    "route2/review_spectral_round27.md": "40f6d730457a115fd9a291f17de73fe8e486a9b23eddf34115cf9d2139110890",
+    "route3/review_ratios_round27.md": "bfd184467ecbc4aa4c0b70ffa82381029102ac8b6be4308c316fdf969f0a23ea"
+  },
+  "frozen_round26_file_count": 169,
+  "frozen_round26_unchanged": true,
+  "available_original_round26_matches": true,
+  "goldbach_proved": false,
+  "lean_kernel_run": false,
+  "new_conductor_source_paid": false,
+  "scope": "Exact finite diagnostics and file bindings; analytic limits and source interfaces remain as stated in the manuscripts."
+}

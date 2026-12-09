@@ -1,0 +1,52 @@
+{
+  "date": "2026-12-08",
+  "timezone": "Asia/Shanghai",
+  "head": "231fff3d84657fd4e36282e32c099d048bbe6b68",
+  "commit_time": "2026-12-05T01:03:54Z",
+  "subject": "Merge pull request #7 from openai/codex/update-12-04  Add six manuscripts on exotic four-spheres and the accompanying Lean formalization",
+  "unchanged_from_round26": true,
+  "raw_catalogues": [
+    {
+      "path": "README.md",
+      "characters": 4411
+    },
+    {
+      "path": "CONTENTS.md",
+      "characters": 652637
+    },
+    {
+      "path": "history.md",
+      "characters": 7119
+    }
+  ],
+  "family": "007",
+  "directly_read": [
+    {
+      "path": "build/introduction.tex",
+      "blob_sha": "da38786f2b27248f49985c1e7f3d8a95fd152f81",
+      "characters": 14064
+    },
+    {
+      "path": "build/quantitative/02-finite-law.tex",
+      "blob_sha": "d85bcb7d6451c6220474513dedd156c24985a7c0",
+      "characters": 10952
+    },
+    {
+      "path": "build/quantitative/04-paths-trace.tex",
+      "blob_sha": "1ef7bf68dc0afb6c6d3c83bdaa77def99ef11c12",
+      "characters": 19651
+    },
+    {
+      "path": "build/quantitative/05-rank-witness.tex",
+      "blob_sha": "ffdc4eb513e44b77b6c08bb87dd2817fb62d9962",
+      "characters": 23250
+    },
+    {
+      "path": "build/quantitative/06-forest.tex",
+      "blob_sha": "2b9dc15f10ff514309ecbd328805d49ee8a98fdb",
+      "characters": 17498
+    }
+  ],
+  "admission": "Mechanism and exact centering identity only; the stated arithmetic graph and averaged origin do not supply the fixed-N inverse-phase moment.",
+  "full_main_theorem_independently_verified": false
+}

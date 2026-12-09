@@ -1,0 +1,368 @@
+{
+  "status": "PASS",
+  "scope": "Exact finite regression; not an asymptotic proof or Goldbach certificate.",
+  "report_sha256": "708a4c1597953cd78aa75f2858a7a549109bc412c75b7914f29e22c0c18e9e79",
+  "frozen_r26_sha256": "b34efaec94609b791da68cfae9b27c2de29afd549268a348e0a647a294b9df1a",
+  "finite_average_cases": [
+    {
+      "a0": 2,
+      "radii": [
+        1
+      ],
+      "hmax": 1,
+      "grid_points": 5,
+      "outputs": 12,
+      "exact_fubini": true,
+      "nonzero_cauchy_divisor": true,
+      "max_coverage": "1",
+      "coverage_bound": "8/5",
+      "zero_included": true
+    },
+    {
+      "a0": 2,
+      "radii": [
+        3
+      ],
+      "hmax": 1,
+      "grid_points": 13,
+      "outputs": 20,
+      "exact_fubini": true,
+      "nonzero_cauchy_divisor": true,
+      "max_coverage": "8/13",
+      "coverage_bound": "8/13",
+      "zero_included": true
+    },
+    {
+      "a0": 2,
+      "radii": [
+        1,
+        3
+      ],
+      "hmax": 1,
+      "grid_points": 65,
+      "outputs": 24,
+      "exact_fubini": true,
+      "nonzero_cauchy_divisor": true,
+      "max_coverage": "8/13",
+      "coverage_bound": "8/13",
+      "zero_included": true
+    },
+    {
+      "a0": 2,
+      "radii": [
+        2,
+        2
+      ],
+      "hmax": 1,
+      "grid_points": 81,
+      "outputs": 24,
+      "exact_fubini": true,
+      "nonzero_cauchy_divisor": true,
+      "max_coverage": "56/81",
+      "coverage_bound": "8/9",
+      "zero_included": true
+    },
+    {
+      "a0": 2,
+      "radii": [
+        1,
+        2,
+        3
+      ],
+      "hmax": 1,
+      "grid_points": 585,
+      "outputs": 32,
+      "exact_fubini": true,
+      "nonzero_cauchy_divisor": true,
+      "max_coverage": "22/39",
+      "coverage_bound": "8/13",
+      "zero_included": true
+    },
+    {
+      "a0": 2,
+      "radii": [
+        1
+      ],
+      "hmax": 3,
+      "grid_points": 5,
+      "outputs": 12,
+      "exact_fubini": true,
+      "nonzero_cauchy_divisor": true,
+      "max_coverage": "1",
+      "coverage_bound": "8/5",
+      "zero_included": true
+    },
+    {
+      "a0": 2,
+      "radii": [
+        3
+      ],
+      "hmax": 3,
+      "grid_points": 13,
+      "outputs": 20,
+      "exact_fubini": true,
+      "nonzero_cauchy_divisor": true,
+      "max_coverage": "8/13",
+      "coverage_bound": "8/13",
+      "zero_included": true
+    },
+    {
+      "a0": 2,
+      "radii": [
+        1,
+        3
+      ],
+      "hmax": 3,
+      "grid_points": 65,
+      "outputs": 24,
+      "exact_fubini": true,
+      "nonzero_cauchy_divisor": true,
+      "max_coverage": "8/13",
+      "coverage_bound": "8/13",
+      "zero_included": true
+    },
+    {
+      "a0": 2,
+      "radii": [
+        2,
+        2
+      ],
+      "hmax": 3,
+      "grid_points": 81,
+      "outputs": 24,
+      "exact_fubini": true,
+      "nonzero_cauchy_divisor": true,
+      "max_coverage": "56/81",
+      "coverage_bound": "8/9",
+      "zero_included": true
+    },
+    {
+      "a0": 2,
+      "radii": [
+        1,
+        2,
+        3
+      ],
+      "hmax": 3,
+      "grid_points": 585,
+      "outputs": 32,
+      "exact_fubini": true,
+      "nonzero_cauchy_divisor": true,
+      "max_coverage": "22/39",
+      "coverage_bound": "8/13",
+      "zero_included": true
+    },
+    {
+      "a0": 3,
+      "radii": [
+        1
+      ],
+      "hmax": 1,
+      "grid_points": 7,
+      "outputs": 18,
+      "exact_fubini": true,
+      "nonzero_cauchy_divisor": true,
+      "max_coverage": "1",
+      "coverage_bound": "12/7",
+      "zero_included": true
+    },
+    {
+      "a0": 3,
+      "radii": [
+        3
+      ],
+      "hmax": 1,
+      "grid_points": 19,
+      "outputs": 30,
+      "exact_fubini": true,
+      "nonzero_cauchy_divisor": true,
+      "max_coverage": "12/19",
+      "coverage_bound": "12/19",
+      "zero_included": true
+    },
+    {
+      "a0": 3,
+      "radii": [
+        1,
+        3
+      ],
+      "hmax": 1,
+      "grid_points": 133,
+      "outputs": 36,
+      "exact_fubini": true,
+      "nonzero_cauchy_divisor": true,
+      "max_coverage": "12/19",
+      "coverage_bound": "12/19",
+      "zero_included": true
+    },
+    {
+      "a0": 3,
+      "radii": [
+        2,
+        2
+      ],
+      "hmax": 1,
+      "grid_points": 169,
+      "outputs": 36,
+      "exact_fubini": true,
+      "nonzero_cauchy_divisor": true,
+      "max_coverage": "120/169",
+      "coverage_bound": "12/13",
+      "zero_included": true
+    },
+    {
+      "a0": 3,
+      "radii": [
+        1,
+        2,
+        3
+      ],
+      "hmax": 1,
+      "grid_points": 1729,
+      "outputs": 48,
+      "exact_fubini": true,
+      "nonzero_cauchy_divisor": true,
+      "max_coverage": "11/19",
+      "coverage_bound": "12/19",
+      "zero_included": true
+    },
+    {
+      "a0": 3,
+      "radii": [
+        1
+      ],
+      "hmax": 3,
+      "grid_points": 7,
+      "outputs": 18,
+      "exact_fubini": true,
+      "nonzero_cauchy_divisor": true,
+      "max_coverage": "1",
+      "coverage_bound": "12/7",
+      "zero_included": true
+    },
+    {
+      "a0": 3,
+      "radii": [
+        3
+      ],
+      "hmax": 3,
+      "grid_points": 19,
+      "outputs": 30,
+      "exact_fubini": true,
+      "nonzero_cauchy_divisor": true,
+      "max_coverage": "12/19",
+      "coverage_bound": "12/19",
+      "zero_included": true
+    },
+    {
+      "a0": 3,
+      "radii": [
+        1,
+        3
+      ],
+      "hmax": 3,
+      "grid_points": 133,
+      "outputs": 36,
+      "exact_fubini": true,
+      "nonzero_cauchy_divisor": true,
+      "max_coverage": "12/19",
+      "coverage_bound": "12/19",
+      "zero_included": true
+    },
+    {
+      "a0": 3,
+      "radii": [
+        2,
+        2
+      ],
+      "hmax": 3,
+      "grid_points": 169,
+      "outputs": 36,
+      "exact_fubini": true,
+      "nonzero_cauchy_divisor": true,
+      "max_coverage": "120/169",
+      "coverage_bound": "12/13",
+      "zero_included": true
+    },
+    {
+      "a0": 3,
+      "radii": [
+        1,
+        2,
+        3
+      ],
+      "hmax": 3,
+      "grid_points": 1729,
+      "outputs": 48,
+      "exact_fubini": true,
+      "nonzero_cauchy_divisor": true,
+      "max_coverage": "11/19",
+      "coverage_bound": "12/19",
+      "zero_included": true
+    }
+  ],
+  "exact_layer_substitutions": 64,
+  "exact_mellin_phase_unit_checks": 128,
+  "rational_exponents": {
+    "old_full_mother": "39/20",
+    "average_first": "7/4",
+    "average_second": "71/40",
+    "nonempty_band_row": "123/80",
+    "empty_row": "127/80",
+    "row_target": "8/5",
+    "mother_target": "19/10",
+    "soft_gap": "1/80",
+    "nonempty_gap": "1/16",
+    "rough_transition_limit": "1/256",
+    "mellin_transition_limit": "1/40",
+    "mellin_kappa_1_50": "127/80"
+  },
+  "adaptive_coefficient_stop": [
+    {
+      "R": 2,
+      "fixed": "1/2",
+      "adaptive": "1"
+    },
+    {
+      "R": 3,
+      "fixed": "1/3",
+      "adaptive": "1"
+    },
+    {
+      "R": 7,
+      "fixed": "1/7",
+      "adaptive": "1"
+    },
+    {
+      "R": 19,
+      "fixed": "1/19",
+      "adaptive": "1"
+    }
+  ],
+  "nonzero_h_coherence_stop": [
+    {
+      "n": 25,
+      "m": 7,
+      "j": 25,
+      "h_count": 4,
+      "sum_square": 16,
+      "diagonal_only": 4
+    },
+    {
+      "n": 275,
+      "m": 13,
+      "j": 275,
+      "h_count": 4,
+      "sum_square": 16,
+      "diagonal_only": 4
+    },
+    {
+      "n": 539,
+      "m": 17,
+      "j": 539,
+      "h_count": 4,
+      "sum_square": 16,
+      "diagonal_only": 4
+    }
+  ]
+}

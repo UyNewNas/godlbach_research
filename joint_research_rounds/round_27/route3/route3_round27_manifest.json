@@ -1,0 +1,41 @@
+{
+  "round": 27,
+  "route": "route3",
+  "date": "2026-12-08",
+  "timezone": "Asia/Shanghai",
+  "status": "local_results_complete; original_arithmetic_supply_open",
+  "files": {
+    "README.md": "159aa7964bce64b1c91769d21850c3010ee46bed2fc6d5ab48da71560b185cee",
+    "p7_round27.md": "e8c42ce88e911b8d5793fc4e42e487b23dc14ee95b2e86d5ee3d0101c532ffe4",
+    "p7_round27_certificate.json": "e5c81c66d6201739ee7c82ba688f68767a6f875ad3a8de0ba92d154ba1ecf515",
+    "p7_round27_certificate.py": "302560c0124ec271cdbf11196317143ab40e6d5a8011b5e05f9ebe2d65b34667",
+    "quaternion_round27.md": "2ee6da31a1ab460146a79869df91949a6753f70f9299e4f9b99e2f0fd6941b63",
+    "quaternion_round27_certificate.json": "ee497d50522dec45a8cf9040e3deab9adfa8f14223c467d345c516b9a6b5465d",
+    "quaternion_round27_certificate.py": "bb5c70c7af692ac56b4419c8d28c0ae66b44e485755993f3c087b03382c33e5d",
+    "review_ratios_round27.md": "bfd184467ecbc4aa4c0b70ffa82381029102ac8b6be4308c316fdf969f0a23ea",
+    "review_ratios_round27_certificate.json": "0ff285c426806cfcca1f248b0b3510882d7d4cf9a20bf8b517fa4da0be8c6578",
+    "review_ratios_round27_certificate.py": "39638ec2c008d99e502cefb8e4c1b17bbe9b2d3799394e31f120cec715254b67"
+  },
+  "certificates": {
+    "p7_round27": {
+      "status": "PASS",
+      "manuscript_sha256": "e8c42ce88e911b8d5793fc4e42e487b23dc14ee95b2e86d5ee3d0101c532ffe4"
+    },
+    "quaternion_round27": {
+      "status": "PASS",
+      "manuscript_sha256": "2ee6da31a1ab460146a79869df91949a6753f70f9299e4f9b99e2f0fd6941b63"
+    },
+    "review_ratios_round27": {
+      "status": "PASS",
+      "reviewed_manuscript_sha256": "b777895106e83dfc0180064a6d05c8d7af9e5fd132f1ce58ddbd036d0a522a97"
+    }
+  },
+  "R26_frozen_hashes_verified": {
+    "p7_round26.md": "f5939a9c332e351dc9fca7a2d990f0f43a8a6fd9e44948fd5a6409f3fa9424af",
+    "quaternion_round26.md": "fe342c1a28fba7542f3b05f410fe11f1d2034cc62ea1e5abc5071aabde8f69a4"
+  },
+  "goldbach_proved": false,
+  "lean_changed": false,
+  "remote_changed": false,
+  "root_review": "Both main reports independently read; local claims accepted; root-level final review records scope."
+}

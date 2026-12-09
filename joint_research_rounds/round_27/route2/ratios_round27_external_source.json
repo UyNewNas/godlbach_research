@@ -1,0 +1,12 @@
+{
+  "source": "OpenAI math 007, quantitative/04-paths-trace.tex",
+  "commit": "231fff3d84657fd4e36282e32c099d048bbe6b68",
+  "blob_sha": "1ef7bf68dc0afb6c6d3c83bdaa77def99ef11c12",
+  "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/preprints/Ordinary-two-point-correlations-of-multiplicative-functions-September-24-2026/build/quantitative/04-paths-trace.tex",
+  "read_labels": [
+    "q:word-product",
+    "q:mixed-difference",
+    "q:trace"
+  ],
+  "admission": "Exact centering identity only; deletion structure and long-origin trace theorem do not supply the original arithmetic regression influence."
+}

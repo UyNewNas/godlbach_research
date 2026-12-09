@@ -1,0 +1,364 @@
+{
+  "schema_version": 1,
+  "round": 27,
+  "date": "2026-12-08",
+  "timezone": "Asia/Shanghai",
+  "global_status": "NOT_PROVED",
+  "goldbach_proved": false,
+  "lean_kernel_run": false,
+  "prior_ledger": "prior_round26/ledger_round26.json",
+  "prior_round26_file_count": 169,
+  "prior_round26_byte_frozen": true,
+  "budget": {
+    "unit": "Q_N=S(N)*x/(2log x), x=2N/3",
+    "R25_source": "1_B25 E25",
+    "R25_local_price_upper_bound_decimal": "0.00000401",
+    "R25_price_fraction": "401/100000000",
+    "R25_charge_count": 1,
+    "superseded_provisional_price_decimal": "0.00002813",
+    "superseded_price_charged": false,
+    "round27_new_admitted_conductor_source_count": 0,
+    "remaining_inherited_local_target_decimal": "0.000191335",
+    "remaining_inherited_local_target_fraction": "38267/200000000",
+    "remaining_target_is_proved_bound": false,
+    "outside_box_paid": false,
+    "high_conductor_paid": false,
+    "full_source_paid": false,
+    "final_each_even_N_positivity_proved": false
+  },
+  "nodes": [
+    {
+      "id": "S27-COVER",
+      "route": "spectral",
+      "status": "LOCAL_PROOF",
+      "result": "Fixed coefficients and the actual Fourier distribution yield output coverage 1/R.",
+      "requires": [
+        "R23/R24 mother kernel",
+        "fixed-mode separation"
+      ],
+      "boundary": "No parameter-dependent arbitrary coefficient supremum.",
+      "reopen": ""
+    },
+    {
+      "id": "S27-MELLIN",
+      "route": "spectral",
+      "status": "LOCAL_PROOF",
+      "result": "Uniform Mellin envelope has integral O(sqrt(1+A)); averaged mother kernel cost is (1+R*lambda).",
+      "requires": [
+        "S27-COVER"
+      ],
+      "boundary": "Dyadic h blocks, original support, original content selector retained.",
+      "reopen": ""
+    },
+    {
+      "id": "S27-SOFT",
+      "route": "spectral",
+      "status": "LOCAL_GATE_PASSED_WITH_FROZEN_INTERFACE",
+      "result": "Four fixed soft windows: X^(127/80+epsilon); target8/5; margin1/80.",
+      "requires": [
+        "S27-MELLIN",
+        "R24 original F,Q,w row interface"
+      ],
+      "boundary": "Explicit same-source square-tail/tail-tail model only.",
+      "reopen": ""
+    },
+    {
+      "id": "S27-TRANSITION",
+      "route": "spectral",
+      "status": "LOCAL_PROOF",
+      "result": "Theta cost5/2+epsilon; theta=X^-kappa with fixed kappa<1/40; kappa1/50 preserves127/80.",
+      "requires": [
+        "S27-SOFT"
+      ],
+      "boundary": "Not the hard indicator or the integer-grid scale.",
+      "reopen": ""
+    },
+    {
+      "id": "S27-HARD",
+      "route": "spectral",
+      "status": "OPEN",
+      "result": "Actual hard-boundary difference not paid.",
+      "requires": [
+        "S27-TRANSITION"
+      ],
+      "boundary": "",
+      "reopen": "Actual thin-layer estimate or stronger fixed-mode shell saving."
+    },
+    {
+      "id": "S27-SOURCE",
+      "route": "spectral",
+      "status": "OPEN",
+      "result": "Full historical W, additional centering and tail-main interfaces not proved.",
+      "requires": [],
+      "boundary": "",
+      "reopen": "Exact original-weight source identity with all errors."
+    },
+    {
+      "id": "R27-DUAL",
+      "route": "ratios",
+      "status": "LOCAL_PROOF",
+      "result": "Parity degree law; |E chi_C chi_out F|<=|a|+sqrt(V I(F)); V~1/(4lambda).",
+      "requires": [
+        "R24 normalized positive base",
+        "R26 covariance reconstruction"
+      ],
+      "boundary": "True conditional regression F retains reflected prime, kappa, cuts and rough sign.",
+      "reopen": ""
+    },
+    {
+      "id": "R27-EXTENSION",
+      "route": "ratios",
+      "status": "LOCAL_PROOF",
+      "result": "I(F-G)<=16lambda*d+8sqrt(lambda*d); null-state extensions do not change o(lambda).",
+      "requires": [],
+      "boundary": "",
+      "reopen": ""
+    },
+    {
+      "id": "R27-KAPPA-DENOM",
+      "route": "ratios",
+      "status": "LOCAL_PROOF",
+      "result": "log(m) to log(N) costs O(1/log N) in the scalar and O(lambda/log^2 N) in influence.",
+      "requires": [],
+      "boundary": "No regularity or cancellation for the original joint cutoff is inferred.",
+      "reopen": ""
+    },
+    {
+      "id": "R27-INFLUENCE",
+      "route": "ratios",
+      "status": "OPEN",
+      "result": "Arithmetic I(F_N)=o(lambda_N) not proved.",
+      "requires": [
+        "R27-DUAL",
+        "R27-EXTENSION"
+      ],
+      "boundary": "",
+      "reopen": "Actual influence, compatible noise stability, high-order differences, or a sufficient diagonal parameter sequence."
+    },
+    {
+      "id": "R27-EXCHANGE",
+      "route": "ratios",
+      "status": "MECHANISM_STOP",
+      "result": "Single active-prime insertion/deletion preserving all other factors leaves the central window.",
+      "requires": [],
+      "boundary": "No claim against couplings that also alter rough factors and preserve reflected primality.",
+      "reopen": ""
+    },
+    {
+      "id": "R27-INFO",
+      "route": "ratios",
+      "status": "MECHANISM_COUNTERMODEL",
+      "result": "Sum of coordinate mutual informations may tend to0 while global parity remains fully correlated.",
+      "requires": [],
+      "boundary": "Abstract product-law countermodel, not an arithmetic counterexample.",
+      "reopen": ""
+    },
+    {
+      "id": "C27-CONVEX",
+      "route": "conductor",
+      "status": "LOCAL_PROOF_AND_LIMIT",
+      "result": "Convex gap family gate79/80+11/(80m); m<=11 does not pay positive original losses; m12 not excluded.",
+      "requires": [],
+      "boundary": "Complete non-sparse prime family; worst unit numerator may vary by modulus.",
+      "reopen": ""
+    },
+    {
+      "id": "C27-CENTER",
+      "route": "conductor",
+      "status": "LOCAL_PROOF",
+      "result": "Centered Gram even-moment bridge and all-order floor; k5 first not floor-excluded.",
+      "requires": [],
+      "boundary": "No upper bound is inferred from a necessary floor.",
+      "reopen": ""
+    },
+    {
+      "id": "C27-CENTER10",
+      "route": "conductor",
+      "status": "OPEN",
+      "result": "Required candidate sum tr((KK*-bI)^10)<=x^(Gamma+6u+5v+epsilon).",
+      "requires": [
+        "C27-CENTER"
+      ],
+      "boundary": "",
+      "reopen": "True original phase cycle estimate with specified source, deletions and actual numerators."
+    },
+    {
+      "id": "C27-NB",
+      "route": "conductor",
+      "status": "LOCAL_PROOF",
+      "result": "Deterministic weighted bipartite nonbacktracking singular-value bridge.",
+      "requires": [],
+      "boundary": "Actual arithmetic spectral radius estimate not proved.",
+      "reopen": ""
+    },
+    {
+      "id": "C27-GAUGE",
+      "route": "conductor",
+      "status": "MECHANISM_COUNTERMODEL",
+      "result": "Random row/column phases preserve singular values; three-wise independent entries can still have rank1.",
+      "requires": [],
+      "boundary": "",
+      "reopen": ""
+    },
+    {
+      "id": "C27-NB-SOURCE",
+      "route": "conductor",
+      "status": "SOURCE_MISMATCH",
+      "result": "OpenAI007 centered divisibility graph and long-origin average do not directly supply fixed-N inverse-phase matrix moments.",
+      "requires": [],
+      "boundary": "",
+      "reopen": ""
+    },
+    {
+      "id": "P27-LATTICE",
+      "route": "p5_p7",
+      "status": "LOCAL_PROOF",
+      "result": "Legal rational parameters equal gcd(A_i,B_j)^(-1) Z; gcd(A_i,B_j)|N.",
+      "requires": [],
+      "boundary": "",
+      "reopen": ""
+    },
+    {
+      "id": "P27-GATE",
+      "route": "p5_p7",
+      "status": "LOCAL_PROOF",
+      "result": "From coprime P,Q an integer step produces Nu,Nv; the other2x2 rectangle has exact1/N parameter grid.",
+      "requires": [
+        "P27-LATTICE"
+      ],
+      "boundary": "Middle coordinates may be negative/composite; u,v are the actual exit-dependent integers.",
+      "reopen": ""
+    },
+    {
+      "id": "P27-RETURN",
+      "route": "p5_p7",
+      "status": "EXACT_FINITE_COUNTEREXAMPLE",
+      "result": "A three-step central prime-coordinate return at N=3584476860370 refutes the broad rational no-return generalization.",
+      "requires": [
+        "P27-GATE"
+      ],
+      "boundary": "Does not satisfy original P5/P7 role exponent windows.",
+      "reopen": ""
+    },
+    {
+      "id": "P27-SHORT",
+      "route": "p5_p7",
+      "status": "MECHANISM_STOP",
+      "result": "At most two rational integer-preserving steps cannot give a different return under original coprime cross-dominance assumptions.",
+      "requires": [],
+      "boundary": "",
+      "reopen": ""
+    },
+    {
+      "id": "P27-RECTANGLE",
+      "route": "p5_p7",
+      "status": "MECHANISM_STOP",
+      "result": "With fixed large P7 b1 and (cd,N)=1, the other two-column rectangle cannot return to a different original prime-role point.",
+      "requires": [],
+      "boundary": "",
+      "reopen": ""
+    },
+    {
+      "id": "P27-WINDOW",
+      "route": "p5_p7",
+      "status": "OPEN",
+      "result": "Original exponent windows, deletion layers and positive joint weighted supply not obtained.",
+      "requires": [],
+      "boundary": "",
+      "reopen": "Actual rational return family with original role constraints and same-N positive measure."
+    },
+    {
+      "id": "Q27-CONDITION",
+      "route": "quaternion",
+      "status": "LOCAL_PROOF_AND_CONSTRUCTION",
+      "result": "Known-factor conditional average: E[nJ_n|L/D]=mu(gcd(n,D))*m*J_m; exact variance removes all d sharing D.",
+      "requires": [],
+      "boundary": "Known factors must divide the actual terminal n; unknown rough factors remain.",
+      "reopen": ""
+    },
+    {
+      "id": "Q27-CUBATURE",
+      "route": "quaternion",
+      "status": "LOCAL_PROOF_AND_CONSTRUCTION",
+      "result": "Given k certified odd primes, positive CRT cubature with H<=1+k+C(k,2) integrates all original P/S2 probes exactly.",
+      "requires": [],
+      "boundary": "Known finite factor coverage and actual role support required; no cost or positivity claim.",
+      "reopen": ""
+    },
+    {
+      "id": "Q27-RANK",
+      "route": "quaternion",
+      "status": "MECHANISM_LIMIT",
+      "result": "In the two-sign node class, positive degree2 rules need H>=k+1.",
+      "requires": [],
+      "boundary": "Does not automatically apply to nodes with Jacobi zero unless diagonal moments also match.",
+      "reopen": ""
+    },
+    {
+      "id": "Q27-SUPPLY",
+      "route": "quaternion",
+      "status": "OPEN",
+      "result": "Original same-N role weights and positive joint P/S2 supply not obtained.",
+      "requires": [],
+      "boundary": "",
+      "reopen": "Independently available terminal factor coverage or original-correlation error/positivity bound."
+    },
+    {
+      "id": "G27-FINAL",
+      "route": "global",
+      "status": "NOT_PROVED",
+      "result": "No unconditional proof of all even N; no effective all-large-N positivity plus matching finite remainder certificate.",
+      "requires": [
+        "S27-HARD",
+        "S27-SOURCE",
+        "R27-INFLUENCE",
+        "C27-CENTER10",
+        "P27-WINDOW",
+        "Q27-SUPPLY"
+      ],
+      "boundary": "Requires entries identify active open interfaces; they are not a proved equivalence or a requirement that every exploratory route succeed.",
+      "reopen": ""
+    }
+  ],
+  "reviewed_manuscript_sha256": {
+    "conductor_round27.md": "2b62483ad2666b9139ebd542980f4112bca2dab7c330b37ec317c5110abe13c3",
+    "route1/spectral_round27.md": "708a4c1597953cd78aa75f2858a7a549109bc412c75b7914f29e22c0c18e9e79",
+    "route2/ratios_round27.md": "b777895106e83dfc0180064a6d05c8d7af9e5fd132f1ce58ddbd036d0a522a97",
+    "route3/p7_round27.md": "e8c42ce88e911b8d5793fc4e42e487b23dc14ee95b2e86d5ee3d0101c532ffe4",
+    "route3/quaternion_round27.md": "2ee6da31a1ab460146a79869df91949a6753f70f9299e4f9b99e2f0fd6941b63"
+  },
+  "review": {
+    "root": "all five main reports; local derivations and scope",
+    "spectral": "independent ratios review including Mellin strengthening",
+    "ratios": "independent chen review and direct-generator Poisson certificate",
+    "conductor": "independent spectral review; cardinality quantifiers corrected",
+    "p5_p7": "independent root review; original-window failure retained",
+    "quaternion": "independent root review; known-input and degree2 boundaries retained"
+  },
+  "verification_record": "verification_round27.json",
+  "source_admission_record": "source_cards_round27.md",
+  "external_refresh": {
+    "OpenAI_head": "231fff3d84657fd4e36282e32c099d048bbe6b68",
+    "unchanged_from_round26": true,
+    "full_main_theorem_independently_verified": false,
+    "Goldbach_spectral_bridge_some_s_proved_in_checked_record": false
+  },
+  "finite_examples": {
+    "rational_return_N": 3584476860370,
+    "return_in_original_P5_P7_windows": false,
+    "cubature_primes": [
+      3,
+      5,
+      7,
+      11,
+      13,
+      17
+    ],
+    "cubature_nodes": 22,
+    "exact_P_S2_probes": 21,
+    "degree3_probe_n": 105,
+    "degree3_output": 63,
+    "degree3_true_mu": -1
+  },
+  "stopping_policy": "Stop a precise mechanism when a proved obstruction, hypothesis mismatch, source substitution, unbounded cost or equivalent unknown input appears; reopen only with a concrete bridge or estimate. No global impossibility claim."
+}
