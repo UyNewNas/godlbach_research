@@ -1,0 +1,117 @@
+{
+  "status": "PASS",
+  "scope": "finite arithmetic diagnostics plus exact frozen-window exponent arithmetic",
+  "manuscript_sha256": "75ef253da892fa669568e0b42ecec4bb77c508b0dbe43b4cbbb383c7be99b010",
+  "examples": {
+    "prior_R27": {
+      "N": 3584476860370,
+      "delta": -24,
+      "q": 48,
+      "e": 24,
+      "s": -24,
+      "u": 1,
+      "v": -2,
+      "M": 1,
+      "legal": true,
+      "t": "213789",
+      "h": "-195717",
+      "r": "-12/1792238430185",
+      "original_window_example": false,
+      "g": 3584476860370,
+      "fixed_a_k": "3"
+    },
+    "primitive_prime_endpoints_M6": {
+      "N": 4728,
+      "delta": 12,
+      "q": 2,
+      "e": 2,
+      "s": 2,
+      "u": -1,
+      "v": 1,
+      "M": 6,
+      "legal": true,
+      "t": "-9",
+      "h": "5",
+      "r": "1/394",
+      "original_window_example": false,
+      "g": 788
+    },
+    "middle_congruences_but_divisor_fails": {
+      "N": 4572,
+      "delta": -130,
+      "q": 0,
+      "e": 2,
+      "s": -2,
+      "u": 1,
+      "v": 0,
+      "M": 65,
+      "legal": false,
+      "t": "29/65",
+      "h": "-19/65",
+      "r": "-65/2286",
+      "original_window_example": false
+    }
+  },
+  "nonprimitive_hypothesis_counterexample": {
+    "N": 6,
+    "M": 2,
+    "t": "-1/2",
+    "h": "1/2",
+    "primitive_assumption": false
+  },
+  "windows": {
+    "P7": {
+      "surviving_types": [
+        "11;23",
+        "13;21",
+        "11;33",
+        "12;31",
+        "13;31",
+        "21;13",
+        "23;11",
+        "23;31",
+        "31;13",
+        "32;11",
+        "33;11",
+        "33;21"
+      ],
+      "fixed_outer_divisor_product_exponents": {
+        "12;31": "6787/200000",
+        "23;31": "3083/20000",
+        "32;11": "9987/200000",
+        "33;21": "4843/20000"
+      },
+      "new_whole_type_exclusions": 0
+    },
+    "P5": {
+      "surviving_types": [
+        "11;23",
+        "13;21",
+        "11;32",
+        "11;33",
+        "12;31",
+        "12;33",
+        "13;31",
+        "13;32",
+        "21;13",
+        "23;11",
+        "21;33",
+        "31;13",
+        "32;13",
+        "33;11",
+        "33;12",
+        "31;23"
+      ],
+      "fixed_outer_divisor_product_exponents": {
+        "11;32": "201/1250",
+        "12;31": "17/20000",
+        "21;33": "509/4000",
+        "31;23": "5097/20000"
+      },
+      "new_whole_type_exclusions": 0
+    }
+  },
+  "original_window_prime_family_proved": false,
+  "new_budget_charge": false,
+  "goldbach_proved": false
+}

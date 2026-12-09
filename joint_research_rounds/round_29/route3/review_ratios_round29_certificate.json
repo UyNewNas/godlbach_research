@@ -1,0 +1,90 @@
+{
+  "status": "PASS",
+  "scope": "local exact-valuation and probability-edge identities; no asymptotic arithmetic certification",
+  "reviewed_manuscript_sha256": "e0f8c8a31f92186f4328942b7a4d1536f360e6918d89dcc06cfa7783328b44da",
+  "review_sha256": "d086faa075846d9878acd16b0fa8ed5e6221309fa856f8df28fb591fef0cb78a",
+  "local_euler_tests": [
+    {
+      "p": 3,
+      "N_mod_p": 0,
+      "s": "1/2",
+      "local_factor_with_geometric_tail": "1"
+    },
+    {
+      "p": 3,
+      "N_mod_p": 0,
+      "s": "3/2",
+      "local_factor_with_geometric_tail": "1"
+    },
+    {
+      "p": 3,
+      "N_mod_p": 1,
+      "s": "1/2",
+      "local_factor_with_geometric_tail": "10/9"
+    },
+    {
+      "p": 3,
+      "N_mod_p": 1,
+      "s": "3/2",
+      "local_factor_with_geometric_tail": "4/3"
+    },
+    {
+      "p": 5,
+      "N_mod_p": 0,
+      "s": "1/2",
+      "local_factor_with_geometric_tail": "1"
+    },
+    {
+      "p": 5,
+      "N_mod_p": 0,
+      "s": "3/2",
+      "local_factor_with_geometric_tail": "1"
+    },
+    {
+      "p": 5,
+      "N_mod_p": 1,
+      "s": "1/2",
+      "local_factor_with_geometric_tail": "27/25"
+    },
+    {
+      "p": 5,
+      "N_mod_p": 1,
+      "s": "3/2",
+      "local_factor_with_geometric_tail": "31/25"
+    },
+    {
+      "p": 7,
+      "N_mod_p": 0,
+      "s": "1/2",
+      "local_factor_with_geometric_tail": "1"
+    },
+    {
+      "p": 7,
+      "N_mod_p": 0,
+      "s": "3/2",
+      "local_factor_with_geometric_tail": "1"
+    },
+    {
+      "p": 7,
+      "N_mod_p": 1,
+      "s": "1/2",
+      "local_factor_with_geometric_tail": "52/49"
+    },
+    {
+      "p": 7,
+      "N_mod_p": 1,
+      "s": "3/2",
+      "local_factor_with_geometric_tail": "58/49"
+    }
+  ],
+  "probability_edges": 12,
+  "state_TV": "1/770",
+  "lambda": "167/385",
+  "real_edge_mass": "6319708185096/17188203867835",
+  "product_edge_mass": "54116/148225",
+  "edge_L1": "151060013844/54689739579475",
+  "real_active_mean": "337/770",
+  "parity_transport_pairs": 16,
+  "original_signed_energy_proved_small": false,
+  "goldbach_proved": false
+}

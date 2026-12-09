@@ -1,0 +1,23 @@
+{
+  "status": "PASS",
+  "field": 101,
+  "positive_labels": [
+    5,
+    7
+  ],
+  "negative_labels": [
+    23,
+    31
+  ],
+  "positive_inverses": [
+    81,
+    29
+  ],
+  "negative_inverses": [
+    22,
+    88
+  ],
+  "residue": 9,
+  "equal_label_multisets": false,
+  "scope": "Repeated-pole algebra diagnostic only; not a counterexample to the non-solvable main theorem or to Goldbach."
+}

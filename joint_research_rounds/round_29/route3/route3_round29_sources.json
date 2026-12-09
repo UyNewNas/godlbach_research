@@ -1,0 +1,105 @@
+{
+  "round": 29,
+  "route": "P5/P7 and quaternion; independent Ratios review",
+  "date": "2026-12-08",
+  "timezone": "Asia/Shanghai",
+  "frozen_inputs": [
+    {
+      "path": "round28/route3/p7_round28.md",
+      "sha256": "638c965686ccbd9a447fd12605a4715ec9c97ca79afbcbf96d0616a2e5bf258b"
+    },
+    {
+      "path": "round28/route3/quaternion_round28.md",
+      "sha256": "aa8c198ab5ab4304f4000b004e4ff164473c93dd86bb75d30a5ce70b6924689d"
+    },
+    {
+      "path": "round28/route3/quaternion_round28_certificate.json",
+      "sha256": "61d1c51823bd381def4e78f9826e78bb2e1b5926e5f72a6114c04be34fb6710f"
+    },
+    {
+      "path": "inputs/library/DETERMINANT_CONNECTED_ERROR.md",
+      "sha256": "f0b388ca05acc8fc1f26b233b4d676a629bee80803d6b05250629a97841b4d58"
+    },
+    {
+      "path": "round29/route2/ratios_round29.md",
+      "sha256": "e0f8c8a31f92186f4328942b7a4d1536f360e6918d89dcc06cfa7783328b44da"
+    },
+    {
+      "path": "round27/dependencies/ratios_round23.md",
+      "sha256": "45fd42db1e1f5a6bcea6398a52b512c96753640560d4832efc5c0087febe81ba"
+    }
+  ],
+  "source_snapshots": [
+    {
+      "path": "round29/route3/source_snapshots/DETERMINANT_CONNECTED_ERROR.md",
+      "sha256": "f0b388ca05acc8fc1f26b233b4d676a629bee80803d6b05250629a97841b4d58"
+    },
+    {
+      "path": "round29/route3/source_snapshots/quaternion_round28.md",
+      "sha256": "aa8c198ab5ab4304f4000b004e4ff164473c93dd86bb75d30a5ce70b6924689d"
+    },
+    {
+      "path": "round29/route3/source_snapshots/quaternion_round28_certificate.json",
+      "sha256": "61d1c51823bd381def4e78f9826e78bb2e1b5926e5f72a6114c04be34fb6710f"
+    }
+  ],
+  "snapshot_admission": {
+    "DETERMINANT_CONNECTED_ERROR.md": "Only actual line/role definitions, shallow-sieve denominator, and final uniform one-sided marginal upper bound. No old numerical sufficiency threshold recertified.",
+    "Y": "The current source keeps Y=exp(sqrt(log x)); log(Y)/log(x)->0. The old alternate Y=log(x)/loglog(x) is recorded but not substituted.",
+    "grouping": "Fixed xi < min(delta,1/9), prescribed allowed residue classes; no arbitrary near-singleton grouping."
+  },
+  "primary_sources": [
+    {
+      "authors": "Dimitris Bertsimas, Ioana Popescu",
+      "title": "Optimal Inequalities in Probability Theory: A Convex Optimization Approach",
+      "doi": "10.1137/S1052623401399903",
+      "url": "https://web.mit.edu/~dbertsim/www/papers/ioana/Optimal-inequalities-in-probability-theory-A-convex-optimization-approach-SIAM15.pdf",
+      "read": "Author-hosted published PDF, Section 2, equations (2.1)-(2.2), Theorems 2.1-2.2.",
+      "tool_refs": [
+        "turn111858542view1",
+        "turn916502035view0",
+        "turn916502035view2"
+      ],
+      "interface": "Moment data must be the actual arithmetic D. Finite LP duality proved by explicit primal/dual conversion; no unverified infinite-dimensional interior assumption imported."
+    },
+    {
+      "authors": "G. L. Nemhauser, L. E. Trotter Jr.",
+      "title": "Vertex packings: Structural properties and algorithms",
+      "doi": "10.1007/BF01580444",
+      "url": "https://link.springer.com/article/10.1007/BF01580444",
+      "read": "Publisher primary abstract and metadata only. PDF request redirected to subscription preview; full text not claimed read.",
+      "tool_refs": [
+        "turn111858542view0"
+      ],
+      "interface": "Half-integrality directly proved in R29; stronger integer persistency theorems not used."
+    },
+    {
+      "author": "Kevin Henriot",
+      "title": "Nair–Tenenbaum uniform with respect to the discriminant—ERRATUM",
+      "doi": "10.1017/S0305004114000280",
+      "url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/B0BD208D979495FE06B8192209E710EA/S0305004114000280a.pdf/nairtenenbaum_uniform_with_respect_to_the_discriminanterratum.pdf",
+      "read": "All three pages, corrected cross-coordinate conditions and New Theorem 5, for independent Ratios audit.",
+      "tool_refs": [
+        "turn847487507view0"
+      ]
+    },
+    {
+      "author": "Kevin Henriot",
+      "title": "Nair–Tenenbaum bounds uniform with respect to the discriminant",
+      "url": "https://arxiv.org/pdf/1102.1643",
+      "version": "arXiv:1102.1643v1, 8 February 2011",
+      "read": "Original function-class definition; always paired with formal 2014 erratum.",
+      "tool_refs": [
+        "turn847487507view1"
+      ]
+    }
+  ],
+  "negative_queries": [
+    "\"Vertex packings: Structural properties and algorithms\" erratum correction",
+    "\"Optimal inequalities in probability theory\" \"erratum\""
+  ],
+  "negative_result": "No relevant additional formal correction returned for these two interfaces; this is a search result, not certification of the full papers.",
+  "new_arithmetic_ledger_charge": false,
+  "original_prime_window_family_proved": false,
+  "goldbach_proved": false
+}

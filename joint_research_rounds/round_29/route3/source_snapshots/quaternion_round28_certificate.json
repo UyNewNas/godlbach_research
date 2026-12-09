@@ -1,0 +1,62 @@
+{
+  "status": "PASS",
+  "scope": "true finite integer-line P/S2 weights; algebra only, not an asymptotic inner-cover certificate",
+  "manuscript_sha256": "aa8c198ab5ab4304f4000b004e4ff164473c93dd86bb75d30a5ce70b6924689d",
+  "N": 100308,
+  "d": 29,
+  "e": 31,
+  "support": [
+    {
+      "k": 1399,
+      "n": 1927,
+      "factors": [
+        41,
+        47
+      ],
+      "weight": 1,
+      "source_endpoint": 40571,
+      "target_endpoint": 59737
+    },
+    {
+      "k": 1523,
+      "n": 1811,
+      "factors": [
+        1811
+      ],
+      "weight": 1,
+      "source_endpoint": 44167,
+      "target_endpoint": 56141
+    },
+    {
+      "k": 1709,
+      "n": 1637,
+      "factors": [
+        1637
+      ],
+      "weight": 1,
+      "source_endpoint": 49561,
+      "target_endpoint": 50747
+    }
+  ],
+  "roughness_comparison": "log(x) upper < log(29) lower squared, rational atanh series",
+  "factor_cover": [
+    41,
+    47,
+    1637,
+    1811
+  ],
+  "original_mass": 3,
+  "vertex_masses": {
+    "41": 1,
+    "47": 1,
+    "1637": 1,
+    "1811": 1
+  },
+  "fair_cube_min": -5375,
+  "fair_cube_max": 5375,
+  "moment_reconstruction": "3",
+  "variance_from_exact_local_moments": "9488404",
+  "original_p41_component_localizing_diagonal": "-1516",
+  "new_uniform_arithmetic_lower_bound": false,
+  "goldbach_proved": false
+}

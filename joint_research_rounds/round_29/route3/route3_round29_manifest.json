@@ -1,0 +1,65 @@
+{
+  "round": 29,
+  "route": "route3",
+  "status": "PASS for stated local results; original arithmetic goals OPEN",
+  "date": "2026-12-08",
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "3520e474899471dc8f36c6fedf8c3d753ad7be62cd7277257ce01e7fe3d55b15"
+    },
+    {
+      "path": "p7_round29.md",
+      "sha256": "75ef253da892fa669568e0b42ecec4bb77c508b0dbe43b4cbbb383c7be99b010"
+    },
+    {
+      "path": "p7_round29_certificate.json",
+      "sha256": "e8c93987cacb8e89a1f178e2ab956e5370c66c62d5b3c4e4334dcfcda8610d69"
+    },
+    {
+      "path": "p7_round29_certificate.py",
+      "sha256": "8602379cf26c40d57b13ef37e48397cc47104b83af346f48e8a09bcf4323ec95"
+    },
+    {
+      "path": "quaternion_round29.md",
+      "sha256": "bede8bf856d0b937cb35b429b5608e1f133cefbfd5d9471cbf3baf8f1a6ee79d"
+    },
+    {
+      "path": "quaternion_round29_certificate.json",
+      "sha256": "d484062c27433d5898103ebad47b7d2aa8c8ae496bd86b50f1777ad060ad2da9"
+    },
+    {
+      "path": "quaternion_round29_certificate.py",
+      "sha256": "be602b3efe03da603d9cb1f76a4200ed14666e806a5896b65a4d66b6f8926845"
+    },
+    {
+      "path": "review_ratios_round29.md",
+      "sha256": "d086faa075846d9878acd16b0fa8ed5e6221309fa856f8df28fb591fef0cb78a"
+    },
+    {
+      "path": "review_ratios_round29_certificate.json",
+      "sha256": "45c2af36fb3e3cbd9ce6c6ab16ba1a71eac21cc2b1e0e02d670866a9cdc9883a"
+    },
+    {
+      "path": "review_ratios_round29_certificate.py",
+      "sha256": "5fc850f203969d797eead0232b18e3f2359778ffb3cadd68979465e4ade6b0df"
+    },
+    {
+      "path": "route3_round29_sources.json",
+      "sha256": "a56a73d45ec3f131ae042b378c6a485bf3ccacf8d13779436e4f8704762692a1"
+    },
+    {
+      "path": "source_snapshots/DETERMINANT_CONNECTED_ERROR.md",
+      "sha256": "f0b388ca05acc8fc1f26b233b4d676a629bee80803d6b05250629a97841b4d58"
+    },
+    {
+      "path": "source_snapshots/quaternion_round28.md",
+      "sha256": "aa8c198ab5ab4304f4000b004e4ff164473c93dd86bb75d30a5ce70b6924689d"
+    },
+    {
+      "path": "source_snapshots/quaternion_round28_certificate.json",
+      "sha256": "61d1c51823bd381def4e78f9826e78bb2e1b5926e5f72a6114c04be34fb6710f"
+    }
+  ],
+  "goldbach_proved": false
+}

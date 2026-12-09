@@ -1,0 +1,112 @@
+{
+  "round": 29,
+  "route": "Ratios",
+  "date": "2026-12-08",
+  "timezone": "Asia/Shanghai",
+  "frozen_inputs": [
+    {
+      "path": "round27/dependencies/ratios_round23.md",
+      "sha256": "45fd42db1e1f5a6bcea6398a52b512c96753640560d4832efc5c0087febe81ba"
+    },
+    {
+      "path": "inputs/round24_bundle/research_round24/ratios_round24.md",
+      "sha256": "f21ce91e71b0a71fc69ea46f8cd91bf49740013852a5ca58c88c6fa97d0288a2"
+    },
+    {
+      "path": "round27/route2/ratios_round27.md",
+      "sha256": "b777895106e83dfc0180064a6d05c8d7af9e5fd132f1ce58ddbd036d0a522a97"
+    },
+    {
+      "path": "round28/route2/ratios_round28.md",
+      "sha256": "25d4105d31cd2540d81228ea014fe92f749e4bee603281978245615d74906536"
+    },
+    {
+      "path": "round29/route2/ratios_round29.md",
+      "sha256": "e0f8c8a31f92186f4328942b7a4d1536f360e6918d89dcc06cfa7783328b44da"
+    }
+  ],
+  "primary_read": [
+    {
+      "id": "S1",
+      "author": "Kevin Henriot",
+      "title": "Nair–Tenenbaum bounds uniform with respect to the discriminant",
+      "url": "https://arxiv.org/pdf/1102.1643",
+      "version": "arXiv:1102.1643v1, 8 February 2011; formal paper 2012",
+      "read": "Section 1, M_k(A,B,epsilon) definition; mathematical use always paired with the 2014 erratum",
+      "refs": [
+        "turn456271047view0",
+        "turn732666140academia5"
+      ]
+    },
+    {
+      "id": "S2",
+      "author": "Kevin Henriot",
+      "title": "Nair–Tenenbaum uniform with respect to the discriminant—ERRATUM",
+      "url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/B0BD208D979495FE06B8192209E710EA/S0305004114000280a.pdf/nairtenenbaum_uniform_with_respect_to_the_discriminanterratum.pdf",
+      "doi": "10.1017/S0305004114000280",
+      "version": "Formal erratum, 7 July 2014, pages 375–377",
+      "read": "All three pages; corrected cross-coordinate conditions (0.1)-(0.2), submultiplicativity issue, New Theorem 5 and parameter uniformity. New Theorem 6 is not used.",
+      "refs": [
+        "turn732666140view0",
+        "turn438351648search8"
+      ],
+      "admission": "Only a nonnegative uniform upper bound; the localized Euler ratios and energy consequences are proved in the R29 manuscript."
+    },
+    {
+      "id": "S3",
+      "authors": [
+        "Nathael Gozlan",
+        "Cyril Roberto",
+        "Paul-Marie Samson",
+        "Prasad Tetali"
+      ],
+      "title": "Kantorovich duality for general transport costs and applications",
+      "url": "https://perso.pages.math.cnrs.fr/users/cyril.roberto/Articles/Gozlan-Roberto-Samson-Tetali-JFA-17.pdf",
+      "doi": "10.1016/j.jfa.2017.08.015",
+      "version": "Journal of Functional Analysis 273 (2017), 3327–3405",
+      "read": "Section 2.2; Section 2.4.2 equations (2.9)-(2.10), Theorem 2.11; Section 3, Theorem 3.1 (martingale/convex-order equivalence).",
+      "refs": [
+        "turn456271047view2",
+        "turn282706650view0",
+        "turn282706650view1"
+      ],
+      "admission": "Finite bounded observed laws meet topological/moment assumptions. Actual conditional convex order is not supplied; general transport/entropy conclusions are not imported as arithmetic independence."
+    }
+  ],
+  "version_check_only": [
+    {
+      "title": "Calculation of the Wasserstein Distance Between Probability Distributions on the Line",
+      "author": "S. S. Vallender / Vallander",
+      "url": "https://www.mathnet.ru/php/archive.phtml?jrnid=tvp&option_lang=eng&paperid=4387&wshow=paper",
+      "doi": "10.1137/1118101",
+      "version": "Russian 1973, English 1974",
+      "status": "Official record read. PDF attempts redirected to metadata/access page. Not recorded as full-text reading.",
+      "refs": [
+        "turn456271047view1",
+        "turn282706650view3"
+      ]
+    },
+    {
+      "title": "Addendum / Letter to the editors",
+      "author": "S. S. Vallender / Vallander",
+      "url": "https://epubs.siam.org/doi/10.1137/1126051",
+      "alternate": "https://www.mathnet.ru/php/archive.phtml?jrnid=tvp&option_lang=eng&paperid=2546&wshow=paper",
+      "doi": "10.1137/1126051",
+      "version": "Russian 1981; English January 1982, page 435",
+      "status": "Addendum discovered by reverse search; official metadata read, full text not accessible. Its content is not inferred. R29 gives self-contained finite transport proofs.",
+      "refs": [
+        "turn282706650view2",
+        "turn185899868search1"
+      ]
+    }
+  ],
+  "negative_and_correction_queries": [
+    "\"Kantorovich duality for general transport costs and applications\" correction erratum",
+    "\"Henriot\" \"Nair\" \"erratum\" \"2014\" further correction",
+    "\"Vallender\" Wasserstein correction erratum quantile",
+    "\"Валландер\" \"Дополнение\" \"Вассерштейну\"",
+    "\"1126051\" Vallender addendum 435"
+  ],
+  "correction_result": "Henriot formal erratum actually read and used. Vallender addendum found; no guess about its inaccessible text. No specific additional GRST correction returned; this is not a correctness certification.",
+  "scope": "No original signed fiber energy o(lambda), no arithmetic parity independence, no strong Goldbach proof."
+}

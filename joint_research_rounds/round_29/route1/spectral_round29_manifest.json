@@ -1,0 +1,86 @@
+{
+  "route": "R29 spectral",
+  "date": "2026-12-08",
+  "main_sha256": "70f967acaa74941559dbb1f703ecb8b7fa3a27a20995c46898589cbe952364b6",
+  "status": "Declared-source centering and original-envelope row replacement proved; full SOURCE and Goldbach remain open.",
+  "files": [
+    {
+      "path": "review_conductor_round29.md",
+      "sha256": "a256f236ac240f62ef375d57614b8bc6215c6271f449f15adfdfbe22f226dbba",
+      "bytes": 6738
+    },
+    {
+      "path": "source_snapshots/github_round_15.md",
+      "sha256": "35046b802d56042b42974f693b3e7b5fba44a405ab6b9890e76f79c731d2d3c6",
+      "bytes": 1550
+    },
+    {
+      "path": "source_snapshots/github_round_16.md",
+      "sha256": "4251b744252a143bfb7138fc0ac2c961150ad571a4b58cc378b8166e631cda6c",
+      "bytes": 1558
+    },
+    {
+      "path": "source_snapshots/github_round_27.md",
+      "sha256": "459e6edc9c37ca7bad8a916486efc34c108b3958c6cc61de7cd2a480fc315296",
+      "bytes": 1500
+    },
+    {
+      "path": "source_snapshots/github_round_28.md",
+      "sha256": "a595d052eb9e0e7f44e34b8b9b4bfc9169a019367cf66e2732886ba5c0c9f936",
+      "bytes": 1487
+    },
+    {
+      "path": "source_snapshots/github_round_29.md",
+      "sha256": "b4f100bc4f54b2b6c830c4c7105026b4599adfad43ecf76997df29e635b515ec",
+      "bytes": 1545
+    },
+    {
+      "path": "source_snapshots/github_round_30.md",
+      "sha256": "efedbf94afe0feeda17ba4006d1afef650c32135afc3fb43fdb47c48d6789c54",
+      "bytes": 1520
+    },
+    {
+      "path": "spectral_round29.md",
+      "sha256": "70f967acaa74941559dbb1f703ecb8b7fa3a27a20995c46898589cbe952364b6",
+      "bytes": 22796
+    },
+    {
+      "path": "spectral_round29_certificate.json",
+      "sha256": "497d59072e3a5272b97634b33dad9d9e0dbb71278dc1be41ba12a6a6cfda35ec",
+      "bytes": 3001
+    },
+    {
+      "path": "spectral_round29_certificate.py",
+      "sha256": "9bcab95e11d26ce7912d83ab0d6d6475f301293eafe41ad9726f0e107b0db0cd",
+      "bytes": 10229
+    },
+    {
+      "path": "spectral_round29_sources.json",
+      "sha256": "950e8c9252d1b3a790bdebdbf9110b9b050f1c87cce84a7879ebc0068ba42563",
+      "bytes": 10295
+    }
+  ],
+  "external_review_bindings": [
+    {
+      "path": "../route2/review_spectral_round29.md",
+      "sha256": "f32c2e22af93fff43e1f238d11f9f288d7927685c43ffd9b0f344aac765ed264",
+      "bytes": 9925
+    },
+    {
+      "path": "../route2/review_spectral_round29_certificate.py",
+      "sha256": "673b1d59f41e26c432a8800b8d5d3139288e955ef283d92f633b5773779ac242",
+      "bytes": 12919
+    },
+    {
+      "path": "../route2/review_spectral_round29_certificate.json",
+      "sha256": "081255e7511a538a30cc5887ef54d1eb69b1a43892dc01434e3cf971d2c73a32",
+      "bytes": 2928
+    },
+    {
+      "path": "../conductor_round29.md",
+      "sha256": "bd89fa933f38efcb6b790de200a9110c32f2edf57cf3d0ef80b13a64b1435aa8",
+      "bytes": 13135
+    }
+  ],
+  "manifest_scope": "The manifest excludes itself; frozen R28 dependencies are hash-listed in sources.json and remain unchanged."
+}

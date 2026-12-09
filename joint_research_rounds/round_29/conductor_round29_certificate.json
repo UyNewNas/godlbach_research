@@ -1,0 +1,121 @@
+{
+  "status": "PASS",
+  "claim_boundary": "finite diagnostics only; nonzero-rational phase sum and Goldbach remain unproved",
+  "source_sha256": "bd89fa933f38efcb6b790de200a9110c32f2edf57cf3d0ef80b13a64b1435aa8",
+  "patterns": [
+    {
+      "k": 1,
+      "equality_patterns_each_side": 2,
+      "valid_row_patterns": 1,
+      "balanced_patterns": 1,
+      "leading_tree_patterns": 1,
+      "unbalanced_patterns": 1,
+      "balanced_patterns_by_r_c": {
+        "2,1": 1
+      },
+      "cycle_dimension_inequalities": "PASS",
+      "Catalan_leading_coefficient": "PASS"
+    },
+    {
+      "k": 2,
+      "equality_patterns_each_side": 15,
+      "valid_row_patterns": 4,
+      "balanced_patterns": 8,
+      "unbalanced_patterns": 52,
+      "leading_tree_patterns": 2,
+      "balanced_patterns_by_r_c": {
+        "2,1": 1,
+        "2,2": 2,
+        "3,1": 2,
+        "3,2": 2,
+        "4,1": 1
+      },
+      "cycle_dimension_inequalities": "PASS",
+      "Catalan_leading_coefficient": "PASS"
+    },
+    {
+      "k": 3,
+      "equality_patterns_each_side": 203,
+      "valid_row_patterns": 41,
+      "balanced_patterns": 176,
+      "unbalanced_patterns": 8147,
+      "leading_tree_patterns": 5,
+      "balanced_patterns_by_r_c": {
+        "2,1": 1,
+        "2,2": 9,
+        "2,3": 6,
+        "3,1": 10,
+        "3,2": 46,
+        "3,3": 15,
+        "4,1": 20,
+        "4,2": 45,
+        "4,3": 5,
+        "5,1": 9,
+        "5,2": 9,
+        "6,1": 1
+      },
+      "cycle_dimension_inequalities": "PASS",
+      "Catalan_leading_coefficient": "PASS"
+    }
+  ],
+  "actual_prime_samples": [
+    {
+      "k": 1,
+      "A": [
+        11,
+        13,
+        17
+      ],
+      "B": [
+        43,
+        47,
+        53
+      ],
+      "modulus": 101,
+      "walks": 54,
+      "modular_zero": 18,
+      "rational_zero": 18,
+      "formal_zero": 18,
+      "formal_formula": 18,
+      "exact_fraction_and_modular_check": "PASS"
+    },
+    {
+      "k": 2,
+      "A": [
+        11,
+        13,
+        17
+      ],
+      "B": [
+        43,
+        47,
+        53
+      ],
+      "modulus": 101,
+      "walks": 1458,
+      "modular_zero": 206,
+      "rational_zero": 198,
+      "formal_zero": 198,
+      "formal_formula": 198,
+      "exact_fraction_and_modular_check": "PASS"
+    }
+  ],
+  "nonzero_rational_modular_zero_witness": {
+    "rows": [
+      11,
+      13
+    ],
+    "columns": [
+      47,
+      89
+    ],
+    "modulus": 21,
+    "rational_phase": "84/598169",
+    "modular_phase": 0,
+    "boundary": "diagnostic only, not an original-window example"
+  },
+  "k5_Catalan": 42,
+  "natural_zero_subsum_exponent": "747/200",
+  "conditional_full_moment_bridge_exponent": "3997/4000",
+  "new_original_error_budget_paid": 0
+}

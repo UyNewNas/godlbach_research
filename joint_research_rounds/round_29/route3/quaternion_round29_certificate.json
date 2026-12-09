@@ -1,0 +1,105 @@
+{
+  "status": "PASS",
+  "scope": "actual finite original-line weights and terminal-only enlarged graph; no asymptotic lower bound",
+  "manuscript_sha256": "bede8bf856d0b937cb35b429b5608e1f133cefbfd5d9471cbf3baf8f1a6ee79d",
+  "prior_certificate_sha256": "61d1c51823bd381def4e78f9826e78bb2e1b5926e5f72a6114c04be34fb6710f",
+  "prior_manuscript_sha256": "aa8c198ab5ab4304f4000b004e4ff164473c93dd86bb75d30a5ce70b6924689d",
+  "N": 100308,
+  "d": 29,
+  "e": 31,
+  "enlarged_terminal_points": [
+    {
+      "k": 1399,
+      "n": 1927,
+      "factors": [
+        41,
+        47
+      ]
+    },
+    {
+      "k": 1523,
+      "n": 1811,
+      "factors": [
+        1811
+      ]
+    },
+    {
+      "k": 1585,
+      "n": 1753,
+      "factors": [
+        1753
+      ]
+    },
+    {
+      "k": 1709,
+      "n": 1637,
+      "factors": [
+        1637
+      ]
+    }
+  ],
+  "actual_source_points": [
+    {
+      "k": 1399,
+      "n": 1927,
+      "factors": [
+        41,
+        47
+      ]
+    },
+    {
+      "k": 1523,
+      "n": 1811,
+      "factors": [
+        1811
+      ]
+    },
+    {
+      "k": 1709,
+      "n": 1637,
+      "factors": [
+        1637
+      ]
+    }
+  ],
+  "extra_terminal_point_first_end_factors": [
+    5,
+    317
+  ],
+  "vertices": [
+    41,
+    47,
+    1637,
+    1753,
+    1811
+  ],
+  "edges": [
+    [
+      41,
+      47
+    ]
+  ],
+  "actual_D": {
+    "41": "1",
+    "47": "1",
+    "1637": "1",
+    "1753": "0",
+    "1811": "1"
+  },
+  "half_integral_candidates": 243,
+  "feasible_half_integral_candidates": 162,
+  "constant_half_certificate": "2",
+  "nonconstant_certificate": "3",
+  "extended_upper_penalty_certificate": "3",
+  "zero_frechet_input_optimum": "0",
+  "dual_witness": {
+    "41": "1",
+    "47": "0",
+    "1637": "1",
+    "1753": "1",
+    "1811": "1"
+  },
+  "primal_mass": "3",
+  "uniform_actual_D_lower_bound_supplied": false,
+  "goldbach_proved": false
+}

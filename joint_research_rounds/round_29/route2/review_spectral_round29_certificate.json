@@ -1,0 +1,125 @@
+{
+  "status": "PASS",
+  "reviewed_sections": "1-6",
+  "source_main_sha256": "70f967acaa74941559dbb1f703ecb8b7fa3a27a20995c46898589cbe952364b6",
+  "review_sha256": "f32c2e22af93fff43e1f238d11f9f288d7927685c43ffd9b0f344aac765ed264",
+  "certificate_sha256": "673b1d59f41e26c432a8800b8d5d3139288e955ef283d92f633b5773779ac242",
+  "centralization": {
+    "prime_moduli": [
+      11,
+      13,
+      17
+    ],
+    "row_identities": 114,
+    "scalar_correction_identities": 36,
+    "direct_P5_kernel_checks": 36,
+    "zero_Fourier_row": "tau^-1 T/p checked exactly",
+    "arithmetic_weights": "rational diagnostics; true prime-power label 4 retained"
+  },
+  "row_cut": {
+    "exact_affine_H1_row_splits": 27,
+    "nonuniform_projection_vector": [
+      "1/3",
+      "2/3",
+      "2/3",
+      "0"
+    ],
+    "FD_bounded_by_F": false,
+    "thresholds_include_equal_F": true,
+    "cross_modulus_projection_warning": "5/4 > 1; actual Q must preserve scalar-weight blocks"
+  },
+  "exponents": {
+    "classes": [
+      {
+        "sigma_exponents": [
+          "0",
+          "0"
+        ],
+        "threshold_exponent": "1/5",
+        "main_exponent": "3/2",
+        "constant_remainder_exponent": "6/5"
+      },
+      {
+        "sigma_exponents": [
+          "7/40",
+          "0"
+        ],
+        "threshold_exponent": "9/80",
+        "main_exponent": "113/80",
+        "constant_remainder_exponent": "15/16"
+      },
+      {
+        "sigma_exponents": [
+          "7/40",
+          "7/40"
+        ],
+        "threshold_exponent": "-1/16",
+        "main_exponent": "99/80",
+        "constant_remainder_exponent": "61/80"
+      },
+      {
+        "sigma_exponents": [
+          "7/80",
+          "0"
+        ],
+        "threshold_exponent": "5/32",
+        "main_exponent": "233/160",
+        "constant_remainder_exponent": "171/160"
+      },
+      {
+        "sigma_exponents": [
+          "7/80",
+          "7/80"
+        ],
+        "threshold_exponent": "11/160",
+        "main_exponent": "219/160",
+        "constant_remainder_exponent": "157/160"
+      }
+    ],
+    "unmasked_cross_threshold": "17/10",
+    "example_cross_exponent": "247/160"
+  },
+  "hard_mask_nonpositivity": {
+    "p": 5,
+    "S": 4,
+    "Delta": 3,
+    "alpha": [
+      [
+        1,
+        6
+      ],
+      [
+        4,
+        9
+      ]
+    ],
+    "beta": [
+      [
+        31,
+        6
+      ],
+      [
+        49,
+        9
+      ]
+    ],
+    "hard_mask": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "negative_quadratic": -2,
+    "scope": "admissible integer geometry and algebra, not an original-source asymptotic"
+  },
+  "limits": [
+    "complete historical SOURCE not proved",
+    "large-sieve asymptotics rest on analytic argument",
+    "four-hard-mask replacement and original modulus weight remain open",
+    "finite amplitudes are explicit rational diagnostics, not claimed original arithmetic weights"
+  ]
+}

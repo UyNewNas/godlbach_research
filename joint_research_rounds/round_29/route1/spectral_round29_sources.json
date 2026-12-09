@@ -1,0 +1,173 @@
+{
+  "date": "2026-12-08",
+  "timezone": "Asia/Shanghai",
+  "route": "R29 spectral SOURCE",
+  "main": "spectral_round29.md",
+  "mathematical_status": "Goldbach unproved; exact declared-source centering and original-envelope row replacement only.",
+  "remote_history_snapshots": [
+    {
+      "file": "source_snapshots/github_round_15.md",
+      "tool": "mcp__codex_apps__github_fetch",
+      "url": "https://github.com/UyNewNas/godlbach_research/blob/research/route-1-true-direction-spectral-20261128/route_1_true_direction_spectral/round_15.md",
+      "modified_date": "2026-11-28T04:58:50Z",
+      "version_scope": "Observed branch file contents; fetch did not return a commit SHA. Do not equate with an unobserved branch HEAD.",
+      "saved_text_sha256": "35046b802d56042b42974f693b3e7b5fba44a405ab6b9890e76f79c731d2d3c6"
+    },
+    {
+      "file": "source_snapshots/github_round_16.md",
+      "tool": "mcp__codex_apps__github_fetch",
+      "url": "https://github.com/UyNewNas/godlbach_research/blob/research/route-1-true-direction-spectral-20261128/route_1_true_direction_spectral/round_16.md",
+      "modified_date": "2026-11-28T04:58:50Z",
+      "version_scope": "Observed branch file contents; fetch did not return a commit SHA. Do not equate with an unobserved branch HEAD.",
+      "saved_text_sha256": "4251b744252a143bfb7138fc0ac2c961150ad571a4b58cc378b8166e631cda6c"
+    },
+    {
+      "file": "source_snapshots/github_round_30.md",
+      "tool": "mcp__codex_apps__github_fetch",
+      "url": "https://github.com/UyNewNas/godlbach_research/blob/research/route-1-true-direction-spectral-20261128/route_1_true_direction_spectral/round_30.md",
+      "modified_date": "2026-11-28T04:59:42Z",
+      "version_scope": "Observed branch file contents; fetch did not return a commit SHA. Do not equate with an unobserved branch HEAD.",
+      "saved_text_sha256": "efedbf94afe0feeda17ba4006d1afef650c32135afc3fb43fdb47c48d6789c54"
+    },
+    {
+      "file": "source_snapshots/github_round_29.md",
+      "tool": "mcp__codex_apps__github_fetch",
+      "url": "https://github.com/UyNewNas/godlbach_research/blob/research/route-1-true-direction-spectral-20261128/route_1_true_direction_spectral/round_29.md",
+      "modified_date": "2026-11-28T04:59:42Z",
+      "version_scope": "Observed branch file contents; fetch did not return a commit SHA. Do not equate with an unobserved branch HEAD.",
+      "saved_text_sha256": "b4f100bc4f54b2b6c830c4c7105026b4599adfad43ecf76997df29e635b515ec"
+    },
+    {
+      "file": "source_snapshots/github_round_27.md",
+      "tool": "mcp__codex_apps__github_fetch",
+      "url": "https://github.com/UyNewNas/godlbach_research/blob/research/route-1-true-direction-spectral-20261128/route_1_true_direction_spectral/round_27.md",
+      "modified_date": "2026-11-28T04:59:42Z",
+      "version_scope": "Observed branch file contents; fetch did not return a commit SHA. Do not equate with an unobserved branch HEAD.",
+      "saved_text_sha256": "459e6edc9c37ca7bad8a916486efc34c108b3958c6cc61de7cd2a480fc315296"
+    },
+    {
+      "file": "source_snapshots/github_round_28.md",
+      "tool": "mcp__codex_apps__github_fetch",
+      "url": "https://github.com/UyNewNas/godlbach_research/blob/research/route-1-true-direction-spectral-20261128/route_1_true_direction_spectral/round_28.md",
+      "modified_date": "2026-11-28T04:59:42Z",
+      "version_scope": "Observed branch file contents; fetch did not return a commit SHA. Do not equate with an unobserved branch HEAD.",
+      "saved_text_sha256": "a595d052eb9e0e7f44e34b8b9b4bfc9169a019367cf66e2732886ba5c0c9f936"
+    }
+  ],
+  "primary_sources": [
+    {
+      "id": "MV73",
+      "authors": "H. L. Montgomery; R. C. Vaughan",
+      "title": "The large sieve",
+      "version": "Mathematika 20 (1973), 119–134",
+      "doi": "10.1112/S0025579300004708",
+      "url": "https://personal.science.psu.edu/rcv4/personal/Publications/large_sieve.pdf",
+      "tool": "mcp__codex_apps__search_service_web_run",
+      "refs": [
+        "turn461623382view0",
+        "turn628229496view0"
+      ],
+      "actually_read": "Theorem 1, first page, arbitrary complex coefficients and spacing modulo one; proof context reread.",
+      "admission": "Frequency spacing >=1/(4Q^2), common coefficient sequence of length O(X); no p,r-dependent coefficient replacement."
+    },
+    {
+      "id": "TAO14",
+      "authors": "Terence Tao",
+      "title": "254A, Notes 1: Elementary multiplicative number theory",
+      "version": "Author lecture notes, 2014-11-23",
+      "url": "https://terrytao.wordpress.com/2014/11/23/254a-notes-1-elementary-multiplicative-number-theory/",
+      "tool": "mcp__codex_apps__search_service_web_run",
+      "refs": [
+        "turn461623382view1",
+        "turn275172634view3",
+        "turn628229496view1"
+      ],
+      "actually_read": "Lemma 30: divisor bound tau(n) <<_epsilon n^epsilon.",
+      "admission": "Only the divisor estimate; tau_3<=tau^2 gives each fixed product's absolute representation bound."
+    },
+    {
+      "id": "BHATIA",
+      "authors": "Rajendra Bhatia",
+      "title": "Positive Definite Matrices, Chapter 1",
+      "version": "Publisher-hosted chapter, Princeton University Press",
+      "url": "https://assets.press.princeton.edu/chapters/s8445.pdf",
+      "tool": "mcp__codex_apps__search_service_web_run",
+      "refs": [
+        "turn366116177view0",
+        "turn275172634view0",
+        "turn275172634view1",
+        "turn628229496view2"
+      ],
+      "actually_read": "Section 1.3 positive block Schur complement and contraction factorization; Section 1.4 Theorems 1.4.1,1.4.3.",
+      "admission": "Positive block and positive Schur symbol hypotheses retained. The actual hard mask fails positivity whenever nonempty. Singular pseudoinverse claims require a range condition; the report's countercheck is not an author erratum."
+    }
+  ],
+  "searches": {
+    "constructive": [
+      "von Mangoldt prime powers contribution bilinear sums Vaughan identity smooth weights site:arxiv.org",
+      "Schur product positive kernels masked bilinear form polarization counterexample triangular projection operator norm",
+      "positive definite matrices block Cauchy Schwarz inequality Bhatia Princeton pdf Schur"
+    ],
+    "reverse_or_correction": [
+      "Montgomery Vaughan The large sieve 1973 erratum correction",
+      "\"Positive Definite Matrices\" Bhatia errata block Schur",
+      "\"Vaughan identity\" \"prime powers\" correction"
+    ],
+    "outcome": "No authoritative correction changing the admitted theorem was retrieved; absence of a search hit is not correctness certification. The hard-mask positivity obstruction is proved directly."
+  },
+  "not_admitted": [
+    "Project Euclid 2019 Positivity of 2x2 block matrices of operators: wrapper retrieved but full paper not read; supplies no theorem here.",
+    "Any p,r-dependent joint mask inserted into the common A_i sequence or the R27 mother.",
+    "R28 near-delta matching F substituted for the original complete centered C's F.",
+    "Unspecified historical nu, full SOURCE, prime-power matching, or arbitrary hard-mask cross pairing."
+  ],
+  "local_dependencies": [
+    {
+      "relative_to_round29": "prior_round28/route1/spectral_round28.md",
+      "original_path": "research_work/round28/route1/spectral_round28.md",
+      "role": "Frozen final R28, actual source scaling and Q coordinate conjugation; independently hash checked.",
+      "sha256": "7768aa2711c3b3f00cbfb919148c1a111de0af3ae2b3fad873317a028035762d",
+      "original_sha256": "7768aa2711c3b3f00cbfb919148c1a111de0af3ae2b3fad873317a028035762d"
+    },
+    {
+      "relative_to_round29": "prior_round28/prior_round27/prior_round26/prior_round25/round24/spectral_source_snapshots/route1_round_39_poisson_appendix.md",
+      "original_path": "research_work/inputs/round24_bundle/research_round24/spectral_source_snapshots/route1_round_39_poisson_appendix.md",
+      "role": "Actual P1-P11, including the three unit-centering corrections and the physical free-variable source.",
+      "sha256": "dd3c1a551f1ead7295e8807a3eac7c483fcbc2a499b5c6e9da88b91a1ad20809",
+      "original_sha256": "dd3c1a551f1ead7295e8807a3eac7c483fcbc2a499b5c6e9da88b91a1ad20809"
+    },
+    {
+      "relative_to_round29": "prior_round28/prior_round27/prior_round26/prior_round25/round24/spectral_round24.md",
+      "original_path": "research_work/inputs/round24_bundle/research_round24/spectral_round24.md",
+      "role": "Original full-envelope Hilbert row interface and no per-mode F reconstruction.",
+      "sha256": "7599c5cc69ca491b7e07c03a3546e2a175bd272292aa42c87d44573dbf63ff46",
+      "original_sha256": "7599c5cc69ca491b7e07c03a3546e2a175bd272292aa42c87d44573dbf63ff46"
+    },
+    {
+      "relative_to_round29": "prior_round28/prior_round27/prior_round26/dependencies/spectral_round10.md",
+      "original_path": "research_work/round26/dependencies/spectral_round10.md",
+      "role": "Original block Q and weighted sampling interface.",
+      "sha256": "0bc43ab71e493a13be48d679eb58bf8dc6239ea6dc8b60014d5fb7b3a6165abb",
+      "original_sha256": "0bc43ab71e493a13be48d679eb58bf8dc6239ea6dc8b60014d5fb7b3a6165abb"
+    },
+    {
+      "relative_to_round29": "prior_round28/prior_round27/prior_round26/dependencies/spectral_round23.md",
+      "original_path": "research_work/round26/dependencies/spectral_round23.md",
+      "role": "True repeated-prime content restrictions; not silently extended to prime powers.",
+      "sha256": "18a0107226fe64d9319e2ab0a0850bb01afeaa81f188ff9f6ebb4632f8582a78",
+      "original_sha256": "18a0107226fe64d9319e2ab0a0850bb01afeaa81f188ff9f6ebb4632f8582a78"
+    }
+  ],
+  "independent_audit": {
+    "report": "../route2/review_spectral_round29.md",
+    "certificate": "../route2/review_spectral_round29_certificate.json",
+    "scope": "Declared source identity, row energies, original-F row split, and stop conditions; not historical SOURCE completion."
+  },
+  "own_audit": {
+    "report": "review_conductor_round29.md",
+    "target": "../conductor_round29.md",
+    "target_sha256": "bd89fa933f38efcb6b790de200a9110c32f2edf57cf3d0ef80b13a64b1435aa8",
+    "scope": "Theorems 29.C1,C2 and exact rational-zero sub-sum; Off remains open."
+  },
+  "main_sha256": "70f967acaa74941559dbb1f703ecb8b7fa3a27a20995c46898589cbe952364b6"
+}

@@ -1,0 +1,115 @@
+{
+  "round": 29,
+  "checked_date": "2026-12-08",
+  "timezone": "Asia/Shanghai",
+  "repository": "https://github.com/openai/math",
+  "head": "231fff3d84657fd4e36282e32c099d048bbe6b68",
+  "head_committer_time": "2026-12-05T01:03:54Z",
+  "head_changed_from_round28": false,
+  "readme": {
+    "read": "full",
+    "characters": 4411
+  },
+  "history": {
+    "read": "full",
+    "characters": 7119
+  },
+  "contents": {
+    "characters": 652637,
+    "coverage": "Mechanism search for traffic, noncrossing, Catalan, cumulant, reciprocal, Kloosterman, matrix concentration, moment method, closed walk and cycle space. Matching descriptions inspected; full manuscript corpus not audited.",
+    "matching_contexts": [
+      {
+        "line": 125,
+        "text": "<td>\n\n**005. Irrationality of Catalan’s constant.** Proves that Catalan's constant $`G=\\sum_{j\\ge0}(-1)^j/(2j+1)^2`$ is irrational. ([Lean](lean/docs/005.md))\n\n</td>"
+      },
+      {
+        "line": 132,
+        "text": "<td>\n\n&emsp;[Catalan's constant is irrational](preprints/Catalans-constant-is-irrational-September-24-2026/paper.pdf)\n\nWe prove that Catalan's constant $`G=\\sum_{j\\geq0}(-1)^j/(2j+1)^2`$ is irrational."
+      },
+      {
+        "line": 134,
+        "text": "&emsp;[Catalan's constant is irrational](preprints/Catalans-constant-is-irrational-September-24-2026/paper.pdf)\n\nWe prove that Catalan's constant $`G=\\sum_{j\\geq0}(-1)^j/(2j+1)^2`$ is irrational.\n\n</td>"
+      },
+      {
+        "line": 2063,
+        "text": "<td>\n\n**083. Hilbert transforms along Lipschitz directions.** Proves a uniform strong <i>L</i><sup>2</sup> bound for the planar Hilbert transform along any Lipschitz unit vector field, at integration lengths bounded by an absolute multiple of its reciprocal Lipschitz constant. The estimate is uniform over inner truncations and yields an <i>L</i><sup>2</sup>-bounded principal-value operator, establishing Stein's weak-type conjecture at this short scale. ([Lean](lean/docs/083.md))\n\n</td>"
+      },
+      {
+        "line": 2072,
+        "text": "&emsp;[A uniform Hilbert transform estimate for Lipschitz directions](preprints/A-uniform-Hilbert-transform-estimate-for-Lipschitz-directions-September-25-2026/main.pdf)\n\nWe prove a uniform <i>L</i><sup>2</sup> bound for the Hilbert transform along a Lipschitz unit vector field in the plane, with integration restricted to a fixed absolute multiple of the reciprocal Lipschitz seminorm. The bound is uniform in the inner truncation and holds for fields depending on both coordinates. This gives an affirmative answer to Stein's weak-$`(2,2)`$ conjecture.\n\n</td>"
+      },
+      {
+        "line": 3648,
+        "text": "<td>\n\n**153. Arithmetic classification and non-Pisot singularity for Bernoulli convolutions.** Classifies singular and absolutely continuous unbiased Bernoulli convolutions for every $`\\lambda\\in(0,1)`$ by an infinite, one-sided approximation condition using explicit finite sets of algebraic units. It also proves singularity at reciprocals of every quartic Salem number in $`(1,2)`$, giving examples beyond reciprocal Pisot parameters.\n\n</td>"
+      },
+      {
+        "line": 3657,
+        "text": "&emsp;[Arithmetic classification and non-Pisot singularity for Bernoulli convolutions](preprints/Arithmetic-classification-and-non-Pisot-singularity-for-Bernoulli-convolutions-October-3-2026/paper.pdf)\n\nWe give an arithmetic classification of singular and absolutely continuous unbiased Bernoulli convolutions for every parameter $`\\lambda\\in(0,1)`$. The criterion is expressed through one-sided approximation by explicitly defined finite sets of algebraic units; it is an infinite approximation condition, not a finite membership algorithm. We also establish singular examples beyond reciprocals of Pisot numbers: singularity holds at the reciprocal of every quartic Salem number in $`(1,2)`$ and at the reciprocal of a specified non-Pisot root of an explicit degree-31 polynomial.\n\n</td>"
+      },
+      {
+        "line": 3793,
+        "text": "<td>\n\n**159. Erdős’s reciprocal-sum conjecture and quasipolynomial Szemerédi bounds.** Proves Erdős's conjecture that every set of positive integers with divergent reciprocal sum contains arithmetic progressions of every finite length. Quantitatively, for each fixed <i>k</i> ≥ 3, every subset of $`\\{1,\\ldots,N\\}`$ with no nonconstant <i>k</i>-term progression has size at most $`C_kN\\exp[-c_k(\\log N)^{\\varepsilon_k}]`$, with positive constants depending only on <i>k</i>. ([Lean](lean/docs/159.md))\n\n</td>"
+      },
+      {
+        "line": 3802,
+        "text": "&emsp;[Quasipolynomial Bounds for Arithmetic Progressions](preprints/Quasipolynomial-Bounds-for-Arithmetic-Progressions-September-23-2026/paper.pdf)\n\nWe prove Erdős's conjecture that every set of positive integers with divergent reciprocal sum contains arithmetic progressions of every finite length. More quantitatively, for every fixed <i>k</i> ≥ 3, we show\n\n$`\\displaystyle r_k(N)\\le C_kN\\exp\\bigl(-c_k(\\log N)^{\\varepsilon_k}\\bigr)`$"
+      },
+      {
+        "line": 9059,
+        "text": "&emsp;[Finite Instructions and Solenoidal Shear Flows](preprints/Finite-Instructions-and-Solenoidal-Shear-Flows-September-27-2026/manuscript.pdf)\n\nWe realize finite reciprocal affine instruction maps by smooth incompressible shear flows on a flat three-torus. Applied to a reversible one-head recorder with a finite transition table, this gives a complete machine-to-fluid construction: a fixed particle enters a fixed open strip exactly when a given machine halts, with zero initial velocity, zero pressure, and a solenoidal mean-zero force that is periodic after initialization. The construction acts on full closed rectangles and controls every intermediate trajectory. Separate heights resolve overlap between sources and targets, and an endpoint-size estimate controls all excursions independently of the reciprocal scaling factor.\n\n</td>"
+      },
+      {
+        "line": 9086,
+        "text": "&emsp;[Geometric Programs for Solenoidal Forcing](preprints/Geometric-Programs-for-Solenoidal-Forcing-September-27-2026/manuscript.pdf)\n\nWe construct smooth solenoidal mean-zero forces, periodic from time zero, for which a fixed particle on a flat three-torus reaches a fixed open strip exactly when a given machine halts. The initial fluid velocity and the pressure are zero. We also realize positive diagonal maps on coding sheets by incompressible shears, with explicit normal compensation for changes of planar area, and reciprocal maps on whole boxes of positive thickness. Complete local inverses, initialization rules, and intermediate trajectory bounds connect these geometric constructions to finite computations.\n\n</td>"
+      }
+    ]
+  },
+  "no_new_openai_manuscript_admitted": true,
+  "deduplication": "R28 conditional-coordinate-sweeps sections are not counted as a new R29 input; Catalan's constant keyword matches do not concern Catalan tree counting.",
+  "external_status": {
+    "rh_grh": {
+      "url": "https://www.math.uwaterloo.ca/~mrubinst/alpoge_claude_grh/",
+      "root_ref": "turn591480303view0",
+      "read": "Official page refreshed; independent kernel record Nov21, shorter engineering record Nov26, human outline v1.5 Nov27. Not rerun or imported into Goldbach."
+    },
+    "goldbach_spectral_issue": {
+      "url": "https://shoal.club/shoal/goldbach-spectral-bridge/issues/16",
+      "root_ref": "turn591480303view1",
+      "read": "OPEN; PR209/210 converse criterion does not supply the analytic limit; no imported Goldbach result."
+    }
+  },
+  "new_primary_sources": [
+    {
+      "url": "https://arxiv.org/pdf/1111.4662",
+      "version": "v8",
+      "root_refs": [
+        "turn278094072view0",
+        "turn338877960view2",
+        "turn938770956view3"
+      ],
+      "scope": "Theorem 1.8 and double-tree/Catalan method; random-matrix hypotheses not imported."
+    },
+    {
+      "url": "https://arxiv.org/pdf/1802.09849v5",
+      "version": "v5",
+      "root_refs": [
+        "turn278094072view1",
+        "turn130375809view3"
+      ],
+      "scope": "Latest revision fixes Theorem 4.1; no unpriced composite-kernel transfer."
+    },
+    {
+      "url": "https://arxiv.org/pdf/2511.09459v4",
+      "version": "v4",
+      "root_refs": [
+        "turn770144998view0",
+        "turn338877960view0",
+        "turn338877960view1"
+      ],
+      "scope": "Main non-solvable hypotheses and separate rank-one discussion; repeated-pole coefficient constraints audited locally."
+    }
+  ],
+  "global_status": "NOT_PROVED",
+  "lean_kernel_run": false,
+  "new_original_conductor_error_budget_paid": 0
+}

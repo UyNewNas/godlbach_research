@@ -1,0 +1,103 @@
+{
+  "status": "PASS",
+  "arithmetic": "fractions.Fraction; no floating-point acceptance",
+  "centering": {
+    "fourier_pair_rows": 12944,
+    "scalar_pairs": 13824,
+    "p_divides_N": 880,
+    "tau_factor": "Every identity is homogeneous; the outer tau^-1 multiplies all terms.",
+    "weights": "Pair-basis identity, hence valid for the actual signed Lambda(d1)Lambda(d2)mu(n1)mu(n2) and joint Gamma by linearity."
+  },
+  "row_split": {
+    "exact_affine_tests": 1944,
+    "nonorthogonality_after_Q_observed": 360,
+    "correction_larger_than_original_F": 1296,
+    "max_lhs_to_declared_rhs": "35820039/70337620",
+    "projection": "I or I-uu*, u=(1,2,2)/3; all weights and all integrations exact rational"
+  },
+  "hard_mask_stop": {
+    "prime": 11,
+    "threshold": 1,
+    "atoms": [
+      [
+        [
+          1,
+          12
+        ],
+        [
+          2,
+          13
+        ]
+      ],
+      [
+        [
+          4,
+          15
+        ],
+        [
+          5,
+          16
+        ]
+      ]
+    ],
+    "mask": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "negative_quadratic_form": -2,
+    "scope": "Exact admissible congruence geometry, not a true-Mobius asymptotic source lower bound.",
+    "singular_schur_without_range_condition_determinant": -1
+  },
+  "exponents": {
+    "raw_centering": "17/10",
+    "constant_centering": "7/5",
+    "sparse": {
+      "full": {
+        "Y_exponent": "1/5",
+        "error_energy_exponent": "3/2",
+        "constant_piece_exponent": "6/5"
+      },
+      "one_square_tail": {
+        "Y_exponent": "9/80",
+        "error_energy_exponent": "113/80",
+        "constant_piece_exponent": "15/16"
+      },
+      "two_square_tails": {
+        "Y_exponent": "-1/16",
+        "error_energy_exponent": "99/80",
+        "constant_piece_exponent": "61/80"
+      },
+      "one_prime_power_label": {
+        "Y_exponent": "5/32",
+        "error_energy_exponent": "233/160",
+        "constant_piece_exponent": "171/160"
+      },
+      "two_prime_power_labels": {
+        "Y_exponent": "11/160",
+        "error_energy_exponent": "219/160",
+        "constant_piece_exponent": "157/160"
+      }
+    },
+    "full_cross_beta_threshold": "17/10",
+    "square_cross_beta_threshold": "143/80",
+    "conditional_tail_cross_exponent": "247/160"
+  },
+  "frozen_R28": {
+    "relative_path": "prior_round28/route1/spectral_round28.md",
+    "sha256": "7768aa2711c3b3f00cbfb919148c1a111de0af3ae2b3fad873317a028035762d"
+  },
+  "main_sha256": "70f967acaa74941559dbb1f703ecb8b7fa3a27a20995c46898589cbe952364b6",
+  "certificate_sha256": "9bcab95e11d26ce7912d83ab0d6d6475f301293eafe41ad9726f0e107b0db0cd",
+  "limitations": [
+    "No asymptotic theorem is inferred from finite checks.",
+    "The declared original complete F is a hypothesis, not recovered historical data.",
+    "The high-row matching hard-mask source, actual nu, and prime-power matching remain open.",
+    "No Goldbach proof or conductor budget payment is claimed."
+  ]
+}

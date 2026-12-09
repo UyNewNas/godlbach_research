@@ -1,0 +1,82 @@
+{
+  "status": "PASS",
+  "main_sha256": "e0f8c8a31f92186f4328942b7a4d1536f360e6918d89dcc06cfa7783328b44da",
+  "certificate_sha256": "911a73716effa42676526aa67a41cf84080a4c31fa477d0289f89b1a4463df90",
+  "local_euler": {
+    "tilted_local_factor_checks": 60,
+    "bad_discriminant_primes": "cross-coordinate exclusion checked explicitly"
+  },
+  "true_support_diagnostics": [
+    {
+      "N": 500,
+      "y": 7,
+      "z": 13,
+      "D": 10,
+      "support_points": 26,
+      "small_coordinates": [
+        3,
+        7
+      ],
+      "nonempty_edges": 4,
+      "symbolic_kappa_peeling_checks": 12,
+      "edge_identity": "PASS",
+      "mean_shape_identity": "PASS",
+      "pure_parity_equivalence_inequalities": "PASS",
+      "rational_marks_are_diagnostic": true
+    },
+    {
+      "N": 2246,
+      "y": 7,
+      "z": 13,
+      "D": 20,
+      "support_points": 91,
+      "small_coordinates": [
+        3,
+        5,
+        7
+      ],
+      "nonempty_edges": 12,
+      "symbolic_kappa_peeling_checks": 52,
+      "edge_identity": "PASS",
+      "mean_shape_identity": "PASS",
+      "pure_parity_equivalence_inequalities": "PASS",
+      "rational_marks_are_diagnostic": true
+    },
+    {
+      "N": 10006,
+      "y": 7,
+      "z": 13,
+      "D": 30,
+      "support_points": 363,
+      "small_coordinates": [
+        3,
+        5,
+        7
+      ],
+      "nonempty_edges": 12,
+      "symbolic_kappa_peeling_checks": 189,
+      "edge_identity": "PASS",
+      "mean_shape_identity": "PASS",
+      "pure_parity_equivalence_inequalities": "PASS",
+      "rational_marks_are_diagnostic": true
+    }
+  ],
+  "independent_transport_optimality": {
+    "all_permutations_per_case": 120,
+    "cases": 8,
+    "strict_shape_cost_counterexample": "mean gap=0, optimal cost=1"
+  },
+  "positive_moments_countermodel": {
+    "positive_moment_parity_countermodel_checks": 20,
+    "scope": "logical diagnostic only; not an arithmetic source model"
+  },
+  "limits": [
+    "finite probability weights use delta=1 and p in place of log p",
+    "observable w/chi/log-ratio marks in transport examples are rational diagnostics",
+    "kappa peeling is separately symbolic and retains all original log/w/chi labels",
+    "Henriot applicability, asymptotic edge comparison and rare-layer estimates rest on the analytic proof",
+    "original signed fiber energy o(lambda) is not proved"
+  ],
+  "arithmetic_gate_proved": false,
+  "goldbach_proved": false
+}
