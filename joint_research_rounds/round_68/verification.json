@@ -1,0 +1,5 @@
+{
+  "status": "PASS_FINITE_INTEGER_SPIKE_IDENTITY_ONLY",
+  "cases": 105,
+  "limitations": "Synthetic model only; asymptotic obstruction follows from displayed proof, not finite tests. No actual prime correlations verified."
+}
