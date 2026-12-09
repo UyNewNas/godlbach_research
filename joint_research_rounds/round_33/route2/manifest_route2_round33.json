@@ -1,0 +1,68 @@
+{
+  "round": 33,
+  "route": 2,
+  "date_Asia_Shanghai": "2026-12-08",
+  "status": "frozen after independent review",
+  "main_sha256": "7c460fe10d6e037ec300f913bcdeece06423f135c44d41c59d9b8203f149f9c2",
+  "reviewed_spectral_sha256": "dde5240102efe82653b765d27989897d21a770a5cab195ac69501d5c16a707c4",
+  "files": [
+    {
+      "file": "README.md",
+      "bytes": 3004,
+      "sha256": "9ac72355772bc2998edb1954fca217b9a75256a9d4b71952e7a3605c8fa59955"
+    },
+    {
+      "file": "ratios_round33.md",
+      "bytes": 17050,
+      "sha256": "7c460fe10d6e037ec300f913bcdeece06423f135c44d41c59d9b8203f149f9c2"
+    },
+    {
+      "file": "ratios_round33_certificate.json",
+      "bytes": 2484,
+      "sha256": "d10aa5ac2f7023a3b075917d7911c5ede2e3caf127949c9151aa99e9893c8498"
+    },
+    {
+      "file": "ratios_round33_certificate.py",
+      "bytes": 7675,
+      "sha256": "f5f6fac978caf94d62b656bc3c1b9db1c0e767216ff7c79b7ca636f9ecf1191a"
+    },
+    {
+      "file": "ratios_round33_sources.json",
+      "bytes": 6371,
+      "sha256": "71dbb5fa9fd87cc6f7d0aea5e603132961328fb66837a6f0178dbebb4ac6fe69"
+    },
+    {
+      "file": "review_spectral_round33.md",
+      "bytes": 10639,
+      "sha256": "1e512c0dd428a2f6991110730965e40136e812b2b44068411677e3ea0fec49a9"
+    },
+    {
+      "file": "review_spectral_round33_certificate.json",
+      "bytes": 1814,
+      "sha256": "8bfdf55aba5b069334e7fc491e65d97ce6bdb4630949efd62ea5ba9153d47bdc"
+    },
+    {
+      "file": "review_spectral_round33_certificate.py",
+      "bytes": 9568,
+      "sha256": "99cddc95a46c9ba3fdf9e5f5a81aa993e4dc8ed827436b6f12ea31395653b6b9"
+    },
+    {
+      "file": "review_spectral_round33_sources.json",
+      "bytes": 2598,
+      "sha256": "12ac797fc61b11ac955c8bcaaada7f64a07c5014e5c708bb70455ce5d57fe3d1"
+    }
+  ],
+  "own_main_independent_review": {
+    "relative": "../route3/review_ratios_round33.md",
+    "sha256": "2635375e7dd20ea2f1ccbdc2f46835bc95d381818faf6d5858c332d4807850ce"
+  },
+  "open": [
+    "NEXT32-ABS",
+    "original signed fiber energy",
+    "spectral bad tail output",
+    "SQTAIL",
+    "historical F and full SOURCE",
+    "upstream F-squared price",
+    "strong Goldbach"
+  ]
+}

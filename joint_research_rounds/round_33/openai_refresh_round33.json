@@ -1,0 +1,87 @@
+{
+  "round": 33,
+  "date": "2026-12-08",
+  "timezone": "Asia/Shanghai",
+  "repository": "https://github.com/openai/math",
+  "head": {
+    "sha": "231fff3d84657fd4e36282e32c099d048bbe6b68",
+    "message": "Merge pull request #7 from openai/codex/update-12-04\n\nAdd six manuscripts on exotic four-spheres and the accompanying Lean formalization",
+    "url": "https://api.github.com/repos/openai/math/commits/231fff3d84657fd4e36282e32c099d048bbe6b68",
+    "html_url": "https://github.com/openai/math/commit/231fff3d84657fd4e36282e32c099d048bbe6b68",
+    "diff": null,
+    "files": null,
+    "repository_full_name": "openai/math",
+    "comments": null,
+    "author": null,
+    "committer": null,
+    "created_at": "2026-12-05T01:03:54Z",
+    "git_author_email": null,
+    "display_url": "https://github.com/openai/math/commit/231fff3d84657fd4e36282e32c099d048bbe6b68",
+    "display_title": "Merge pull request #7 from openai/codex/update-12-04"
+  },
+  "files": [
+    {
+      "path": "README.md",
+      "blob_sha": "4b7858421d783b3dcb43c37a180c09949526ffe9",
+      "characters": 4411,
+      "read_method": "Read complete text"
+    },
+    {
+      "path": "CONTENTS.md",
+      "blob_sha": "4437c312534cbac5a213f2025c677db21a009a77",
+      "characters": 652637,
+      "read_method": "Fetched complete catalogue; targeted mathematical mechanism searches only"
+    },
+    {
+      "path": "history.md",
+      "blob_sha": "dd08e5ea6d80eeb57df1906b93d2f94e20286370",
+      "characters": 7119,
+      "read_method": "Read complete text"
+    }
+  ],
+  "unchanged_since_round32": true,
+  "catalogue_self_report": {
+    "manuscripts": 736,
+    "families": 376
+  },
+  "full_corpus_read": false,
+  "candidate_scope": "Catalogue recall is not a reading or verification of all manuscripts. No OpenAI manuscript newly imported into an arithmetic proof in R33.",
+  "latest_observed_commit_topic": "Six manuscripts on exotic four-spheres and accompanying formalization; not an arithmetic input.",
+  "current_sources": [
+    {
+      "url": "https://arxiv.org/abs/2612.04863",
+      "version": "v1",
+      "date": "2026-12-03",
+      "status": "New direct Goldbach candidate; actual at-most-two-factor and r=1-or-prime statements examined. No original fixed-core supply imported."
+    },
+    {
+      "url": "https://arxiv.org/abs/2611.34917",
+      "version": "v1",
+      "date": "2026-11-25",
+      "status": "Unchanged; R31 unequal-length arithmetic application remains unresolved."
+    },
+    {
+      "url": "https://arxiv.org/abs/2601.00292",
+      "version": "v3",
+      "date": "2026-11-20",
+      "status": "Unchanged; numerator bound remains; prior withdrawn v2 not imported."
+    },
+    {
+      "url": "https://arxiv.org/abs/2611.09007",
+      "version": "v2",
+      "date": "2026-11-21",
+      "status": "Withdrawn by authors; rejected as proof input."
+    },
+    {
+      "url": "https://math.uwaterloo.ca/~mrubinst/alpoge_claude_grh/",
+      "status": "Author's explanation and external verification report refreshed. This project did not rerun Lean/kernels and does not turn Dirichlet GRH into binary prime-pair control."
+    },
+    {
+      "url": "https://github.com/RaymondVoldemortFu/li-liu-spectral-hypotheses-lean",
+      "readme_blob_sha": "b89e559cb018e0eadd5ce73e0d320d368019cf9d",
+      "status": "README refreshed; R refutation and S open criterion remain separate. No S arithmetic input newly admitted."
+    }
+  ],
+  "goldbach_proved": false
+}
+

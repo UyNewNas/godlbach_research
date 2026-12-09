@@ -1,0 +1,49 @@
+{
+  "status": "PASS",
+  "round": 33,
+  "route": 1,
+  "input_sha256": {
+    "route1/spectral_round33.md": "dde5240102efe82653b765d27989897d21a770a5cab195ac69501d5c16a707c4",
+    "prior_round32/route1/spectral_round32.md": "1d805ebb3f7a914e87b3f85c5da6dde0353c0c44cc34d70deb0738729b85c9bd",
+    "prior_round32/prior_round31/prior_round30/route1/spectral_round30.md": "b1b519a8f6c85531778a9dc477e176f1d3ae0c580ec5c7c3f271e61cdfbe3d5d",
+    "prior_round32/prior_round31/prior_round30/prior_round29/prior_round28/route1/spectral_round28.md": "7768aa2711c3b3f00cbfb919148c1a111de0af3ae2b3fad873317a028035762d",
+    "prior_round32/prior_round31/prior_round30/prior_round29/prior_round28/prior_round27/route1/spectral_round27.md": "708a4c1597953cd78aa75f2858a7a549109bc412c75b7914f29e22c0c18e9e79"
+  },
+  "exact_arithmetic": "Python Fraction and integer residues",
+  "rectangular": {
+    "canonical_projection_cases": 16,
+    "signed_infinity_norm_cases": 176,
+    "exact_affine_H1_cases": 48
+  },
+  "nonlinear_cap_cases": 180,
+  "saturated_profiles": {
+    "cases": 25,
+    "minimum_ratio_Lcubed_over_nWE": "2303721472/377149515625",
+    "maximum_ratio_Lcubed_over_nWE": "62407046120373504/8115717498360819173",
+    "status": "abstract envelope model only; no actual Lambda/mu atoms constructed"
+  },
+  "prime_square_subset_cases": 6351,
+  "exponents": {
+    "GE_hard": "317/200",
+    "good_output_all_high_main": "763/480",
+    "nonlinear_cap_cost": "69/40",
+    "abstract_energy_total": "15/8",
+    "abstract_lowmode_total": "69/40",
+    "hypothetical_CG_count_terms": [
+      "13/40",
+      "7/40",
+      "47/160"
+    ],
+    "CG_status": "not admissible: genuine prime-square tags have fixed-power doubling",
+    "reopen_lowmode_gate": "639/400"
+  },
+  "not_certified": [
+    "the asymptotic mother bound",
+    "the infinite arithmetic source bridge",
+    "the historical original F identity",
+    "uniform SQTAIL",
+    "the bad-tail-output arithmetic estimate",
+    "Goldbach",
+    "Lean kernel proof"
+  ]
+}

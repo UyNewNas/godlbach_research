@@ -1,0 +1,64 @@
+{
+  "round": 33,
+  "status": "FROZEN_LOCAL_RESULTS_ONLY",
+  "date_local": "2026-12-08",
+  "Goldbach_proved": false,
+  "original_weighted_supply_proved": false,
+  "ABS_proved": false,
+  "prior_rounds_modified": false,
+  "remote_modified": false,
+  "Lean_modified": false,
+  "files": {
+    "README.md": {
+      "sha256": "1f348f5cc95661e25a128e7f723772be5c9ffd28831960ac5c77bb8b401dbde9",
+      "bytes": 4525
+    },
+    "p7_round33.md": {
+      "sha256": "bd4eed48d29ff33cc93a1b04e709547ba1321f5844488a1b9000efc677685f9d",
+      "bytes": 11801
+    },
+    "p7_round33_certificate.json": {
+      "sha256": "b5fb21230c708b036b690d90c44629679ee14b4ad72c449e95910619fd6131d4",
+      "bytes": 7795
+    },
+    "p7_round33_certificate.py": {
+      "sha256": "1d5e1ce5a4c7842df5d934ed1f6fe1ad21a72659f42b5a5f05542ebd2f1bcc27",
+      "bytes": 5637
+    },
+    "quaternion_round33.md": {
+      "sha256": "3fe215cde33c9c41db1ac468b6c9b7e066279a10ae4672188dcb8bd8e83c1279",
+      "bytes": 11948
+    },
+    "quaternion_round33_certificate.json": {
+      "sha256": "171acfe527f4513de4a90f42ffa900530372e1a7ef71761f90ecc6b8f8706acb",
+      "bytes": 6061
+    },
+    "quaternion_round33_certificate.py": {
+      "sha256": "684cfaa8b47b39beb61820d5824c944f499adc20f044574c1647704e7310cf7b",
+      "bytes": 6459
+    },
+    "review_ratios_round33.md": {
+      "sha256": "2635375e7dd20ea2f1ccbdc2f46835bc95d381818faf6d5858c332d4807850ce",
+      "bytes": 5865
+    },
+    "review_ratios_round33_certificate.json": {
+      "sha256": "70eb2e76f9beeae413b37971a8f9718a34f645aec7a166e552fa8ca92360b247",
+      "bytes": 741
+    },
+    "review_ratios_round33_certificate.py": {
+      "sha256": "188bdd796b7669986357cff810c0887ed2738899f11123bb1f2eefd96de9268f",
+      "bytes": 3530
+    },
+    "route3_round33_sources.json": {
+      "sha256": "e787cb48bb8f66f62471e3bc483bed926cd8d593a19b956d2a5a3e3cdefd25ae",
+      "bytes": 5226
+    }
+  },
+  "certificates": {
+    "p7_round33_certificate.json": "PASS",
+    "quaternion_round33_certificate.json": "PASS",
+    "review_ratios_round33_certificate.json": "PASS"
+  },
+  "budget_changes": [],
+  "scope": "Exact complete groups, original-weight occupancy, actual cross-kernel spectra and deletion-flow identity; arithmetic supply inputs remain open."
+}

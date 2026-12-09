@@ -1,0 +1,102 @@
+{
+  "status": "PASS",
+  "main_sha256": "7c460fe10d6e037ec300f913bcdeece06423f135c44d41c59d9b8203f149f9c2",
+  "scope": "exact finite original-parameter fiber and necessary algebra; ABS remains open",
+  "original_parameters": {
+    "N": 1000000,
+    "log_y_rational_interval": [
+      "2458400313782242121440049/500000000000000000000000",
+      "4916800627564484242880103/1000000000000000000000000"
+    ],
+    "delta_rational_interval": [
+      "3040978504221618249028797/1000000000000000000000000",
+      "3040978504221618249028799/1000000000000000000000000"
+    ],
+    "strict_y_bounds": [
+      136,
+      137
+    ],
+    "strict_delta_lower_bound": 1,
+    "reflected_prime_log_bounds": [
+      12,
+      14
+    ]
+  },
+  "actual_original_fiber": {
+    "total_points": 4131,
+    "small_prime_fiber": [
+      3
+    ],
+    "all_other_primes_at_most_131_absent": true,
+    "ranks": {
+      "1": 3058,
+      "2": 1073
+    },
+    "cells": {
+      "(1, 1)": 1,
+      "(1, 0)": 23,
+      "(0, 1)": 18,
+      "(0, 0)": 4089
+    },
+    "examples": {
+      "(1, 1)": {
+        "m": 296301,
+        "p": 703699,
+        "rough": [
+          283,
+          349
+        ]
+      },
+      "(0, 0)": {
+        "m": 296337,
+        "p": 703663,
+        "rough": [
+          98779
+        ]
+      },
+      "(1, 0)": {
+        "m": 299697,
+        "p": 700303,
+        "rough": [
+          283,
+          353
+        ]
+      },
+      "(0, 1)": {
+        "m": 327711,
+        "p": 672289,
+        "rough": [
+          313,
+          349
+        ]
+      }
+    },
+    "original_weight_after_common_factor_bounds": [
+      "221952/18769",
+      "14"
+    ],
+    "positive_covariance_lower": "4801391910002/32730016870900881",
+    "original_covariance_is_positive": true,
+    "same_support_MCC_TV_lower": "2334848/10642023",
+    "same_support_MCC_TV_strictly_greater_than_one_fifth": true,
+    "original_w_chi_activity_assumed": false
+  },
+  "original_log_labels": {
+    "original_source_pair_log_label_cases": 16,
+    "log_intervals_are_rational_and_outward": true
+  },
+  "pair_and_antichain_algebra": {
+    "formal_log_coefficient_cases": 39,
+    "mixed_rank_antichain_variance": "4/25",
+    "rank_coordinate_covariances": [
+      "-4/25",
+      "3/25",
+      "11/100",
+      "9/100"
+    ],
+    "scope": "formal multiplicity and covariance algebra, not the general theorem proof"
+  },
+  "all_N_claims_certified_by_finite_data": false,
+  "original_chi_or_w_positivity_assumed": false,
+  "ABS_proved": false
+}

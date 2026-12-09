@@ -1,0 +1,382 @@
+{
+  "round": 33,
+  "status": "PASS",
+  "goldbach_proved": false,
+  "lean_kernel_run": false,
+  "manuscript_sha256": "c5f99613fafb3ec843683dc63c463056cdc724c2b990c17acd889804aabb6504",
+  "helper_sha256": "d7c7842b628e745e60dea4edf4d5ff42f6f7969023a35becd33838c44c56971d",
+  "exact_arithmetic": "fractions.Fraction; Q[zeta_c] via frozen cyclotomic helper",
+  "crt": {
+    "local_gram_entries": 684,
+    "crt_kernel_entries": 7152,
+    "examples": [
+      {
+        "p": 3,
+        "r": 5,
+        "nu": 1,
+        "unit_count": 8
+      },
+      {
+        "p": 3,
+        "r": 5,
+        "nu": 2,
+        "unit_count": 8
+      },
+      {
+        "p": 3,
+        "r": 5,
+        "nu": 14,
+        "unit_count": 8
+      },
+      {
+        "p": 3,
+        "r": 7,
+        "nu": 1,
+        "unit_count": 12
+      },
+      {
+        "p": 3,
+        "r": 7,
+        "nu": 2,
+        "unit_count": 12
+      },
+      {
+        "p": 3,
+        "r": 7,
+        "nu": 20,
+        "unit_count": 12
+      },
+      {
+        "p": 5,
+        "r": 7,
+        "nu": 1,
+        "unit_count": 24
+      },
+      {
+        "p": 5,
+        "r": 7,
+        "nu": 2,
+        "unit_count": 24
+      },
+      {
+        "p": 5,
+        "r": 7,
+        "nu": 34,
+        "unit_count": 24
+      },
+      {
+        "p": 5,
+        "r": 11,
+        "nu": 1,
+        "unit_count": 40
+      },
+      {
+        "p": 5,
+        "r": 11,
+        "nu": 2,
+        "unit_count": 40
+      },
+      {
+        "p": 5,
+        "r": 11,
+        "nu": 54,
+        "unit_count": 40
+      }
+    ]
+  },
+  "projection": {
+    "rational_projection_profiles": 488,
+    "max_support": 5
+  },
+  "h_average": {
+    "parseval_cases": 27,
+    "exact_fourier_terms": 639,
+    "harmonic_and_nonunit_profiles": 936,
+    "adaptive_weight_terms": 71,
+    "examples": [
+      {
+        "c": 15,
+        "seed": 1,
+        "D": 4,
+        "energy": "17/8",
+        "direction_norm_squared_product": "45/8"
+      },
+      {
+        "c": 15,
+        "seed": 2,
+        "D": 4,
+        "energy": "31/4",
+        "direction_norm_squared_product": "15/4"
+      },
+      {
+        "c": 15,
+        "seed": 3,
+        "D": 4,
+        "energy": "137/16",
+        "direction_norm_squared_product": "81/16"
+      },
+      {
+        "c": 21,
+        "seed": 1,
+        "D": 3,
+        "energy": "37/8",
+        "direction_norm_squared_product": "45/8"
+      },
+      {
+        "c": 21,
+        "seed": 2,
+        "D": 3,
+        "energy": "21/4",
+        "direction_norm_squared_product": "15/4"
+      },
+      {
+        "c": 21,
+        "seed": 3,
+        "D": 3,
+        "energy": "73/16",
+        "direction_norm_squared_product": "81/16"
+      },
+      {
+        "c": 35,
+        "seed": 1,
+        "D": 3,
+        "energy": "57/8",
+        "direction_norm_squared_product": "45/8"
+      },
+      {
+        "c": 35,
+        "seed": 2,
+        "D": 3,
+        "energy": "7/2",
+        "direction_norm_squared_product": "15/4"
+      },
+      {
+        "c": 35,
+        "seed": 3,
+        "D": 3,
+        "energy": "81/16",
+        "direction_norm_squared_product": "81/16"
+      }
+    ]
+  },
+  "tensor": {
+    "centered_uniform_marginal_countermodels": 6,
+    "scope": "Abstract deterministic product spaces, not actual prime supports"
+  },
+  "exponents": {
+    "exact_rational_corners": 16,
+    "corners": [
+      {
+        "pi": "9/50",
+        "rho": "33/100",
+        "u": "7/25",
+        "v": "29/100",
+        "G": "51/100",
+        "low1": "33/50",
+        "low2": "39/50",
+        "rankone": "57/100",
+        "nonunit": "9/10",
+        "h0": "2/25",
+        "hshort_stop": "26/25"
+      },
+      {
+        "pi": "9/50",
+        "rho": "33/100",
+        "u": "7/25",
+        "v": "59/200",
+        "G": "51/100",
+        "low1": "133/200",
+        "low2": "313/400",
+        "rankone": "23/40",
+        "nonunit": "181/200",
+        "h0": "17/200",
+        "hshort_stop": "417/400"
+      },
+      {
+        "pi": "9/50",
+        "rho": "33/100",
+        "u": "57/200",
+        "v": "29/100",
+        "G": "51/100",
+        "low1": "133/200",
+        "low2": "313/400",
+        "rankone": "23/40",
+        "nonunit": "181/200",
+        "h0": "17/200",
+        "hshort_stop": "417/400"
+      },
+      {
+        "pi": "9/50",
+        "rho": "33/100",
+        "u": "57/200",
+        "v": "59/200",
+        "G": "51/100",
+        "low1": "67/100",
+        "low2": "157/200",
+        "rankone": "29/50",
+        "nonunit": "91/100",
+        "h0": "9/100",
+        "hshort_stop": "209/200"
+      },
+      {
+        "pi": "9/50",
+        "rho": "7/20",
+        "u": "7/25",
+        "v": "29/100",
+        "G": "53/100",
+        "low1": "33/50",
+        "low2": "81/100",
+        "rankone": "57/100",
+        "nonunit": "23/25",
+        "h0": "1/10",
+        "hshort_stop": "21/20"
+      },
+      {
+        "pi": "9/50",
+        "rho": "7/20",
+        "u": "7/25",
+        "v": "59/200",
+        "G": "53/100",
+        "low1": "133/200",
+        "low2": "13/16",
+        "rankone": "23/40",
+        "nonunit": "37/40",
+        "h0": "21/200",
+        "hshort_stop": "421/400"
+      },
+      {
+        "pi": "9/50",
+        "rho": "7/20",
+        "u": "57/200",
+        "v": "29/100",
+        "G": "53/100",
+        "low1": "133/200",
+        "low2": "13/16",
+        "rankone": "23/40",
+        "nonunit": "37/40",
+        "h0": "21/200",
+        "hshort_stop": "421/400"
+      },
+      {
+        "pi": "9/50",
+        "rho": "7/20",
+        "u": "57/200",
+        "v": "59/200",
+        "G": "53/100",
+        "low1": "67/100",
+        "low2": "163/200",
+        "rankone": "29/50",
+        "nonunit": "93/100",
+        "h0": "11/100",
+        "hshort_stop": "211/200"
+      },
+      {
+        "pi": "1/5",
+        "rho": "33/100",
+        "u": "7/25",
+        "v": "29/100",
+        "G": "53/100",
+        "low1": "67/100",
+        "low2": "39/50",
+        "rankone": "57/100",
+        "nonunit": "9/10",
+        "h0": "1/10",
+        "hshort_stop": "21/20"
+      },
+      {
+        "pi": "1/5",
+        "rho": "33/100",
+        "u": "7/25",
+        "v": "59/200",
+        "G": "53/100",
+        "low1": "27/40",
+        "low2": "313/400",
+        "rankone": "23/40",
+        "nonunit": "181/200",
+        "h0": "21/200",
+        "hshort_stop": "421/400"
+      },
+      {
+        "pi": "1/5",
+        "rho": "33/100",
+        "u": "57/200",
+        "v": "29/100",
+        "G": "53/100",
+        "low1": "27/40",
+        "low2": "313/400",
+        "rankone": "23/40",
+        "nonunit": "181/200",
+        "h0": "21/200",
+        "hshort_stop": "421/400"
+      },
+      {
+        "pi": "1/5",
+        "rho": "33/100",
+        "u": "57/200",
+        "v": "59/200",
+        "G": "53/100",
+        "low1": "17/25",
+        "low2": "157/200",
+        "rankone": "29/50",
+        "nonunit": "91/100",
+        "h0": "11/100",
+        "hshort_stop": "211/200"
+      },
+      {
+        "pi": "1/5",
+        "rho": "7/20",
+        "u": "7/25",
+        "v": "29/100",
+        "G": "11/20",
+        "low1": "67/100",
+        "low2": "81/100",
+        "rankone": "57/100",
+        "nonunit": "23/25",
+        "h0": "3/25",
+        "hshort_stop": "53/50"
+      },
+      {
+        "pi": "1/5",
+        "rho": "7/20",
+        "u": "7/25",
+        "v": "59/200",
+        "G": "11/20",
+        "low1": "27/40",
+        "low2": "13/16",
+        "rankone": "23/40",
+        "nonunit": "37/40",
+        "h0": "1/8",
+        "hshort_stop": "17/16"
+      },
+      {
+        "pi": "1/5",
+        "rho": "7/20",
+        "u": "57/200",
+        "v": "29/100",
+        "G": "11/20",
+        "low1": "27/40",
+        "low2": "13/16",
+        "rankone": "23/40",
+        "nonunit": "37/40",
+        "h0": "1/8",
+        "hshort_stop": "17/16"
+      },
+      {
+        "pi": "1/5",
+        "rho": "7/20",
+        "u": "57/200",
+        "v": "59/200",
+        "G": "11/20",
+        "low1": "17/25",
+        "low2": "163/200",
+        "rankone": "29/50",
+        "nonunit": "93/100",
+        "h0": "13/100",
+        "hshort_stop": "213/200"
+      }
+    ],
+    "upper_corner_exception_fraction": "-29/100",
+    "upper_corner_exception_count": "13/50"
+  },
+  "scope": "Finite algebra, counting and rational scales only; no asymptotic or external-theorem certification."
+}

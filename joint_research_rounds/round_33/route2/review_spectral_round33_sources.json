@@ -1,0 +1,60 @@
+{
+  "round": 33,
+  "route": 2,
+  "type": "independent spectral review",
+  "review": "review_spectral_round33.md",
+  "review_sha256": "1e512c0dd428a2f6991110730965e40136e812b2b44068411677e3ea0fec49a9",
+  "reviewed_main": "../route1/spectral_round33.md",
+  "reviewed_main_sha256": "dde5240102efe82653b765d27989897d21a770a5cab195ac69501d5c16a707c4",
+  "frozen_dependencies": [
+    {
+      "path": "round32/route1/spectral_round32.md",
+      "sha256": "1d805ebb3f7a914e87b3f85c5da6dde0353c0c44cc34d70deb0738729b85c9bd",
+      "read": "canonical F/Q and fixed-time G/E bounds, including source and F-squared price boundaries"
+    },
+    {
+      "path": "round30/route1/spectral_round30.md",
+      "sha256": "b1b519a8f6c85531778a9dc477e176f1d3ae0c580ec5c7c3f271e61cdfbe3d5d",
+      "read": "Sections 1-5 one-sided envelope transfer"
+    },
+    {
+      "path": "round28/route1/spectral_round28.md",
+      "sha256": "7768aa2711c3b3f00cbfb919148c1a111de0af3ae2b3fad873317a028035762d",
+      "read": "Sections 2-6 same-row and cross-row thin determinant graphs, atom lift and rank-one trace"
+    },
+    {
+      "path": "round27/route1/spectral_round27.md",
+      "sha256": "708a4c1597953cd78aa75f2858a7a549109bc412c75b7914f29e22c0c18e9e79",
+      "read": "fixed Fourier/Mellin mode interface previously independently reviewed; R33 checks only new row-mask placement"
+    }
+  ],
+  "primary_sources": [
+    {
+      "authors": "Javier Cilleruelo and Moubariz Z. Garaev",
+      "title": "Congruences involving product of intervals and sets with small multiplicative doubling modulo a prime and applications",
+      "version": "arXiv:1404.5070v2, 2014-08-21",
+      "url": "https://arxiv.org/pdf/1404.5070",
+      "refs": [
+        "turn255195350view0"
+      ],
+      "actually_read": "Theorem 1(i),(ii), Corollary 1, surrounding fraction-counting framework, remark allowing p^{o(1)} doubling",
+      "admitted": "statement and hypothesis audit; no theorem bound admitted for actual prime-square labels",
+      "failure": "exact doubling (m+1)/2 is fixed power for the full true label window"
+    }
+  ],
+  "no_new_external_arithmetic_input": true,
+  "scope": "analytical audit plus independent finite exact diagnostic, not a proof of historical SOURCE or all strong Goldbach",
+  "certificate": {
+    "script": "review_spectral_round33_certificate.py",
+    "json": "review_spectral_round33_certificate.json",
+    "status": "PASS"
+  },
+  "open": [
+    "bad tail output",
+    "SQTAIL",
+    "historical F and complete SOURCE",
+    "unknown modulus weight",
+    "upstream F-squared price",
+    "strong Goldbach"
+  ]
+}

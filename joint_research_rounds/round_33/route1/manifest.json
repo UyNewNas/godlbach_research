@@ -1,0 +1,43 @@
+{
+  "round": 33,
+  "route": 1,
+  "frozen": true,
+  "goldbach": "NOT_PROVED",
+  "files": [
+    {
+      "path": "README.md",
+      "size": 2410,
+      "sha256": "00d64cecbb6fb6fbcce109b4d7a1ffff9a96b3e9cb05b2aa60e9d62e5d35c283"
+    },
+    {
+      "path": "review_conductor_round33.md",
+      "size": 8028,
+      "sha256": "ca771b77a118b60a3a4b7bd92bd32c0ec532c705c01c8c9624d481760cee9fcb"
+    },
+    {
+      "path": "spectral_round33.md",
+      "size": 19124,
+      "sha256": "dde5240102efe82653b765d27989897d21a770a5cab195ac69501d5c16a707c4"
+    },
+    {
+      "path": "spectral_round33_certificate.json",
+      "size": 2005,
+      "sha256": "157b752d7a88f5d58957ed8726898a29b5e100d9ad86812debb2195fc925bada"
+    },
+    {
+      "path": "spectral_round33_certificate.py",
+      "size": 9782,
+      "sha256": "1bf83b52015d373c31e419b38e5f4fd00026faea54d23125fbcf67ca91d6d01b"
+    },
+    {
+      "path": "spectral_round33_sources.json",
+      "size": 8866,
+      "sha256": "3b05dd823cbd119a36ddee4ef2cb20c9c5672f82160d83ba1e28d6ca9cab0654"
+    }
+  ],
+  "excludes": [
+    "manifest.json"
+  ],
+  "main_sha256": "dde5240102efe82653b765d27989897d21a770a5cab195ac69501d5c16a707c4",
+  "root_reviewed_sha256": "c5f99613fafb3ec843683dc63c463056cdc724c2b990c17acd889804aabb6504"
+}

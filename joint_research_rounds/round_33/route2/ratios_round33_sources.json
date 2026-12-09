@@ -1,0 +1,129 @@
+{
+  "round": 33,
+  "route": 2,
+  "date_Asia_Shanghai": "2026-12-08",
+  "main": "ratios_round33.md",
+  "main_sha256": "7c460fe10d6e037ec300f913bcdeece06423f135c44d41c59d9b8203f149f9c2",
+  "search_engine": "system1 only",
+  "skill": "goldbach-research-search; SKILL.md read and prior SOURCES.md retained",
+  "global_refresh": "assigned to root; no independent claim of a new global repository state",
+  "frozen_inputs": [
+    {
+      "path": "round32/route2/ratios_round32.md",
+      "sha256": "0403edfcb30dcec29e70a3fdf17f21d867ef711ef4b37b8aca78232b8057cd8d",
+      "actually_read": "§§1–6 original support, labels, G/J and uniform L1 normalization; core identities treated as frozen"
+    },
+    {
+      "path": "round29/route2/ratios_round29.md",
+      "sha256": "e0f8c8a31f92186f4328942b7a4d1536f360e6918d89dcc06cfa7783328b44da",
+      "actually_read": "§§1–3 actual source and rough-rank lower tail"
+    },
+    {
+      "path": "round27/dependencies/ratios_round23.md",
+      "sha256": "45fd42db1e1f5a6bcea6398a52b512c96753640560d4832efc5c0087febe81ba",
+      "actually_read": "original full small-factor vector, exact cutoff, original w/chi boundary and quantitative product-model limitations"
+    },
+    {
+      "path": "route2/route2_continuation_20261208.md",
+      "actually_read": "rg-based dedup of previous Rayleigh counterexample and its non-original finite delta/y boundary; no re-claim of that old result"
+    }
+  ],
+  "primary_sources": [
+    {
+      "id": "S1",
+      "authors": "Robin Pemantle and Yuval Peres",
+      "title": "Concentration of Lipschitz functionals of determinantal and other strong Rayleigh measures",
+      "version": "arXiv:1108.0687v3, 2013-07-28",
+      "journal": "Combinatorics, Probability and Computing 23 (2014), 140–160",
+      "doi": "10.1017/S0963548313000345",
+      "url": "https://arxiv.org/pdf/1108.0687",
+      "refs": [
+        "turn905263176view0",
+        "turn300335728view0",
+        "turn300335728view1",
+        "turn905263176search1"
+      ],
+      "actually_read": "Definition 2.1, Proposition 2.2, surrounding stochastic dominance and covering definitions",
+      "admitted": "exact covering direction and strong-Rayleigh implies SCP",
+      "not_admitted": "the actual conditional rough-factor law is not assumed SCP, stable, or independent"
+    },
+    {
+      "id": "S2",
+      "authors": "Radoslaw Adamczak and Bartlomiej Polaczyk",
+      "title": "Concentration inequalities for some negatively dependent binary random variables",
+      "version": "published ALEA 20 (2023), 1283–1314; accepted 2023-07-18",
+      "doi": "10.30757/ALEA.v20-48",
+      "url": "https://alea.impa.br/articles/v20/20-48.pdf",
+      "refs": [
+        "turn905263176view1",
+        "turn905263176search4",
+        "turn300335728view2",
+        "turn300335728view3"
+      ],
+      "actually_read": "Definition 2.1, Theorem 2.3, Section 4 modified log-Sobolev and flip-swap stability conditions",
+      "admitted": "precise hypotheses for mechanism audit only",
+      "not_admitted": "no original arithmetic generator or positive log-Sobolev constant supplied"
+    },
+    {
+      "id": "S3",
+      "authors": "Jianzhao Wang, Taoyu Zhu, Xidan Song",
+      "title": "The (1+1.745928) Bound in Goldbach's Problem via a Quadratic Refinement of Chen's Weight",
+      "version": "arXiv:2612.04863v1 submitted 2026-12-03; manuscript dated 2026-12-02",
+      "url": "https://arxiv.org/pdf/2612.04863",
+      "refs": [
+        "turn837163259view0"
+      ],
+      "actually_read": "Abstract, Theorem 1.1, Section 2 exact definitions and counting reduction; introductory distribution input",
+      "statement_audited": {
+        "b": "93241/125000",
+        "D12_liminf_lower": "1.98819",
+        "Db_liminf_lower": "1/400000",
+        "r": "1 or prime",
+        "p_window": "p<N, not the original central window",
+        "weight_reward_exponent_interval": [
+          "31/200",
+          "25/128"
+        ]
+      },
+      "admitted": "statement/version and quantifier check only",
+      "not_admitted": "proper-S2 lower bound, growing core c, full X or original chi; full proof and claimed Lean scope not audited"
+    }
+  ],
+  "queries": [
+    "Chen theorem exactly two prime factors proper semiprime lower bound Goldbach representations least prime factor",
+    "Goldbach prime semiprime small prime factor asymptotic Chen theorem unbalanced semiprimes",
+    "negative dependence strongly Rayleigh conditioned on parity counterexample stochastic covering property insertion deletion",
+    "\"2612.04863\" correction erratum flaw",
+    "\"Pemantle\" \"Peres\" \"Concentration\" \"strong Rayleigh\" arxiv",
+    "\"negative dependence\" \"conditioning\" \"parity\" counterexample strong Rayleigh",
+    "\"Concentration of Lipschitz functionals\" \"erratum\" Pemantle Peres",
+    "\"stochastic covering property\" \"counterexample\" \"conditioning\""
+  ],
+  "negative_query_results": {
+    "latest_Chen_candidate": "no authoritative correction found in this retrieval; third-party machine commentary not used as mathematical evidence",
+    "SCP_paper": "author general papers index mentions an erratum not identified as belonging to the used paper; not attributed to it",
+    "access_failures": [
+      "direct author concentration.pdf open returned error; arXiv v3 read instead",
+      "author Papers.html find returned error"
+    ],
+    "limitation": "absence of a retrieved erratum is not a proof that none exists"
+  },
+  "original_finite_instance": {
+    "N": 1000000,
+    "parameters": "actual t,delta,v,y formulas; strict rational 136<y<137 and delta>1",
+    "support": "full original reflected-prime, central, squarefree and gcd support; complete small-factor vector exactly {3}",
+    "weights": "original log(p) f_delta(m), enclosed by explicit positive bounds after common f_delta(3)",
+    "not_assumed": "original chi/w activity; sufficiently-large threshold; asymptotic TV lower bound"
+  },
+  "new_results": [
+    "antichain plus conditional monotone coupling forces constant rank",
+    "original logarithmic pair-loading bound and adjacent-rank necessary inequality",
+    "eta/ell accuracy boundary for same-support covering proxies",
+    "strict original-parameter finite positive covariance and TV lower bound"
+  ],
+  "open": [
+    "NEXT32-ABS",
+    "original signed fiber energy",
+    "all-N strong Goldbach"
+  ]
+}

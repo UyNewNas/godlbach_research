@@ -1,0 +1,95 @@
+{
+  "round": 33,
+  "date_local": "2026-12-08",
+  "timezone": "Asia/Shanghai",
+  "search_engine": "system1",
+  "Goldbach_proved": false,
+  "third_party_full_text_in_delivery": false,
+  "primary_sources": [
+    {
+      "id": "S1",
+      "authors": "Mark Jerrum; Jung-Bae Son; Prasad Tetali; Eric Vigoda",
+      "title": "Elementary bounds on Poincare and log-Sobolev constants for decomposable Markov chains",
+      "publication": "Annals of Applied Probability 14 (2004), 1741–1765",
+      "doi": "10.1214/105051604000000639",
+      "url": "https://arxiv.org/pdf/math/0503537",
+      "retrieved_ref": "turn870469791view0",
+      "read_scope": "Opened full primary PDF; closely read section 2 definitions and Theorem 1, PDF pp.3–5.",
+      "used_claim": "Block decomposition requires the actual projection-chain flow and its gap as well as restriction-chain gaps.",
+      "application_boundary": "No original-source projection gap is supplied. All R33 algebraic group and incidence identities are proved in the reports."
+    },
+    {
+      "id": "S2",
+      "authors": "Neal Madras; Dana Randall",
+      "title": "Markov chain decomposition for convergence rate analysis",
+      "publication": "Annals of Applied Probability 12 (2002), 581–606",
+      "doi": "10.1214/aoap/1026915617",
+      "url": "https://randall.math.gatech.edu/r-factor.pdf",
+      "retrieved_ref": "turn870469791view1",
+      "read_scope": "Opened author-hosted full PDF; closely read equations (1)–(8), Theorem 1.1, and section 1.2 error note, PDF pp.2–4 and 9–10.",
+      "used_claim": "Overlap-chain transitions depend on actual overlap mass. For factor stars the overlap is the actual joint edge.",
+      "correction_scope": "The paper explicitly reports an error in a 1996 three-coloring application. This is not represented as an error in the 2002 state-decomposition theorem.",
+      "application_boundary": "Original-prime overlap mass is not replaced by terminal-only support or by abstract graph connectivity."
+    },
+    {
+      "id": "S3",
+      "authors": "Jianzhao Wang; Taoyu Zhu; Xidan Song",
+      "title": "The (1 + 1.745928) Bound in Goldbach's Problem via a Quadratic Refinement of Chen's Weight",
+      "identifier": "arXiv:2612.04863v1",
+      "submission_date": "2026-12-03",
+      "manuscript_date": "2026-12-02",
+      "url": "https://arxiv.org/pdf/2612.04863",
+      "retrieved_ref": "turn870469791view2",
+      "read_scope": "Opened full primary PDF; interface-only check of Theorem 1.1 and section 2 counting definitions, PDF pp.2–3.",
+      "used_claim": "The stated relative-factor count permits r=1 and ranges over p<N.",
+      "application_boundary": "Not audited as a full proof and not admitted as an original six-role, central fine-window, weighted pair-supply input. No numerical budget changed."
+    }
+  ],
+  "targeted_queries": [
+    "\"Elementary bounds on Poincare and log-Sobolev constants for decomposable Markov chains\" pdf",
+    "\"Markov chain decomposition for convergence rate analysis\" Madras Randall pdf",
+    "\"Elementary bounds\" \"decomposable Markov chains\" erratum correction",
+    "\"Jerrum\" \"Son\" \"Tetali\" \"Vigoda\" \"decomposable\" correction erratum",
+    "\"Madras\" \"Randall\" \"decomposition\" \"error\" 2002 1996"
+  ],
+  "negative_search_findings": {
+    "S1": "No source-specific formal correction was identified in this search. This is not evidence that no correction exists.",
+    "S2": "The primary 2002 PDF itself contains a warning about the older three-coloring application; the reported scope is kept separate from the theorem used."
+  },
+  "local_frozen_sources": [
+    {
+      "path": "../prior_round32/route3/p7_round32.md",
+      "sha256": "583ae2a66b4c37d81c4394118d225d389509608c2419b3e6e54d65c0b3f0e1b8",
+      "use": "Exact original reconstruction, original-weight definition, six short and two wide type bounds."
+    },
+    {
+      "path": "../prior_round32/route3/quaternion_round32.md",
+      "sha256": "624256dc096725ebe327deda0e14a2722f75a3ff59b8d2c7454880aa7a7054a3",
+      "use": "Original P/S2 box, weight, same-kernel shear and finite arithmetic diagnostic data."
+    }
+  ],
+  "new_report_hashes": {
+    "p7_round33.md": "bd4eed48d29ff33cc93a1b04e709547ba1321f5844488a1b9000efc677685f9d",
+    "quaternion_round33.md": "3fe215cde33c9c41db1ac468b6c9b7e066279a10ae4672188dcb8bd8e83c1279"
+  },
+  "independent_ratios_review": {
+    "main_report": "../route2/ratios_round33.md",
+    "main_sha256": "7c460fe10d6e037ec300f913bcdeece06423f135c44d41c59d9b8203f149f9c2",
+    "review_report": "review_ratios_round33.md",
+    "review_sha256": "2635375e7dd20ea2f1ccbdc2f46835bc95d381818faf6d5858c332d4807850ce",
+    "status": "PASS",
+    "primary_interfaces_opened": [
+      {
+        "url": "https://arxiv.org/pdf/1108.0687",
+        "ref": "turn808557377view0",
+        "scope": "Definition 2.1; Proposition 2.2; stochastic domination and covering direction"
+      },
+      {
+        "url": "https://alea.impa.br/articles/v20/20-48.pdf",
+        "ref": "turn808557377view1",
+        "scope": "Definition 2.1; Theorem 2.3"
+      }
+    ],
+    "boundary": "Finite-fiber and conditional theorem review; no original chi activity, ABS, or Goldbach proof."
+  }
+}

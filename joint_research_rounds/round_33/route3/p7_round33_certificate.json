@@ -1,0 +1,420 @@
+{
+  "status": "PASS",
+  "round": 33,
+  "branch": "P5/P7",
+  "main_report_sha256": "bd4eed48d29ff33cc93a1b04e709547ba1321f5844488a1b9000efc677685f9d",
+  "prior_report_sha256": "583ae2a66b4c37d81c4394118d225d389509608c2419b3e6e54d65c0b3f0e1b8",
+  "directed_closure_checks": 12,
+  "signed_group_cases": [
+    {
+      "fixed": "B",
+      "invariants": {
+        "N": 5658852,
+        "g": 5658852,
+        "u": 1,
+        "v": -2,
+        "M": 1,
+        "C": 2264023,
+        "key": [
+          2411,
+          5,
+          7,
+          5658852,
+          1,
+          -2
+        ]
+      },
+      "directed_edges": [
+        {
+          "start": [
+            35311,
+            31,
+            5,
+            2411,
+            11,
+            7
+          ],
+          "target": [
+            4483,
+            199,
+            5,
+            2411,
+            71,
+            7
+          ],
+          "t": 73033,
+          "h": -11377,
+          "s": -12,
+          "r": "-1/471571",
+          "k": 367,
+          "reverse_t": 11377
+        },
+        {
+          "start": [
+            35311,
+            31,
+            5,
+            2411,
+            11,
+            7
+          ],
+          "target": [
+            1879,
+            367,
+            5,
+            2411,
+            131,
+            7
+          ],
+          "t": 73033,
+          "h": -6169,
+          "s": -24,
+          "r": "-2/471571",
+          "k": 199,
+          "reverse_t": 6169
+        },
+        {
+          "start": [
+            4483,
+            199,
+            5,
+            2411,
+            71,
+            7
+          ],
+          "target": [
+            35311,
+            31,
+            5,
+            2411,
+            11,
+            7
+          ],
+          "t": 11377,
+          "h": -73033,
+          "s": 12,
+          "r": "1/471571",
+          "k": 367,
+          "reverse_t": 73033
+        },
+        {
+          "start": [
+            4483,
+            199,
+            5,
+            2411,
+            71,
+            7
+          ],
+          "target": [
+            1879,
+            367,
+            5,
+            2411,
+            131,
+            7
+          ],
+          "t": 11377,
+          "h": -6169,
+          "s": -12,
+          "r": "-1/471571",
+          "k": 31,
+          "reverse_t": 6169
+        },
+        {
+          "start": [
+            1879,
+            367,
+            5,
+            2411,
+            131,
+            7
+          ],
+          "target": [
+            35311,
+            31,
+            5,
+            2411,
+            11,
+            7
+          ],
+          "t": 6169,
+          "h": -73033,
+          "s": 24,
+          "r": "2/471571",
+          "k": 199,
+          "reverse_t": 73033
+        },
+        {
+          "start": [
+            1879,
+            367,
+            5,
+            2411,
+            131,
+            7
+          ],
+          "target": [
+            4483,
+            199,
+            5,
+            2411,
+            71,
+            7
+          ],
+          "t": 6169,
+          "h": -11377,
+          "s": 12,
+          "r": "1/471571",
+          "k": 31,
+          "reverse_t": 11377
+        }
+      ],
+      "formal_weight_coefficients": {
+        "0": {
+          "pair_coefficient": 2,
+          "triple_coefficient": 1,
+          "return_coefficient": 1
+        },
+        "1": {
+          "pair_coefficient": 2,
+          "triple_coefficient": 1,
+          "return_coefficient": 1
+        },
+        "2": {
+          "pair_coefficient": 2,
+          "triple_coefficient": 1,
+          "return_coefficient": 1
+        }
+      }
+    },
+    {
+      "fixed": "A",
+      "invariants": {
+        "N": 5658852,
+        "g": 5658852,
+        "u": -2,
+        "v": 1,
+        "M": 1,
+        "C": -2264023,
+        "key": [
+          2411,
+          7,
+          5,
+          5658852,
+          -2,
+          1
+        ]
+      },
+      "directed_edges": [
+        {
+          "start": [
+            2411,
+            11,
+            7,
+            35311,
+            31,
+            5
+          ],
+          "target": [
+            2411,
+            71,
+            7,
+            4483,
+            199,
+            5
+          ],
+          "t": -73033,
+          "h": 11377,
+          "s": 12,
+          "r": "1/471571",
+          "k": -367,
+          "reverse_t": -11377
+        },
+        {
+          "start": [
+            2411,
+            11,
+            7,
+            35311,
+            31,
+            5
+          ],
+          "target": [
+            2411,
+            131,
+            7,
+            1879,
+            367,
+            5
+          ],
+          "t": -73033,
+          "h": 6169,
+          "s": 24,
+          "r": "2/471571",
+          "k": -199,
+          "reverse_t": -6169
+        },
+        {
+          "start": [
+            2411,
+            71,
+            7,
+            4483,
+            199,
+            5
+          ],
+          "target": [
+            2411,
+            11,
+            7,
+            35311,
+            31,
+            5
+          ],
+          "t": -11377,
+          "h": 73033,
+          "s": -12,
+          "r": "-1/471571",
+          "k": -367,
+          "reverse_t": -73033
+        },
+        {
+          "start": [
+            2411,
+            71,
+            7,
+            4483,
+            199,
+            5
+          ],
+          "target": [
+            2411,
+            131,
+            7,
+            1879,
+            367,
+            5
+          ],
+          "t": -11377,
+          "h": 6169,
+          "s": 12,
+          "r": "1/471571",
+          "k": -31,
+          "reverse_t": -6169
+        },
+        {
+          "start": [
+            2411,
+            131,
+            7,
+            1879,
+            367,
+            5
+          ],
+          "target": [
+            2411,
+            11,
+            7,
+            35311,
+            31,
+            5
+          ],
+          "t": -6169,
+          "h": 73033,
+          "s": -24,
+          "r": "-2/471571",
+          "k": -199,
+          "reverse_t": -73033
+        },
+        {
+          "start": [
+            2411,
+            131,
+            7,
+            1879,
+            367,
+            5
+          ],
+          "target": [
+            2411,
+            71,
+            7,
+            4483,
+            199,
+            5
+          ],
+          "t": -6169,
+          "h": 11377,
+          "s": -12,
+          "r": "-1/471571",
+          "k": -31,
+          "reverse_t": -11377
+        }
+      ],
+      "formal_weight_coefficients": {
+        "0": {
+          "pair_coefficient": 2,
+          "triple_coefficient": 1,
+          "return_coefficient": 1
+        },
+        "1": {
+          "pair_coefficient": 2,
+          "triple_coefficient": 1,
+          "return_coefficient": 1
+        },
+        "2": {
+          "pair_coefficient": 2,
+          "triple_coefficient": 1,
+          "return_coefficient": 1
+        }
+      }
+    }
+  ],
+  "group_caps": [
+    {
+      "window": "P7",
+      "type": "12;31",
+      "group_cap": 2
+    },
+    {
+      "window": "P7",
+      "type": "23;31",
+      "group_cap": 2
+    },
+    {
+      "window": "P7",
+      "type": "32;11",
+      "group_cap": 2
+    },
+    {
+      "window": "P7",
+      "type": "33;21",
+      "group_cap": 3
+    },
+    {
+      "window": "P5",
+      "type": "11;32",
+      "group_cap": 2
+    },
+    {
+      "window": "P5",
+      "type": "12;31",
+      "group_cap": 2
+    },
+    {
+      "window": "P5",
+      "type": "21;33",
+      "group_cap": 2
+    },
+    {
+      "window": "P5",
+      "type": "31;23",
+      "group_cap": 3
+    }
+  ],
+  "finite_examples_validate_original_fine_boxes": false,
+  "finite_examples_validate_global_unique_t": false,
+  "original_weighted_singleton_mass_estimated": false,
+  "Goldbach_proved": false
+}

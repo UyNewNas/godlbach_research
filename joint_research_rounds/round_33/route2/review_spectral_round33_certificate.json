@@ -1,0 +1,68 @@
+{
+  "status": "PASS",
+  "reviewed_source_sha256": "dde5240102efe82653b765d27989897d21a770a5cab195ac69501d5c16a707c4",
+  "reviewed_source_relative": "../route1/spectral_round33.md",
+  "scope": "exact finite diagnostics, with asymptotic source and Fourier conditions reviewed analytically",
+  "rectangular": {
+    "exact_rectangular_rank_one_checks": 333,
+    "diagonal_is_exactly_zero_for_disjoint_rows": true
+  },
+  "thin_graph": {
+    "actual_finite_prime_label_atoms": 16,
+    "disjoint_row_thin_edges": 2,
+    "maximum_rectangular_degrees": [
+      1,
+      1
+    ],
+    "exact_rank_one_graph_Cauchy_verified": true,
+    "profile": "positive rational constant-time diagnostic amplitudes",
+    "asymptotic_tail_energy_not_claimed": true
+  },
+  "cap_and_saturation": {
+    "exact_complex_cap_cases": 70,
+    "compatible_mass_profiles": [
+      {
+        "n": 16,
+        "k": 2,
+        "cubic_saturation_ratio": "70444997/10319560704"
+      },
+      {
+        "n": 32,
+        "k": 4,
+        "cubic_saturation_ratio": "77854483/10903552000"
+      },
+      {
+        "n": 64,
+        "k": 4,
+        "cubic_saturation_ratio": "53369722125/7068069134336"
+      },
+      {
+        "n": 128,
+        "k": 8,
+        "cubic_saturation_ratio": "54655684875/7157537308672"
+      }
+    ]
+  },
+  "square_doubling": {
+    "exact_prime_square_product_set_cases": 36,
+    "largest_case": {
+      "p": 100003,
+      "prime_labels": 46,
+      "product_set_size": 1081
+    }
+  },
+  "exponents": {
+    "good_from_bad_hard": "317/200",
+    "good_from_all_high_hard": "763/480",
+    "cap_interface_stop": "69/40",
+    "next_low_mode_gate": "639/400",
+    "all_prices_retain_V_nu_squared": true
+  },
+  "open": [
+    "bad tail output",
+    "SQTAIL",
+    "historical source identity",
+    "full SOURCE",
+    "strong Goldbach"
+  ]
+}

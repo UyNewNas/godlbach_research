@@ -1,0 +1,23 @@
+{
+  "status": "PASS",
+  "reviewed_main_sha256": "7c460fe10d6e037ec300f913bcdeece06423f135c44d41c59d9b8203f149f9c2",
+  "method": "independent prime-product generation of 3q and 3rs, not author SPF enumeration",
+  "original_parameter_enclosure": "rational series implementation audited in review; author enclosure hard-bound to main version",
+  "fiber_size": 4131,
+  "rank_counts": {
+    "1": 3058,
+    "2": 1073
+  },
+  "cells_11_10_01_00": [
+    1,
+    23,
+    18,
+    4089
+  ],
+  "actual_weight_covariance_lower": "4801391910002/32730016870900881",
+  "same_support_MCC_TV_lower": "2334848/10642023",
+  "actual_w_chi_positivity_assumed": false,
+  "finite_data_proves_all_N_theorem": false,
+  "ABS_proved": false,
+  "Goldbach_proved": false
+}
