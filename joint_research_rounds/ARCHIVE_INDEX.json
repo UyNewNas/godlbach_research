@@ -4549,6 +4549,75 @@
           "sha256": "0d1e21e3452b30299bc885e53803a98b6f3b76374e8f14e54d4716ca77e7d695"
         }
       ]
+    },
+    {
+      "round": 49,
+      "status": "NOT_PROVED",
+      "parent_round": 48,
+      "parent_directory": "prior_round48",
+      "new_file_count": 10,
+      "files": [
+        {
+          "within_round_path": "Goldbach_Round49_20261209.md",
+          "archive_path": "joint_research_rounds/round_49/Goldbach_Round49_20261209.md",
+          "bytes": 835,
+          "sha256": "bceafb9e670b71e51dde7896c9f8310ea35b05c5e18cd4cb500e8566dd523477"
+        },
+        {
+          "within_round_path": "route1/spectral_round49_1.md",
+          "archive_path": "joint_research_rounds/round_49/route1/spectral_round49_1.md",
+          "bytes": 7486,
+          "sha256": "625af8d5a5db2404e9df2be8ee1c991219788483e481b2e7a488d1dd66e965b0"
+        },
+        {
+          "within_round_path": "route1/check.js",
+          "archive_path": "joint_research_rounds/round_49/route1/check.js",
+          "bytes": 1815,
+          "sha256": "191a0d8b4105870605c952f16b7e709cfff900f2c182023b7df58e2a6ac8aeec"
+        },
+        {
+          "within_round_path": "route1/verification.json",
+          "archive_path": "joint_research_rounds/round_49/route1/verification.json",
+          "bytes": 550,
+          "sha256": "b79182fbb05ce1b1cbfa70fdc7f4969bc5efb9aee8f20e3ad082d9e82ec17180"
+        },
+        {
+          "within_round_path": "route2/ratios_round49_2.md",
+          "archive_path": "joint_research_rounds/round_49/route2/ratios_round49_2.md",
+          "bytes": 6151,
+          "sha256": "1f1d62ab80b8d2d6be579935481b12a1230c91d303fd8ac8a6bf55d7b3cbbe1f"
+        },
+        {
+          "within_round_path": "route2/check.js",
+          "archive_path": "joint_research_rounds/round_49/route2/check.js",
+          "bytes": 2687,
+          "sha256": "9d16bf17e4e723700096a3acc3822f40c50b5468b8df54ffc20a05dd9b834d11"
+        },
+        {
+          "within_round_path": "route2/verification.json",
+          "archive_path": "joint_research_rounds/round_49/route2/verification.json",
+          "bytes": 377,
+          "sha256": "963771b6d938d1146219462ace1b5434e9288d40d71e81965c910ef46e57e344"
+        },
+        {
+          "within_round_path": "stopping_signals_round49.json",
+          "archive_path": "joint_research_rounds/round_49/stopping_signals_round49.json",
+          "bytes": 2288,
+          "sha256": "c7d41dbb2968bfb12735166c7195031919495ee672ec735d3417634534d41adc"
+        },
+        {
+          "within_round_path": "SUBROUNDS.json",
+          "archive_path": "joint_research_rounds/round_49/SUBROUNDS.json",
+          "bytes": 556,
+          "sha256": "8c6c7895e5f6f97fe6801df77958d629324de6733534c7c6c501507544e5364c"
+        },
+        {
+          "within_round_path": "manifest_round49.json",
+          "archive_path": "joint_research_rounds/round_49/manifest_round49.json",
+          "bytes": 1564,
+          "sha256": "ba71106f41108ed2dcf728d797bbc2edfac84d18900ace866bcfa5c1b9e41c94"
+        }
+      ]
     }
   ]
 }

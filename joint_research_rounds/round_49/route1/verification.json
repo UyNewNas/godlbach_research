@@ -1,0 +1,15 @@
+{
+  "status": "PASS_FINITE_DIAGNOSTICS_ONLY",
+  "linear_count_cases": 28224,
+  "actual_integer_solutions_counted": 13120,
+  "primitive_solution_cases": 6376,
+  "harmonic_shell_cases": 100,
+  "log_exponents": {
+    "pointwise": "Delta/log X",
+    "counting_L2_squared": "Delta^2 log X",
+    "fourth": "Delta^4/log X",
+    "chosen_Delta": "log^(1/5) X",
+    "saving": "log^(-1/5) X"
+  },
+  "note": "integer determinant checks and shell counting (floating tolerance only for auxiliary harmonic diagnostic); not a verification of analytic asymptotics"
+}

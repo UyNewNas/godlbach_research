@@ -1,0 +1,58 @@
+{
+  "round": 49,
+  "status": "NOT_PROVED",
+  "parent": "2660fe3d9fac54715b35ddbec32f8388c9713161",
+  "resource_priority": {
+    "spectral": 60,
+    "ratios": 40,
+    "meaning": "research emphasis; not measured compute"
+  },
+  "subrounds": [
+    {
+      "id": "49.1",
+      "route": "spectrum",
+      "results": [
+        "full-row nonzero 0<|delta|<=log^(1/5) X counting fourth O(log^(-1/5) X), including genuine k1=k2=1; no effective-length assumption",
+        "uniform Delta^4/log X physical fourth via fixed d,h linear count and log-free additive sieve"
+      ],
+      "scope": "fixed canonical separable smooth windows, recovered R42 weight and original full-row Q; historical binding OPEN",
+      "open": [
+        "remaining short-content nonzero source, positive-power delta/s",
+        "historical SOURCE and all original external conditions"
+      ],
+      "stop": "retain R45–48; stop optimizing paid zero, effective-length and small log delta domains; no claim of full nonzero payment",
+      "restart": "actual remaining signed nonzero physical estimates or verified historical mapping with remaining consumers"
+    },
+    {
+      "id": "49.2",
+      "route": "Ratios",
+      "results": [
+        "joint fixed-core two-long-variable rectangular Selberg main quadratic form exactly tensorizes; arbitrary joint weights cannot improve product optimum on same support"
+      ],
+      "new_paid_original_ABS_obligations": 0,
+      "open": [
+        "original ABS, actual B coverage, T4^sep/V^-",
+        "signed fiber energy"
+      ],
+      "stop": "retain R42–48; no substitute targets or new necessary conditions as payment; stop joint coefficient optimization on same rectangular support",
+      "restart": "unchanged original fixed-N weighted arithmetic supply paying ABS or original deficit/correlation"
+    }
+  ],
+  "frozen": [
+    {
+      "id": "37.3",
+      "route": "conductor"
+    },
+    {
+      "id": "37.4",
+      "route": "P5/P7"
+    },
+    {
+      "id": "37.5",
+      "route": "quaternion/actual prime graph"
+    }
+  ],
+  "frozen_restart_file": "../round_37/stopping_signals_round37_3_5.json",
+  "verification": "Executed finite diagnostics on both routes; no Lean, independent review or global proof.",
+  "old_rounds_37_50": "cancelled history not inherited"
+}

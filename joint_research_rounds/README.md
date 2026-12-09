@@ -6,7 +6,7 @@
 
 ## 最新归档
 
-当前可恢复的联合轮次为 **24—48**。最新：[第 48 轮](round_48/Goldbach_Round48_20261209.md) · [48.1 谱线](round_48/route1/spectral_round48_1.md) · [48.2 Ratios](round_48/route2/ratios_round48_2.md) · [停止与重开](round_48/stopping_signals_round48.json)。[第 37 轮子轮次清单](round_37/SUBROUNDS.json) 原样保留，37.3–37.5 依原条件冻结。取消的旧 37–50 不继承。
+当前可恢复的联合轮次为 **24—49**。最新：[第 49 轮](round_49/Goldbach_Round49_20261209.md) · [49.1 谱线](round_49/route1/spectral_round49_1.md) · [49.2 Ratios](round_49/route2/ratios_round49_2.md) · [停止与重开](round_49/stopping_signals_round49.json)。[第 37 轮子轮次清单](round_37/SUBROUNDS.json) 原样保留，37.3–37.5 依原条件冻结。取消的旧 37–50 不继承。
 
 ## 编号与旧分支的关系
 

@@ -1,0 +1,8 @@
+{
+  "status": "PASS_FINITE_DIAGNOSTICS_ONLY",
+  "actual_local_root_product_cases": 306,
+  "one_dimensional_stationarity_cases": 102,
+  "tensor_stationarity_coordinate_cases": 3264,
+  "positive_coordinate_perturbations": 357,
+  "note": "exact BigInt rational finite checks of the tensor main-form calculation; no asymptotic upper bound with matching constant, no ABS payment"
+}
