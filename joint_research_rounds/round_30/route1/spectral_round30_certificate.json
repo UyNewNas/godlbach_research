@@ -1,0 +1,105 @@
+{
+  "status": "PASS",
+  "one_sided": {
+    "nonempty_exact_H1_tests": 1728,
+    "empty_tests": 864,
+    "noncommuting_P_Q_cases": 720,
+    "arithmetic": "fractions.Fraction; radical bound checked by exact squaring only after its sign is known"
+  },
+  "original_low_mode": {
+    "exact_high_row_inequalities": 15,
+    "actual_cost_counterfamilies": [
+      {
+        "m": 4,
+        "all_rows_high": true,
+        "actual_L_squared_lower_bound": "2999994000003/1000006000009"
+      },
+      {
+        "m": 8,
+        "all_rows_high": true,
+        "actual_L_squared_lower_bound": "6999986000007/1000014000049"
+      },
+      {
+        "m": 16,
+        "all_rows_high": true,
+        "actual_L_squared_lower_bound": "2999994000003/200006000045"
+      }
+    ]
+  },
+  "kernel_obstruction": {
+    "prime": 11,
+    "threshold": 1,
+    "tail_atoms": [
+      [
+        [
+          2,
+          13
+        ],
+        [
+          3,
+          14
+        ]
+      ],
+      [
+        [
+          5,
+          16
+        ],
+        [
+          6,
+          17
+        ]
+      ]
+    ],
+    "main_atom": [
+      [
+        1,
+        12
+      ],
+      [
+        2,
+        13
+      ]
+    ],
+    "hard_column": [
+      0,
+      1
+    ],
+    "aggregate_tail": 0,
+    "masked_cross": -1,
+    "Schur_norm": 1,
+    "rank": 1,
+    "scope": "Actual integer congruence geometry only; no claim of a true Lambda-mu asymptotic counterexample."
+  },
+  "envelope_comparison": {
+    "K_values": [
+      "1",
+      "4",
+      "9",
+      "25"
+    ],
+    "linear_K_pairing_scaling": true
+  },
+  "exponents": {
+    "local_QI_exponent": "763/480",
+    "margin": "1/96",
+    "admitted_grid_points": 88,
+    "rejected_grid_points": 236,
+    "exact_gate": [
+      "eta+chi<1/80",
+      "6eta+chi<1/16"
+    ]
+  },
+  "frozen_sources": {
+    "R29_sha256": "70f967acaa74941559dbb1f703ecb8b7fa3a27a20995c46898589cbe952364b6",
+    "R28_sha256": "7768aa2711c3b3f00cbfb919148c1a111de0af3ae2b3fad873317a028035762d"
+  },
+  "main_sha256": "b1b519a8f6c85531778a9dc477e176f1d3ae0c580ec5c7c3f271e61cdfbe3d5d",
+  "certificate_sha256": "4e851b867f4c94492f7af5d9583d79682e7f3a1c101d506db410d3e5145872b7",
+  "limitations": [
+    "No actual arithmetic envelope balance is inferred from the finite examples.",
+    "No main-side mother estimate or arbitrary Schur-factor admission is assumed.",
+    "K_X, L_X, actual nu and remaining source components are not certified here.",
+    "Goldbach and the conductor moment remain unproved."
+  ]
+}

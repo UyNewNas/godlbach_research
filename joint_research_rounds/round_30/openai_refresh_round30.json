@@ -1,0 +1,70 @@
+{
+  "round": 30,
+  "checked_date": "2026-12-08",
+  "timezone": "Asia/Shanghai",
+  "repository": "https://github.com/openai/math",
+  "head": "231fff3d84657fd4e36282e32c099d048bbe6b68",
+  "head_committer_time": "2026-12-05T01:03:54Z",
+  "head_changed_from_round29": false,
+  "readme": {
+    "read": "full",
+    "characters": 4411,
+    "blob_sha": "4b7858421d783b3dcb43c37a180c09949526ffe9"
+  },
+  "history": {
+    "read": "full",
+    "characters": 7119,
+    "blob_sha": "dd08e5ea6d80eeb57df1906b93d2f94e20286370"
+  },
+  "contents": {
+    "characters": 652637,
+    "blob_sha": "4437c312534cbac5a213f2025c677db21a009a77",
+    "coverage": "Mechanism scan: Schur multipliers, spectral independence, martingales, reciprocal/Kloosterman sums, large sieve, nonbacktracking, restricted isometry, conditional coordinate sweeps; matching descriptions inspected. No full-corpus audit.",
+    "broad_pattern_hit_count": 37,
+    "retained_candidate_paths": [
+      "preprints/Conditional-coordinate-sweeps-and-analytic-transfer-September-26-2026",
+      "preprints/A-uniform-Hilbert-transform-estimate-for-Lipschitz-directions-September-25-2026"
+    ],
+    "admission": "No new manuscript admitted. Coordinate sweeps were read in R28; an analytic directional transform does not itself supply the fixed arithmetic weighted source."
+  },
+  "no_new_openai_manuscript_admitted": true,
+  "new_external_primary": {
+    "pascadi": {
+      "id": "arXiv:2611.34917v1",
+      "date": "2026-11-25",
+      "url": "https://arxiv.org/pdf/2611.34917",
+      "read": "Theorems 1.1, 1.2, 4.1; Corollary 4.9 with proof and relevant surrounding discussion. Full spectral proof not independently audited.",
+      "refs": [
+        "turn820388838view2",
+        "turn541094849view0",
+        "turn541094849view1"
+      ]
+    },
+    "wu_xi": {
+      "id": "arXiv:1603.07060v5",
+      "date": "2021-04-19",
+      "url": "https://arxiv.org/pdf/1603.07060",
+      "read": "Introduction, amiability examples, factorization constraints in Theorems 4.3/6.2 and section5.3; addendum purpose checked. No imported full interval-to-prime-product transfer.",
+      "refs": [
+        "turn156289759view0",
+        "turn431763864view1",
+        "turn431763864view3"
+      ]
+    }
+  },
+  "external_status": {
+    "rh_grh": {
+      "url": "https://www.math.uwaterloo.ca/~mrubinst/alpoge_claude_grh/",
+      "ref": "turn820388838view0",
+      "scope": "Official page refreshed; no new Goldbach input or local kernel run."
+    },
+    "spectral_bridge": {
+      "url": "https://shoal.club/shoal/goldbach-spectral-bridge/issues/16",
+      "ref": "turn820388838view1",
+      "status": "OPEN",
+      "scope": "Converse criterion submissions do not supply the analytic limit."
+    }
+  },
+  "goldbach_proved": false,
+  "lean_kernel_run": false
+}

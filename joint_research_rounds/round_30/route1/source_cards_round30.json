@@ -1,0 +1,224 @@
+{
+  "round": 30,
+  "route": "spectral",
+  "date": "2026-12-08",
+  "timezone": "Asia/Shanghai",
+  "main": "spectral_round30.md",
+  "status": "New one-sided envelope transfer and local hard tail-main bound; global SOURCE and Goldbach remain open.",
+  "skill": {
+    "package": "goldbach-research-search:goldbach-research-search",
+    "scope": "Precise gap admission, primary sources and reverse/version checks. Global OpenAI/RH refresh delegated to parent."
+  },
+  "new_results": [
+    {
+      "id": "R30-ONE-SIDED",
+      "statement": "Original block Q and original F give a rectangular pair bound K sqrt(2 A_w E_tail), with A_p=||P F^-1/2 Q P F^1/2||_{infty->2}.",
+      "evidence": "Self-contained analytic proof in main Section 2; finite exact H1 diagnostic."
+    },
+    {
+      "id": "R30-QI-CROSS",
+      "statement": "For the declared near-delta true-prime matching source, original F>=matching envelope and original Q=I blocks, the hard tail-main pairing with any fixed row selector has exponent 763/480.",
+      "evidence": "Section 3 transfers only the frozen tail mother bound; Section 4 rechecks rectangular thin difference with unchanged F,Q,w."
+    },
+    {
+      "id": "R30-PARAMETER-GATE",
+      "statement": "If K<<X^eta and L_Q<<X^chi, the proved cost has a strict admissible region eta+chi<1/80 and 6eta+chi<1/16, for bounded actual V_nu.",
+      "evidence": "Algebra in Section 5; fractions certificate."
+    },
+    {
+      "id": "R30-KERNEL-STOP",
+      "statement": "An aggregate-only bound requires annihilation of the aggregation kernels. A true-congruence rectangular hard mask of rank one and Schur norm one fails this condition.",
+      "evidence": "Finite-dimensional proof and explicit integer geometry, Sections 6.1-6.2. Not a true-Lambda-mu asymptotic counterexample."
+    }
+  ],
+  "primary_cards": [
+    {
+      "id": "DOUGLAS1966",
+      "author": "R. G. Douglas",
+      "title": "On majorization, factorization, and range inclusion of operators on Hilbert space",
+      "version": "Proceedings of the AMS 17 (1966), 413-415",
+      "doi": "10.1090/S0002-9939-1966-0203464-1",
+      "url": "https://home.agh.edu.pl/~rudol/Operat/DouglasFactorizationLemma.pdf",
+      "tool": "mcp__codex_apps__search_service_web_run",
+      "refs": [
+        "turn374188835view0"
+      ],
+      "read": "All three pages, especially Theorem 1.",
+      "precise_content": "For bounded Hilbert-space operators, range inclusion, AA*<=lambda^2 BB*, and factorization A=BC are equivalent with norm control.",
+      "mechanism": "Translate an alleged energy bound into factorization through the original row aggregation.",
+      "mapping": "Main Theorem 30.2 is independently proved in finite dimensions; rectangular kernel conditions are kept.",
+      "limitations": "No infinite-dimensional implication from kernel containment alone. Publisher URL failed; original-paper university mirror was read.",
+      "decision": "admitted mechanism, self-contained local specialization"
+    },
+    {
+      "id": "CHRISTENSEN2026",
+      "author": "Erik Christensen",
+      "title": "The Schur multiplier norm and its dual norm",
+      "version": "arXiv:2505.24670v2; official revision metadata 2026-04-25",
+      "metadata_discrepancy": "The actual v2 HTML also shows author-text date August 24, 2026. Both are recorded without inventing an explanation.",
+      "url": "https://arxiv.org/html/2505.24670v2",
+      "version_url": "https://arxiv.org/abs/2505.24670",
+      "tool": "mcp__codex_apps__search_service_web_run",
+      "refs": [
+        "turn298149288view1",
+        "turn374188835view1"
+      ],
+      "read": "Theorems 2.1 and 2.2, Corollary 2.3 and their adjacent proofs.",
+      "precise_content": "A self-adjoint matrix has Schur norm <=1 iff a positive P with diagonal <=1 satisfies -P<=M<=P; associated signed positive decomposition.",
+      "mechanism": "Permits signed Schur symbols without falsely imposing positivity on M itself.",
+      "mapping": "A small Schur norm still does not make a symbol descend through the original row aggregation; explicit norm-one countercheck in Section 6.",
+      "limitations": "The allowed atomic factors and their original arithmetic energy estimates must still be supplied. No whole-paper proof audit.",
+      "decision": "factorization description admitted; insufficient alone for S29-MASK"
+    },
+    {
+      "id": "BHATIA",
+      "author": "Rajendra Bhatia",
+      "title": "Positive Definite Matrices, Chapter 1",
+      "version": "Official Princeton University Press chapter",
+      "url": "https://assets.press.princeton.edu/chapters/s8445.pdf",
+      "tool": "mcp__codex_apps__search_service_web_run",
+      "refs": [
+        "turn298149288view2"
+      ],
+      "read": "Revisited positive-block and Schur-multiplier sections, following the R29 reading.",
+      "precise_content": "Positive block and Schur-factorization norm statements require their stated hypotheses.",
+      "mapping": "Used as norm/positivity audit background; the weighted block infinity-to-two lemma is proved directly here.",
+      "decision": "background admitted, no free PSD assumption"
+    },
+    {
+      "id": "PASCADI-AUDIT",
+      "author": "Alexandru Pascadi",
+      "title": "Sums of Kloosterman fractions and applications",
+      "version": "arXiv:2611.34917v1, 2026-11-25",
+      "url": "https://arxiv.org/pdf/2611.34917",
+      "tool": "mcp__codex_apps__search_service_web_run",
+      "refs": [
+        "turn633163016view0",
+        "turn168678864view0",
+        "turn168678864view1",
+        "turn363646967view0",
+        "turn363646967view1"
+      ],
+      "read": "For independent conductor audit only: Theorem 4.1, equations (4.1)-(4.3), Corollary 4.9 and adjacent proof.",
+      "mapping": "Verified the actual level-dependent W condition and arbitrary nonzero common numerator estimate used in root's conductor R30.",
+      "limitations": "No original closed-walk to Maass-source transform was proved. No audit of the entire external spectral proof.",
+      "decision": "stated theorem admission checked, source bridge remains open"
+    }
+  ],
+  "reverse_checks": [
+    {
+      "query": "triangular truncation norm Schur multipliers correction erratum finite dimension",
+      "result": "No new theorem used solely from search snippets."
+    },
+    {
+      "query": "\"Norm optimal factorizations of scalar and block matrices\" erratum correction",
+      "result": "Official arXiv:2211.00591v2 is withdrawn as of 2023-01-12; author says expansion will be split into two differently titled articles. Not treated as a mathematical refutation.",
+      "official_url": "https://arxiv.org/abs/2211.00591",
+      "ref": "turn275377153view0"
+    },
+    {
+      "query": "\"2505.24670\" correction erratum",
+      "result": "No authoritative erratum changing the read theorem was retrieved; absence of hits is not a correctness certificate."
+    },
+    {
+      "query": "\"Douglas\" \"factorization\" \"kernel\" \"closed range\" counterexample",
+      "result": "The manuscript retains finite dimension for the kernel-only criterion; no infinite-dimensional closed-range hypothesis is silently omitted."
+    }
+  ],
+  "retrieval_limits": [
+    {
+      "item": "Kwapien-Pelczynski, The main triangle projection in matrix spaces and its applications (1970)",
+      "url": "https://www.impan.pl/en/publishing-house/journals-and-series/studia-mathematica/all/34/1/97410/the-main-triangle-projection-in-matrix-spaces-and-its-applications",
+      "refs": [
+        "turn275377153view2",
+        "turn298149288view3"
+      ],
+      "status": "Official bibliographic page read; download endpoint failed. No claim that the full paper was read."
+    },
+    {
+      "item": "Douglas original publisher PDF",
+      "url": "https://www.ams.org/proc/1966-017-02/S0002-9939-1966-0203464-1/S0002-9939-1966-0203464-1.pdf",
+      "ref": "turn298149288view0",
+      "status": "Failed; original-paper university-hosted reprint used."
+    },
+    {
+      "item": "Christensen arXiv:2211.00591v2 PDF",
+      "ref": "turn275377153view1",
+      "status": "Withdrawn/no current PDF. Old search-summary theorem not used."
+    }
+  ],
+  "local_dependencies": [
+    {
+      "path": "prior_round29/route1/spectral_round29.md",
+      "role": "Frozen high-row centered-source interface and its open mask/source obligations.",
+      "sha256": "70f967acaa74941559dbb1f703ecb8b7fa3a27a20995c46898589cbe952364b6"
+    },
+    {
+      "path": "prior_round29/prior_round28/route1/spectral_round28.md",
+      "role": "Exact hard mask, original F/Q/w, thin graph and R39 amplitude normalization.",
+      "sha256": "7768aa2711c3b3f00cbfb919148c1a111de0af3ae2b3fad873317a028035762d"
+    },
+    {
+      "path": "prior_round29/prior_round28/prior_round27/route1/spectral_round27.md",
+      "role": "Actual fixed-mode averaged tail mother estimate and theta^-5/2 cost.",
+      "sha256": "708a4c1597953cd78aa75f2858a7a549109bc412c75b7914f29e22c0c18e9e79"
+    },
+    {
+      "path": "prior_round29/prior_round28/prior_round27/prior_round26/prior_round25/round24/spectral_round24.md",
+      "role": "Original admissible physical multipliers and unmasked tail mother bound.",
+      "sha256": "7599c5cc69ca491b7e07c03a3546e2a175bd272292aa42c87d44573dbf63ff46"
+    },
+    {
+      "path": "prior_round29/prior_round28/prior_round27/prior_round26/route1/spectral_round26.md",
+      "role": "Exact inverse-square-root original low mode and limits of its use.",
+      "sha256": "b34efaec94609b791da68cfae9b27c2de29afd549268a348e0a647a294b9df1a"
+    },
+    {
+      "path": "prior_round29/prior_round28/route1/source_snapshots/route1_round_35_remote_20261208.md",
+      "role": "Historical original envelope sum and rank-one projection structure.",
+      "sha256": "c774aab8a9e1b9739f9abec5feeac79ef7e9b1c94ce6003cc332ba45bccc17c8"
+    },
+    {
+      "path": "prior_round29/prior_round28/prior_round27/prior_round26/prior_round25/round24/spectral_source_snapshots/route1_round_39_poisson_appendix.md",
+      "role": "Declared actual matching source and arbitrary actual nu.",
+      "sha256": "dd3c1a551f1ead7295e8807a3eac7c483fcbc2a499b5c6e9da88b91a1ad20809"
+    }
+  ],
+  "boundary": {
+    "original_F": "K_X is measured against the actual original complete F, not a reconstructed matching envelope.",
+    "original_Q": "Block diagonal in p; no change to the low mode or renormalization after row deletion.",
+    "row_selector": "Applied in the original sampled row space before Q; never inserted into the common mother coefficients.",
+    "true_source": "The new local mixed estimate covers true-prime labels and internal nonzero |delta|<=Delta. Prime-power matching and other source components remain open.",
+    "global": "No Goldbach proof and no new conductor absolute-budget deduction."
+  },
+  "main_sha256": "b1b519a8f6c85531778a9dc477e176f1d3ae0c580ec5c7c3f271e61cdfbe3d5d",
+  "conductor_review": {
+    "path": "review_conductor_round30.md",
+    "target_sha256": "77d561acf4295908341d4edd36f00ae1fbc61f4d49a681e715dd48ced4c7dc64"
+  },
+  "certificate_sha256": "4e851b867f4c94492f7af5d9583d79682e7f3a1c101d506db410d3e5145872b7",
+  "certificate_result_sha256": "210a3729b1c0b329ab3a7dc2e9ad0b50ee47dece4e1435b7542ddd945965ecc8",
+  "finalized": true,
+  "independent_review": {
+    "status": "PASS",
+    "reviewed_main_sha256": "b1b519a8f6c85531778a9dc477e176f1d3ae0c580ec5c7c3f271e61cdfbe3d5d",
+    "files": [
+      {
+        "path": "../route2/review_spectral_round30.md",
+        "sha256": "4f499b99d0bca20fbdda7152a7e3915a4a16b2d1653d39a31468846e48044a6f",
+        "bytes": 8579
+      },
+      {
+        "path": "../route2/review_spectral_round30_certificate.py",
+        "sha256": "45581f5810ddda91031ffbfa9f61e416f697ffc402f7c3ba52dd8c0352dbb67e",
+        "bytes": 9766
+      },
+      {
+        "path": "../route2/review_spectral_round30_certificate.json",
+        "sha256": "f67d3c7f9a257e555a89995cc168f3a8e74d015de84cd1a0860581871f890ccf",
+        "bytes": 1334
+      }
+    ],
+    "scope": "New one-sided interface and admitted fixed modes; no certification of original K, lowmode, nu or complete SOURCE."
+  }
+}

@@ -1,0 +1,118 @@
+{
+  "status": "PASS",
+  "round": 30,
+  "branch": "quaternion",
+  "Goldbach_proved": false,
+  "original_joint_positive_asymptotic_proved": false,
+  "finite_diagnostic_is_large_N_original_fine_window_supply": false,
+  "source": {
+    "N": 100308,
+    "d": 29,
+    "e": 31,
+    "super_support": [
+      {
+        "k": 1399,
+        "n": 1927,
+        "factors": [
+          41,
+          47
+        ],
+        "weight": 1,
+        "original_first_indicator": 1
+      },
+      {
+        "k": 1523,
+        "n": 1811,
+        "factors": [
+          1811
+        ],
+        "weight": 1,
+        "original_first_indicator": 1
+      },
+      {
+        "k": 1585,
+        "n": 1753,
+        "factors": [
+          1753
+        ],
+        "weight": 1,
+        "original_first_indicator": 0
+      },
+      {
+        "k": 1709,
+        "n": 1637,
+        "factors": [
+          1637
+        ],
+        "weight": 1,
+        "original_first_indicator": 1
+      }
+    ],
+    "actual_mass": 3
+  },
+  "roughness_check": "Exact rational atanh intervals prove 5 < exp(sqrt(log(2N/3))) < 29.",
+  "endpoint_permutation_count": 24,
+  "center_preserving_permutations": [
+    [
+      0,
+      1,
+      2,
+      3
+    ]
+  ],
+  "factor_graph": {
+    "left_prime_slots": [
+      37,
+      41,
+      43
+    ],
+    "right_prime_slots": [
+      37,
+      41,
+      43,
+      47,
+      53
+    ],
+    "residue_c0": 13,
+    "edges": [
+      [
+        41,
+        47
+      ]
+    ],
+    "incidence_rank": 1,
+    "edge_count": 1,
+    "leaf_elimination": [
+      {
+        "leaf": [
+          "L",
+          41
+        ],
+        "edge": [
+          41,
+          47
+        ]
+      }
+    ]
+  },
+  "moment_check": {
+    "T": 4,
+    "A": 3,
+    "positive_probability": "3/4",
+    "moments": {
+      "1": "3/4",
+      "2": "3/4",
+      "3": "3/4",
+      "4": "3/4",
+      "5": "3/4",
+      "6": "3/4",
+      "7": "3/4",
+      "8": "3/4"
+    },
+    "cauchy_bound": "3/4",
+    "zero_weight_branch": "handled without division"
+  },
+  "prior_report_sha256": "bede8bf856d0b937cb35b429b5608e1f133cefbfd5d9471cbf3baf8f1a6ee79d",
+  "prior_report_hash_checked": true,
+  "source_sha256": "ea62b415898c20200f10cbc738e07389c25ccbde9479c7d1b1c087ef300ec15d"
+}

@@ -1,0 +1,262 @@
+{
+  "status": "PASS",
+  "round": 30,
+  "branch": "P5/P7",
+  "proof_scope": "All-center divisor filter; unique first t if G_H>2T; N=2P corollary; eight forced-role prime filters.",
+  "original_window_supply_proved": false,
+  "Goldbach_proved": false,
+  "finite_endpoint_examples_are_original_fine_window_examples": false,
+  "residue_checks": 329,
+  "N_2P_diagnostic": {
+    "N": 49222,
+    "filter": {
+      "small_divisors": [
+        1,
+        2
+      ],
+      "L_H": 2,
+      "G_H": 24611,
+      "residue": 99,
+      "candidates": [
+        99
+      ]
+    },
+    "g": 49222,
+    "M": 1,
+    "u": 1,
+    "v": -2,
+    "reconstructed": [
+      {
+        "A": 19,
+        "Y": 31,
+        "B": 601,
+        "Z": 11,
+        "s": 12,
+        "k": 9,
+        "h": -639,
+        "r": "6/24611"
+      }
+    ],
+    "rejected_prime_divisors": [
+      {
+        "Z": 3,
+        "reason": "s not a nonzero even integer",
+        "s": "68/5"
+      }
+    ]
+  },
+  "general_center_diagnostic": {
+    "N": 3584476860370,
+    "filter": {
+      "small_divisors": [
+        1,
+        2,
+        5,
+        7,
+        10,
+        14,
+        35,
+        70
+      ],
+      "L_H": 70,
+      "G_H": 51206812291,
+      "residue": 213789,
+      "candidates": [
+        213789
+      ]
+    }
+  },
+  "role_table": {
+    "P7": {
+      "remaining_necessary_types": 12,
+      "global_tau": "1249/2000",
+      "forced_types": [
+        {
+          "type": "12;31",
+          "fixed": "B",
+          "outer_roles": [
+            1,
+            2
+          ],
+          "middle_roles": [
+            3,
+            1
+          ],
+          "unchanged_roles": [
+            2,
+            3
+          ],
+          "rho": "6787/200000",
+          "tau": "4321/10000",
+          "target_lower_exponent": "77/250",
+          "target_prime_candidates_at_most": 1,
+          "excluded_prime_count": 2,
+          "strict_exponent_gap": "1839/10000"
+        },
+        {
+          "type": "23;31",
+          "fixed": "B",
+          "outer_roles": [
+            2,
+            3
+          ],
+          "middle_roles": [
+            3,
+            1
+          ],
+          "unchanged_roles": [
+            1,
+            2
+          ],
+          "rho": "3083/20000",
+          "tau": "11043/20000",
+          "target_lower_exponent": "77/250",
+          "target_prime_candidates_at_most": 1,
+          "excluded_prime_count": 2,
+          "strict_exponent_gap": "1277/20000"
+        },
+        {
+          "type": "32;11",
+          "fixed": "B",
+          "outer_roles": [
+            3,
+            2
+          ],
+          "middle_roles": [
+            1,
+            1
+          ],
+          "unchanged_roles": [
+            2,
+            3
+          ],
+          "rho": "9987/200000",
+          "tau": "4321/10000",
+          "target_lower_exponent": "19/50",
+          "target_prime_candidates_at_most": 1,
+          "excluded_prime_count": 2,
+          "strict_exponent_gap": "3279/10000"
+        },
+        {
+          "type": "33;21",
+          "fixed": "B",
+          "outer_roles": [
+            3,
+            3
+          ],
+          "middle_roles": [
+            2,
+            1
+          ],
+          "unchanged_roles": [
+            1,
+            2
+          ],
+          "rho": "4843/20000",
+          "tau": "11043/20000",
+          "target_lower_exponent": "11/50",
+          "target_prime_candidates_at_most": 2,
+          "excluded_prime_count": 3,
+          "strict_exponent_gap": "2157/20000"
+        }
+      ]
+    },
+    "P5": {
+      "remaining_necessary_types": 16,
+      "global_tau": "2443/4000",
+      "forced_types": [
+        {
+          "type": "11;32",
+          "fixed": "A",
+          "outer_roles": [
+            1,
+            1
+          ],
+          "middle_roles": [
+            3,
+            2
+          ],
+          "unchanged_roles": [
+            2,
+            3
+          ],
+          "rho": "201/1250",
+          "tau": "7123/20000",
+          "target_lower_exponent": "3901/20000",
+          "target_prime_candidates_at_most": 1,
+          "excluded_prime_count": 2,
+          "strict_exponent_gap": "679/20000"
+        },
+        {
+          "type": "12;31",
+          "fixed": "A",
+          "outer_roles": [
+            1,
+            2
+          ],
+          "middle_roles": [
+            3,
+            1
+          ],
+          "unchanged_roles": [
+            2,
+            3
+          ],
+          "rho": "17/20000",
+          "tau": "7123/20000",
+          "target_lower_exponent": "71/200",
+          "target_prime_candidates_at_most": 1,
+          "excluded_prime_count": 2,
+          "strict_exponent_gap": "7077/20000"
+        },
+        {
+          "type": "21;33",
+          "fixed": "B",
+          "outer_roles": [
+            2,
+            1
+          ],
+          "middle_roles": [
+            3,
+            3
+          ],
+          "unchanged_roles": [
+            1,
+            2
+          ],
+          "rho": "509/4000",
+          "tau": "11543/20000",
+          "target_lower_exponent": "3221/10000",
+          "target_prime_candidates_at_most": 1,
+          "excluded_prime_count": 2,
+          "strict_exponent_gap": "1341/20000"
+        },
+        {
+          "type": "31;23",
+          "fixed": "B",
+          "outer_roles": [
+            3,
+            1
+          ],
+          "middle_roles": [
+            2,
+            3
+          ],
+          "unchanged_roles": [
+            1,
+            2
+          ],
+          "rho": "5097/20000",
+          "tau": "11543/20000",
+          "target_lower_exponent": "389/2000",
+          "target_prime_candidates_at_most": 2,
+          "excluded_prime_count": 3,
+          "strict_exponent_gap": "127/20000"
+        }
+      ]
+    }
+  },
+  "prior_report_sha256": "75ef253da892fa669568e0b42ecec4bb77c508b0dbe43b4cbbb383c7be99b010",
+  "prior_report_hash_checked": true,
+  "source_sha256": "8279a232db19213254aa5709318a819bce931c00c0c1027e0d671767fc5e9474"
+}

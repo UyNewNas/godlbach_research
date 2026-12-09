@@ -1,0 +1,125 @@
+{
+  "round": 30,
+  "route": "Ratios / true signed fibre residual",
+  "read_date": "2026-12-08",
+  "timezone": "Asia/Shanghai",
+  "main_file": "ratios_round30.md",
+  "main_sha256": "4ef473382cf51c1b1d5deaf8ca2a7ff7f40ed43338e4e42d3a25aaf0cefe67f2",
+  "status": "Original signed fibre energy and strong Goldbach remain OPEN",
+  "upstream_frozen_files": [
+    {
+      "path_from_research_work": "round29/route2/ratios_round29.md",
+      "sha256": "e0f8c8a31f92186f4328942b7a4d1536f360e6918d89dcc06cfa7783328b44da",
+      "read_scope": "R30 reread exact source and target, positive moment/rough layer statements, signed kappa peeling and coupling boundary",
+      "used_only_as_paid_input": ["actual-to-product edge L1 comparison", "bounded rare-layer deletion", "rough count around log u", "kappa selected primes above y"]
+    },
+    {
+      "path_from_research_work": "round28/route2/ratios_round28.md",
+      "sha256": "25d4105d31cd2540d81228ea014fe92f749e4bee603281978245615d74906536",
+      "read_scope": "Previously independently established actual heat-bath fibre formula and bounded L2-to-energy continuity; inherited through frozen R29"
+    },
+    {
+      "path_from_research_work": "round27/route2/ratios_round27.md",
+      "sha256": "b777895106e83dfc0180064a6d05c8d7af9e5fd132f1ce58ddbd036d0a522a97",
+      "read_scope": "Previously established product Dirichlet bridge and single-coordinate central-support obstruction; not claimed new in R30"
+    }
+  ],
+  "primary_sources": [
+    {
+      "id": "S1",
+      "authors": "Sourav Chatterjee",
+      "title": "Stein's method for concentration inequalities",
+      "version_read": "arXiv math/0604352v2, 15 Sep 2006",
+      "publication": "Probability Theory and Related Fields 138 (2007), 305-321; DOI 10.1007/s00440-006-0029-y",
+      "url": "https://arxiv.org/pdf/math/0604352",
+      "web_refs": ["turn905040057view0", "turn553630328view0", "turn102337133view1"],
+      "actually_read": "Theorem 1.5 at PDF p5, precise conditional drift and antisymmetry assumptions; proof identity (6) at p12; adjacent examples for scope",
+      "admitted": "Exact exchangeability/antisymmetry integration identity, independently proved for finite actual source",
+      "not_admitted": "No original arithmetic centering, witness construction, witness cost or rough sign independence supplied by the theorem"
+    },
+    {
+      "id": "S2",
+      "authors": "Thomas Zaslavsky",
+      "title": "Signed Graphs and Geometry",
+      "version_read": "arXiv 1303.2770v1, 12 Mar 2013",
+      "url": "https://arxiv.org/pdf/1303.2770",
+      "web_refs": ["turn553630328view1", "turn757227259view1"],
+      "actually_read": "Section 2.2 switching definition, Proposition 2.5 and proof; Corollary 2.7 on balance",
+      "admitted": "Switching preserves closed-walk signs; full matrix, weighted diagonal-insertion and nonbacktracking identities independently derived in R30",
+      "not_admitted": "No unverified matroid assertion from 1982 original; no random-sign cancellation"
+    },
+    {
+      "id": "S3",
+      "authors": "Charles Bordenave, Marc Lelarge, Laurent Massoulie",
+      "title": "Non-backtracking spectrum of random graphs: community detection and non-regular Ramanujan graphs",
+      "version_read": "arXiv 1501.06087v2, 22 Apr 2015",
+      "publication": "Annals of Probability 46(1) (2018), 1-71; DOI 10.1214/16-AOP1142",
+      "url": "https://arxiv.org/pdf/1501.06087",
+      "web_refs": ["turn757227259view0", "turn215380703view1", "turn588229608view1", "turn588229608view2"],
+      "actually_read": "Section 3.1 theorem excerpt; Section 3.2 model definition with independent edges and positive regularity; local graph exploration/coupling excerpts around PDF p41",
+      "admitted": "None of the random graph asymptotic spectral conclusions to the arithmetic source",
+      "not_admitted": "Actual same-N reflected-prime factor graph has no verified independent-edge or local branching approximation; pure original Mobius ratio twist is a deterministic conjugacy"
+    },
+    {
+      "id": "S4",
+      "authors": "Zongchen Chen, Kuikui Liu, Eric Vigoda",
+      "title": "Optimal Mixing of Glauber Dynamics: Entropy Factorization via High-Dimensional Expansion",
+      "version_read": "arXiv 2011.02075v4, 23 Mar 2023",
+      "url": "https://arxiv.org/pdf/2011.02075",
+      "publisher_url": "https://epubs.siam.org/doi/10.1137/21M1443340",
+      "web_refs": ["turn624946150view0", "turn158499825view0", "turn791559916search0"],
+      "actually_read": "Assumption 1.8 total connectedness; Definitions 1.9-1.11 conditioned marginal bound/influence/spectral independence; Theorem 1.12 and Remark 1.14",
+      "admitted": "Only a precisely scoped candidate interface for a future actual larger-block chain",
+      "not_admitted": "No actual conditioned marginal or spectral-independence constants. Complete prime-bit single-site support graph has no nontrivial moves; two-bit moves inside a fixed X fibre preserve rough parity. Fast mixing alone does not center the original arithmetic observable."
+    },
+    {
+      "id": "S5",
+      "authors": "Thomas Zaslavsky",
+      "title": "Other Matroids on Graphs and Signed, Gain, and Biased Graphs: author bibliography selection",
+      "url": "https://people.math.binghamton.edu/zaslav/Bsg/bsg-matroids.pdf",
+      "web_refs": ["turn215380703view0", "turn624946150view1", "turn588229608search8"],
+      "actually_read": "Author's 1982a Signed graphs entry around PDF p33: 1983 erratum, erroneous original Theorem 5.1(f,g), partial and later full corrections",
+      "admitted": "Correction metadata and the author's description of affected matroid statements",
+      "not_admitted": "The original 1983 erratum itself was not read in full; its contents beyond the author's description are not inferred"
+    }
+  ],
+  "negative_and_correction_searches": [
+    {
+      "query": "\"Stein's method for concentration inequalities\" Chatterjee erratum correction",
+      "engine": "system1",
+      "result_scope": "Author publication record and subsequent related papers; no displayed correction to the exact identity used. This is not a claim that no correction exists.",
+      "refs": ["turn588229608search0", "turn588229608search2"]
+    },
+    {
+      "query": "\"Zaslavsky\" \"Signed graphs\" \"1982\" \"Errata\"",
+      "engine": "system1",
+      "result_scope": "Detected 1983 erratum and read author's affected-statement description; avoided those matroid claims.",
+      "refs": ["turn588229608search7", "turn588229608search8", "turn624946150view1"]
+    },
+    {
+      "query": "\"Non-backtracking spectrum of random graphs\" erratum correction Bordenave",
+      "engine": "system1",
+      "result_scope": "Found journal and author publication records, no displayed dedicated correction; random-graph theorems not admitted to arithmetic source regardless.",
+      "refs": ["turn588229608search9", "turn588229608search5"]
+    },
+    {
+      "query": "\"Optimal Mixing of Glauber Dynamics\" \"erratum\" OR \"correction\" Chen Liu Vigoda",
+      "engine": "system1",
+      "result_scope": "Read v4 and publisher statement; v4 Remark 1.14 registers later improved constants, preserving substantive assumptions.",
+      "refs": ["turn791559916search0", "turn158499825view0"]
+    }
+  ],
+  "new_results_classification": [
+    "Exact original-amplitude conditional parity projection and sharp stationary-drift residual lower bound",
+    "Quantitative parity leakage versus antisymmetric witness cost, including exact fibrewise optimum",
+    "Actual support restriction for one/two-bit factor updates, with a genuine same-N three-bit example",
+    "Exact diagonal conjugacy stop for original Mobius ratio graph/nonbacktracking twists, including original diagonal amplitudes"
+  ],
+  "limitations": [
+    "No arithmetic lower bound on O_N or B_N is asserted",
+    "No change of the original w, kappa or chi in the manuscript",
+    "No all-w impossibility theorem substituted for the fixed original source",
+    "Optimal conditional resampling is a sharpness device, not a computationally paid new arithmetic theorem",
+    "No Lean, remote, or frozen R29 modifications"
+  ]
+}

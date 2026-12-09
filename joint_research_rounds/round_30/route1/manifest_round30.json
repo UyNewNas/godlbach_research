@@ -1,0 +1,106 @@
+{
+  "round": 30,
+  "route": "route1",
+  "status": "frozen-local-deliverables",
+  "main_sha256": "b1b519a8f6c85531778a9dc477e176f1d3ae0c580ec5c7c3f271e61cdfbe3d5d",
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 2159,
+      "sha256": "a72262ee67b12395ac1947fb2655ec87be74ea3ac19de409ec910bc9f3e5175d"
+    },
+    {
+      "path": "review_conductor_round30.md",
+      "bytes": 7320,
+      "sha256": "5b7a0de93a76987b7671a296163cba4fae09bdb2c9871ae2e5604cebcdf72bbd"
+    },
+    {
+      "path": "source_cards_round30.json",
+      "bytes": 12110,
+      "sha256": "8e1b40d372bceebfa087d6afedb3be7023f46e035d4cca7d94b0f33bb13e4556"
+    },
+    {
+      "path": "spectral_round30.md",
+      "bytes": 23384,
+      "sha256": "b1b519a8f6c85531778a9dc477e176f1d3ae0c580ec5c7c3f271e61cdfbe3d5d"
+    },
+    {
+      "path": "spectral_round30_certificate.json",
+      "bytes": 2481,
+      "sha256": "210a3729b1c0b329ab3a7dc2e9ad0b50ee47dece4e1435b7542ddd945965ecc8"
+    },
+    {
+      "path": "spectral_round30_certificate.py",
+      "bytes": 8490,
+      "sha256": "4e851b867f4c94492f7af5d9583d79682e7f3a1c101d506db410d3e5145872b7"
+    }
+  ],
+  "frozen_dependencies": [
+    {
+      "path": "prior_round29/route1/spectral_round29.md",
+      "role": "Frozen high-row centered-source interface and its open mask/source obligations.",
+      "sha256": "70f967acaa74941559dbb1f703ecb8b7fa3a27a20995c46898589cbe952364b6"
+    },
+    {
+      "path": "prior_round29/prior_round28/route1/spectral_round28.md",
+      "role": "Exact hard mask, original F/Q/w, thin graph and R39 amplitude normalization.",
+      "sha256": "7768aa2711c3b3f00cbfb919148c1a111de0af3ae2b3fad873317a028035762d"
+    },
+    {
+      "path": "prior_round29/prior_round28/prior_round27/route1/spectral_round27.md",
+      "role": "Actual fixed-mode averaged tail mother estimate and theta^-5/2 cost.",
+      "sha256": "708a4c1597953cd78aa75f2858a7a549109bc412c75b7914f29e22c0c18e9e79"
+    },
+    {
+      "path": "prior_round29/prior_round28/prior_round27/prior_round26/prior_round25/round24/spectral_round24.md",
+      "role": "Original admissible physical multipliers and unmasked tail mother bound.",
+      "sha256": "7599c5cc69ca491b7e07c03a3546e2a175bd272292aa42c87d44573dbf63ff46"
+    },
+    {
+      "path": "prior_round29/prior_round28/prior_round27/prior_round26/route1/spectral_round26.md",
+      "role": "Exact inverse-square-root original low mode and limits of its use.",
+      "sha256": "b34efaec94609b791da68cfae9b27c2de29afd549268a348e0a647a294b9df1a"
+    },
+    {
+      "path": "prior_round29/prior_round28/route1/source_snapshots/route1_round_35_remote_20261208.md",
+      "role": "Historical original envelope sum and rank-one projection structure.",
+      "sha256": "c774aab8a9e1b9739f9abec5feeac79ef7e9b1c94ce6003cc332ba45bccc17c8"
+    },
+    {
+      "path": "prior_round29/prior_round28/prior_round27/prior_round26/prior_round25/round24/spectral_source_snapshots/route1_round_39_poisson_appendix.md",
+      "role": "Declared actual matching source and arbitrary actual nu.",
+      "sha256": "dd3c1a551f1ead7295e8807a3eac7c483fcbc2a499b5c6e9da88b91a1ad20809"
+    }
+  ],
+  "external_review": {
+    "status": "PASS",
+    "reviewed_main_sha256": "b1b519a8f6c85531778a9dc477e176f1d3ae0c580ec5c7c3f271e61cdfbe3d5d",
+    "files": [
+      {
+        "path": "../route2/review_spectral_round30.md",
+        "sha256": "4f499b99d0bca20fbdda7152a7e3915a4a16b2d1653d39a31468846e48044a6f",
+        "bytes": 8579
+      },
+      {
+        "path": "../route2/review_spectral_round30_certificate.py",
+        "sha256": "45581f5810ddda91031ffbfa9f61e416f697ffc402f7c3ba52dd8c0352dbb67e",
+        "bytes": 9766
+      },
+      {
+        "path": "../route2/review_spectral_round30_certificate.json",
+        "sha256": "f67d3c7f9a257e555a89995cc168f3a8e74d015de84cd1a0860581871f890ccf",
+        "bytes": 1334
+      }
+    ],
+    "scope": "New one-sided interface and admitted fixed modes; no certification of original K, lowmode, nu or complete SOURCE."
+  },
+  "conductor_review": {
+    "path": "review_conductor_round30.md",
+    "target_sha256": "77d561acf4295908341d4edd36f00ae1fbc61f4d49a681e715dd48ced4c7dc64"
+  },
+  "boundaries": [
+    "Goldbach remains unproved.",
+    "Original K_X, L_X, V_nu and the remaining SOURCE are not assumed paid.",
+    "No frozen prior round, remote repository, or Lean source changed."
+  ]
+}

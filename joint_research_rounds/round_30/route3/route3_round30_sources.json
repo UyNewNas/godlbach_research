@@ -1,0 +1,81 @@
+{
+  "round": 30,
+  "branch": "route3",
+  "date": "2026-12-08",
+  "timezone": "Asia/Shanghai",
+  "status": "Local derivations and specified-mechanism stopping results only; no original joint prime supply.",
+  "original_sources": [
+    {
+      "id": "R29-P",
+      "path": "../prior_round29/route3/p7_round29.md",
+      "sha256": "75ef253da892fa669568e0b42ecec4bb77c508b0dbe43b4cbbb383c7be99b010",
+      "read_scope": "Single-divisor criterion; exact gcd; primitive endpoint assumptions; eight forced-label types and original necessary exponent envelopes.",
+      "consumed": "No previous budget recharged."
+    },
+    {
+      "id": "R29-Q",
+      "path": "../prior_round29/route3/quaternion_round29.md",
+      "sha256": "bede8bf856d0b937cb35b429b5608e1f133cefbfd5d9471cbf3baf8f1a6ee79d",
+      "read_scope": "Actual original integer line and role weights; nonconstant graph dual; finite N=100308 diagnostic; existing Fréchet-input stopping result.",
+      "consumed": "No new lower bound for D_p is assumed."
+    }
+  ],
+  "primary_papers": [
+    {
+      "id": "P30-S1",
+      "author": "Alexandru Pascadi",
+      "title": "Sums of Kloosterman fractions and applications",
+      "version": "arXiv:2611.34917v1, 2026-11-25",
+      "url": "https://arxiv.org/pdf/2611.34917",
+      "abstract_url": "https://arxiv.org/abs/2611.34917",
+      "read_scope": "Corollary 1.5 and Theorem 5.3, including determinant-equation proof in Section 5.3.",
+      "web_refs": [
+        "turn970265225view0",
+        "turn730903914view2",
+        "turn730903914view3"
+      ],
+      "imported_scope": "Two arbitrary coefficient sequences and two smooth weights, all four variables at a common scale. Small determinant error exponent 11/12.",
+      "admission_status": "Not admitted to all four original prime coordinates or anisotropic original fine windows. No every-center original-source positive lower bound extracted.",
+      "negative_query": "\"Sums of Kloosterman fractions and applications\" Pascadi correction erratum",
+      "negative_search_result": "No formal correction affecting the read interface was retrieved. Non-primary automated review pages were not used as mathematical evidence.",
+      "publication_status": "preprint"
+    },
+    {
+      "id": "Q30-S1",
+      "authors": [
+        "Persi Diaconis",
+        "Bernd Sturmfels"
+      ],
+      "title": "Algebraic algorithms for sampling from conditional distributions",
+      "journal": "Annals of Statistics 26(1) (1998), 363–397",
+      "doi": "10.1214/aos/1030563990",
+      "url": "https://doi.org/10.1214/aos/1030563990",
+      "author_institution_pdf": "https://www.math.ucdavis.edu/~deloera/MISC/LA-BIBLIO/trunk/Diaconis/Diaconis8.pdf",
+      "read_scope": "Published page 367, Markov basis definition; pages 375–376, Theorem 3.1 and its proof. Original scanned PDF read via page extraction/OCR.",
+      "web_refs": [
+        "turn730903914view0",
+        "turn115986745search13",
+        "turn115986745search14"
+      ],
+      "imported_scope": "A move must preserve the stated sufficient statistic and connect the actual nonnegative-integer fiber; relation to binomial ideals.",
+      "admission_status": "Used to formulate the actual factor-margin fiber. The forest zero-kernel result is proved independently by leaf elimination; no external mixing theorem supplies original joint prime mass.",
+      "negative_query": "\"Algebraic algorithms for sampling from conditional distributions\" erratum correction",
+      "negative_search_result": "No formal correction affecting the stated interface was retrieved. Corrections to unrelated papers were not attributed to this one.",
+      "reading_intermediates_in_delivery": false
+    }
+  ],
+  "new_results": [
+    "G_H=N/lcm{m|N,m<=H} gives one necessary residue for t; G_H>2T gives at most one t.",
+    "For N=2P and original sufficient threshold, M=1/2 collapse to that same unique t; eight forced-label types have at most one or two prime-factor target candidates.",
+    "Actual fixed-label S2 factor graph splits by complementary residues; an original odd-prime factor interval of diameter <2d makes a forest.",
+    "All factor-margin-preserving real/integer moves vanish on that forest.",
+    "The specified original role-indicator sampler has every positive integer moment A/T; its zero-threshold second-moment bound is exactly the unknown first moment."
+  ],
+  "no_claims": [
+    "No Goldbach proof",
+    "No new original joint mass constant",
+    "No whole-type exclusion beyond frozen 12/16",
+    "No general impossibility of all switching or moment methods",
+    "No old budget debit"
+  ]
+}

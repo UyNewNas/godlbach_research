@@ -1,0 +1,189 @@
+{
+  "concentration": {
+    "full_congruence_hits": 692,
+    "integer_zero_no_hits": 0,
+    "nonresonant_configurations": 7131,
+    "resonant_example": {
+      "a": 1,
+      "all_levels": [
+        3,
+        5,
+        7,
+        9,
+        11,
+        13,
+        15,
+        17,
+        19,
+        21,
+        23,
+        25,
+        27,
+        29,
+        31,
+        33,
+        35,
+        37,
+        39,
+        41,
+        43,
+        45,
+        47,
+        49,
+        51,
+        53,
+        55,
+        57,
+        59,
+        61,
+        63,
+        65,
+        67,
+        69,
+        71,
+        73,
+        75,
+        77,
+        79,
+        81
+      ],
+      "b": 2,
+      "c": 8,
+      "total": 40,
+      "x": 5,
+      "y": -3
+    }
+  },
+  "denominator_reduction": {
+    "configurations": 2084,
+    "deletion_identities": 6,
+    "nonzero": 1704,
+    "original_modular_phase_checks": 18744
+  },
+  "exponents": {
+    "bad_label": "169/200",
+    "denominator_square": "29/25",
+    "direct": [
+      "329/300",
+      "883/800",
+      "213/200"
+    ],
+    "natural": "3997/4000",
+    "selected": "4107/4000"
+  },
+  "external_spectral_theorem_reproved": false,
+  "goldbach_proved": false,
+  "manuscript_sha256": "77d561acf4295908341d4edd36f00ae1fbc61f4d49a681e715dd48ced4c7dc64",
+  "primitive_moments": [
+    {
+      "c": 15,
+      "divisor_zero_counts": {
+        "1": 54,
+        "3": 38,
+        "5": 30,
+        "15": 22
+      },
+      "k": 1,
+      "primitive_average": "15",
+      "rational_zero": 18,
+      "walks": 54
+    },
+    {
+      "c": 35,
+      "divisor_zero_counts": {
+        "1": 54,
+        "5": 30,
+        "7": 18,
+        "35": 18
+      },
+      "k": 1,
+      "primitive_average": "17",
+      "rational_zero": 18,
+      "walks": 54
+    },
+    {
+      "c": 95,
+      "divisor_zero_counts": {
+        "1": 54,
+        "5": 30,
+        "19": 18,
+        "95": 18
+      },
+      "k": 1,
+      "primitive_average": "53/3",
+      "rational_zero": 18,
+      "walks": 54
+    },
+    {
+      "c": 101,
+      "divisor_zero_counts": {
+        "1": 54,
+        "101": 18
+      },
+      "k": 1,
+      "primitive_average": "441/25",
+      "rational_zero": 18,
+      "walks": 54
+    },
+    {
+      "c": 15,
+      "divisor_zero_counts": {
+        "1": 1458,
+        "3": 786,
+        "5": 530,
+        "15": 298
+      },
+      "k": 2,
+      "primitive_average": "115",
+      "rational_zero": 198,
+      "walks": 1458
+    },
+    {
+      "c": 35,
+      "divisor_zero_counts": {
+        "1": 1458,
+        "5": 530,
+        "7": 294,
+        "35": 206
+      },
+      "k": 2,
+      "primitive_average": "165",
+      "rational_zero": 198,
+      "walks": 1458
+    },
+    {
+      "c": 95,
+      "divisor_zero_counts": {
+        "1": 1458,
+        "5": 530,
+        "19": 222,
+        "95": 198
+      },
+      "k": 2,
+      "primitive_average": "1675/9",
+      "rational_zero": 198,
+      "walks": 1458
+    },
+    {
+      "c": 101,
+      "divisor_zero_counts": {
+        "1": 1458,
+        "101": 206
+      },
+      "k": 2,
+      "primitive_average": "4837/25",
+      "rational_zero": 198,
+      "walks": 1458
+    }
+  ],
+  "prior_sha256": "bd89fa933f38efcb6b790de200a9110c32f2edf57cf3d0ef80b13a64b1435aa8",
+  "round": 30,
+  "scope": "Exact finite diagnostics only; general proofs are in the manuscript.",
+  "status": "PASS",
+  "zero_exception_classification": {
+    "accepted": 134528,
+    "checks": 220152,
+    "nonsquarefree_checks": 19740,
+    "zero_points": 9300
+  }
+}

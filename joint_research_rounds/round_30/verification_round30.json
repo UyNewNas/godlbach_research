@@ -1,0 +1,115 @@
+{
+  "round": 30,
+  "status": "PASS",
+  "timestamp": "2026-12-08T21:31:46.539695+08:00",
+  "python": "3.12.16 (main, Oct 26 2026, 14:08:45) [Clang 23.1.3 ]",
+  "finite_scripts_passed": 7,
+  "checks": [
+    {
+      "script": "conductor_round30_certificate.py",
+      "script_sha256": "c59592fa690a73be687643c0098d53bb1771c3c7ee6702760bb0f8ce195e6037",
+      "certificate": "conductor_round30_certificate.json",
+      "certificate_sha256": "d8c88213f8e0112d0906252d5c52df8a615cf9871568c22ffb61bcf6f22dfcd1",
+      "status": "PASS",
+      "generated_equals_stored": true,
+      "all_bindings_verified": true,
+      "bindings": {
+        "manuscript_sha256": "conductor_round30.md"
+      }
+    },
+    {
+      "script": "route1/spectral_round30_certificate.py",
+      "script_sha256": "4e851b867f4c94492f7af5d9583d79682e7f3a1c101d506db410d3e5145872b7",
+      "certificate": "route1/spectral_round30_certificate.json",
+      "certificate_sha256": "210a3729b1c0b329ab3a7dc2e9ad0b50ee47dece4e1435b7542ddd945965ecc8",
+      "status": "PASS",
+      "generated_equals_stored": true,
+      "all_bindings_verified": true,
+      "bindings": {
+        "main_sha256": "route1/spectral_round30.md"
+      }
+    },
+    {
+      "script": "route2/ratios_round30_certificate.py",
+      "script_sha256": "4f5e2a760597fa5699f3aea3cd669fee3f53e6d3fcf48e35b8d0aae2bb6469a9",
+      "certificate": "route2/ratios_round30_certificate.json",
+      "certificate_sha256": "0887bea2fdc3255e7c0e5b62893326be37a16798de1b29c5131b8126ca5b1bdf",
+      "status": "PASS",
+      "generated_equals_stored": true,
+      "all_bindings_verified": true,
+      "bindings": {
+        "main_sha256": "route2/ratios_round30.md"
+      }
+    },
+    {
+      "script": "route2/review_spectral_round30_certificate.py",
+      "script_sha256": "45581f5810ddda91031ffbfa9f61e416f697ffc402f7c3ba52dd8c0352dbb67e",
+      "certificate": "route2/review_spectral_round30_certificate.json",
+      "certificate_sha256": "f67d3c7f9a257e555a89995cc168f3a8e74d015de84cd1a0860581871f890ccf",
+      "status": "PASS",
+      "generated_equals_stored": true,
+      "all_bindings_verified": true,
+      "bindings": {
+        "main_sha256": "route1/spectral_round30.md"
+      }
+    },
+    {
+      "script": "route3/p7_round30_certificate.py",
+      "script_sha256": "ecc01067a8a8e12976a75be7ddb33c96664e44aad11e28264727acd31f70bcb5",
+      "certificate": "route3/p7_round30_certificate.json",
+      "certificate_sha256": "e1fb1e17d6f625bae1e677c5ed8dfa89ef2414b60c1cd48f7e4959a963b629ef",
+      "status": "PASS",
+      "generated_equals_stored": true,
+      "all_bindings_verified": true,
+      "bindings": {
+        "source_sha256": "route3/p7_round30.md"
+      }
+    },
+    {
+      "script": "route3/quaternion_round30_certificate.py",
+      "script_sha256": "8fe3d96a590850d54504380ed80515381aaec2eb44f35eec728cab28268a1907",
+      "certificate": "route3/quaternion_round30_certificate.json",
+      "certificate_sha256": "1d7de317375d3cdb0c21766c7c4809fe63ad4b27841366d2f1769ed6f33205a8",
+      "status": "PASS",
+      "generated_equals_stored": true,
+      "all_bindings_verified": true,
+      "bindings": {
+        "source_sha256": "route3/quaternion_round30.md"
+      }
+    },
+    {
+      "script": "route3/review_ratios_round30_certificate.py",
+      "script_sha256": "98bd6c225ce99ad39d8ddb6aafdc8d7f48f4dc64cf410049727bdf2ceea9390f",
+      "certificate": "route3/review_ratios_round30_certificate.json",
+      "certificate_sha256": "f7741a516d87b2294d56b1afadd4069204f6d0322dc79b7a109091a601d2b667",
+      "status": "PASS",
+      "generated_equals_stored": true,
+      "all_bindings_verified": true,
+      "bindings": {
+        "reviewed_source_sha256": "route2/ratios_round30.md",
+        "review_sha256": "route3/review_ratios_round30.md"
+      }
+    }
+  ],
+  "reviewed_source_hashes": {
+    "conductor_round30.md": "77d561acf4295908341d4edd36f00ae1fbc61f4d49a681e715dd48ced4c7dc64",
+    "route1/spectral_round30.md": "b1b519a8f6c85531778a9dc477e176f1d3ae0c580ec5c7c3f271e61cdfbe3d5d",
+    "route2/ratios_round30.md": "4ef473382cf51c1b1d5deaf8ca2a7ff7f40ed43338e4e42d3a25aaf0cefe67f2",
+    "route3/p7_round30.md": "8279a232db19213254aa5709318a819bce931c00c0c1027e0d671767fc5e9474",
+    "route3/quaternion_round30.md": "ea62b415898c20200f10cbc738e07389c25ccbde9479c7d1b1c087ef300ec15d",
+    "Goldbach_Round30_20261208.md": "b3fb4b6daa2a75f48a2b13171e1a678d718f0d6c8ab0307fb1c96b6804021407",
+    "route1/review_conductor_round30.md": "5b7a0de93a76987b7671a296163cba4fae09bdb2c9871ae2e5604cebcdf72bbd",
+    "route2/review_spectral_round30.md": "4f499b99d0bca20fbdda7152a7e3915a4a16b2d1653d39a31468846e48044a6f",
+    "route3/review_ratios_round30.md": "09e664df7830e0635b2c055d062b0628c770c852187404d43676750e93ad3ad9",
+    "review_root_round30.md": "a49c21333f86cf0e73bf43d22f447a55a79b1f196f61b99d7380c08757351a72"
+  },
+  "frozen_round29_file_count": 296,
+  "frozen_round29_unchanged": true,
+  "available_original_round29_matches": true,
+  "inherited_nodes_unchanged": 84,
+  "current_node_count": 119,
+  "goldbach_proved": false,
+  "lean_kernel_run": false,
+  "new_conductor_original_error_budget_paid": 0,
+  "scope": "Exact finite diagnostics, deterministic replay and reviewed-source bindings only. General local statements rely on the manuscript proofs and explicit frozen inputs. Full source bridges, signed arithmetic energy and each-even-N positivity remain open."
+}

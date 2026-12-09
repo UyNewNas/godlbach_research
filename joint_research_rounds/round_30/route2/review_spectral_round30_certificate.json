@@ -1,0 +1,50 @@
+{
+  "status": "PASS",
+  "reviewed_main": "../route1/spectral_round30.md",
+  "main_sha256": "b1b519a8f6c85531778a9dc477e176f1d3ae0c580ec5c7c3f271e61cdfbe3d5d",
+  "affine": {
+    "weighted_affine_H1_trials": 72,
+    "blocks_per_trial": 3,
+    "noncommuting_selector_projection_blocks": 96,
+    "exact_rank_one_upper_bound_checks": 144
+  },
+  "lowmode": {
+    "original_Z_high_selector_checks": 5,
+    "high_only_nonuniformity_examples": [
+      {
+        "m": 4,
+        "all_F_above_Y": true,
+        "A2_over_m_lower_bound": "2999994000003/1000006000009"
+      },
+      {
+        "m": 16,
+        "all_F_above_Y": true,
+        "A2_over_m_lower_bound": "2999994000003/200006000045"
+      },
+      {
+        "m": 64,
+        "all_F_above_Y": true,
+        "A2_over_m_lower_bound": "62999874000063/1000126003969"
+      }
+    ]
+  },
+  "rectangular_K": {
+    "linear_K_scaling_trials": 4
+  },
+  "kernel_counterexample": {
+    "mask": [
+      0,
+      1
+    ],
+    "aggregate_value": 0,
+    "masked_value": -1,
+    "original_arithmetic_amplitudes_not_asserted": true
+  },
+  "exponents": {
+    "rational_parameter_cases": 36,
+    "admissible_cases": 11,
+    "QI_balanced_exponent": "763/480",
+    "strict_margin": "1/96"
+  },
+  "scope": "finite interface identities only; original F comparison, lowmode costs and full SOURCE remain open"
+}
