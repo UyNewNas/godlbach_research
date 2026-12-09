@@ -1,0 +1,46 @@
+{
+  "status": "PASS",
+  "scope": "Finite exact arithmetic and Boolean geometry only; not a proof of analytic asymptotics.",
+  "feature_maximal_checks": {
+    "arbitrary_feature_box_queries": 4000,
+    "multi_level_disjoint_energy_partitions": 304
+  },
+  "full_source_geometry": {
+    "two_prime_boolean_identity_cases": 1980,
+    "three_prime_boolean_identity_cases": 28036,
+    "maximum_axis_cut_counts": [
+      11,
+      12,
+      2,
+      5
+    ],
+    "disjoint_atomic_box_bound": 31625,
+    "old_delete_overlap_max": 1
+  },
+  "exact_curve_checks": {
+    "exact_curved_sorted_row_prefix_cases": 5120
+  },
+  "nonunit_character_correction": {
+    "crt_character_conductor_count_families": 24
+  },
+  "exact_exponents_and_barriers": {
+    "large_conductor_fixed_powers": [
+      "5/6",
+      "183/200",
+      "43/50"
+    ],
+    "nonunit_correction_power_without_subpower": "41/50",
+    "open_bad_box_minimum_zero_radius_power": "813/800",
+    "full_baseline_elementary_lower": "1/420",
+    "unchanged_unproved_remaining_budget": "39069/200000000",
+    "baseline_lower_exceeds_twelve_budgets": true,
+    "new_source_debit": 0
+  },
+  "manuscript_sha256": "f72e81a168ec8b5592c94858cb9c6ba444da308d3e5f51f5cd85dafdc05c3209",
+  "not_computer_certified": [
+    "large sieve, SW, PNT, sieve fundamental lemma",
+    "infinite-scale maximal distribution theorem",
+    "joint positive lower approximation",
+    "full Goldbach source or final budget"
+  ]
+}

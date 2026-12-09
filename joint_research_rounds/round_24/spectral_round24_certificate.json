@@ -1,0 +1,30 @@
+{
+  "normalization_reflection_exact_cases": 3936,
+  "commutator_exact_cases": 169,
+  "rademacher_gcd_entry_equalities": 324,
+  "rademacher_same_hilbert_gram_equalities": 4,
+  "rademacher_sign_fields_per_mask": 1024,
+  "joint_coefficient_residue_aggregates": 425,
+  "triangular_fourier_floating_cases": 1320,
+  "triangular_fourier_max_error": 1.4354711716329175e-14,
+  "zeroth_order_counterexample": {
+    "grid": 257,
+    "columns": 128,
+    "actual_L4_fourth_power": 16384,
+    "U_times_sup_energy_squared": 143.37887251863688,
+    "ratio": 114.27067120973734,
+    "max_alignment_error": 1.5987211554602254e-14,
+    "F_is_actual_C1_sum_norm": true
+  },
+  "nonzero_threshold_normal_checks": 105,
+  "exact_exponents": {
+    "mother": "15/8",
+    "second_term": "71/40",
+    "conditional_weighted": "127/80",
+    "margin": "1/80"
+  },
+  "status": "PASS",
+  "scope": "Finite algebra and explicit interface counterexamples only. Does not prove asymptotic estimates, original W_alpha source, frequency-dependent four-column masks, or Goldbach.",
+  "manuscript_sha256": "7599c5cc69ca491b7e07c03a3546e2a175bd272292aa42c87d44573dbf63ff46",
+  "script_sha256": "4eee326f91f14184e74ae96b82550063481fb6c7cf53e44ccddfdaed5c44a04b"
+}

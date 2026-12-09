@@ -1,0 +1,98 @@
+{
+  "status": "PASS",
+  "scope": "independent finite type coverage and exact signed exponent domination only",
+  "construction": "pairs of <=3-block restricted-growth strings, quotient by swapping pair",
+  "author_script_imported": false,
+  "numeric_parameter_values_sampled": 0,
+  "all_72_label_assignments_checked": true,
+  "type_reports": [
+    {
+      "length": 1,
+      "restricted_growth_strings": 1,
+      "all_type_orbits": 1,
+      "reduced_type_orbits": 1,
+      "reduced_types_sha256": "67ebbd370daa02ba9aadd05d8e091e862d0d8bcadafdf2a22360240a42fe922e",
+      "minimum_gap_all_label_symmetries": {
+        "P7": "19/400",
+        "P5": "1333/20000"
+      },
+      "max_positive_initial_exponent_sum": 2
+    },
+    {
+      "length": 2,
+      "restricted_growth_strings": 2,
+      "all_type_orbits": 3,
+      "reduced_type_orbits": 2,
+      "reduced_types_sha256": "5b40d9d0fe9ad4f12de78b699a71e2a5ac8708464cc37b335b5c13c533f3c7a5",
+      "minimum_gap_all_label_symmetries": {
+        "P7": "19/400",
+        "P5": "1333/20000"
+      },
+      "max_positive_initial_exponent_sum": 2
+    },
+    {
+      "length": 3,
+      "restricted_growth_strings": 5,
+      "all_type_orbits": 15,
+      "reduced_type_orbits": 9,
+      "reduced_types_sha256": "6e4417596d84e4ef9b42c87494344578d51d506d7ed9a8f8da54248044354271",
+      "minimum_gap_all_label_symmetries": {
+        "P7": "19/400",
+        "P5": "1333/20000"
+      },
+      "max_positive_initial_exponent_sum": 4
+    },
+    {
+      "length": 4,
+      "restricted_growth_strings": 14,
+      "all_type_orbits": 105,
+      "reduced_type_orbits": 57,
+      "reduced_types_sha256": "034a5aa5052994b27894fd77f87aace3992febad6b7e90edea07a80b1431fa04",
+      "minimum_gap_all_label_symmetries": {
+        "P7": "19/400",
+        "P5": "1333/20000"
+      },
+      "max_positive_initial_exponent_sum": 6
+    },
+    {
+      "length": 5,
+      "restricted_growth_strings": 41,
+      "all_type_orbits": 861,
+      "reduced_type_orbits": 405,
+      "reduced_types_sha256": "d8fcfcab3e842646bf6fdcc983b0fe02402edc0d3ff3eaf4112f4ec8feb21d58",
+      "minimum_gap_all_label_symmetries": {
+        "P7": "19/400",
+        "P5": "1333/20000"
+      },
+      "max_positive_initial_exponent_sum": 10
+    },
+    {
+      "length": 6,
+      "restricted_growth_strings": 122,
+      "all_type_orbits": 7503,
+      "reduced_type_orbits": 2926,
+      "reduced_types_sha256": "155078bfb70e10f8b35a9ebc3ae1e3bad113920e66c830721148a57c0cd0cc02",
+      "minimum_gap_all_label_symmetries": {
+        "P7": "19/400",
+        "P5": "1333/20000"
+      },
+      "max_positive_initial_exponent_sum": 16
+    },
+    {
+      "length": 7,
+      "restricted_growth_strings": 365,
+      "all_type_orbits": 66795,
+      "reduced_type_orbits": 21238,
+      "reduced_types_sha256": "1a419d9b48a6ae08ace472ca0421307422ccc26a859f1d890695cd6f32d2b26d",
+      "minimum_gap_all_label_symmetries": {
+        "P7": "19/400",
+        "P5": "1333/20000"
+      },
+      "max_positive_initial_exponent_sum": 26
+    }
+  ],
+  "log2_ratio_lower_at_threshold": "409/2",
+  "max_required_log2_ratio": 190,
+  "manuscript_sha256": "d2c59b6b930c07907ea5eeb207b04a7efec6dd01bec3ab8c2ebdf1323e4a8121",
+  "author_certificate_sha256": "119a3712f24e6c8b23bfcbadd685564824828acaf5b00afc9af9934b234b48e6"
+}

@@ -1,0 +1,74 @@
+{
+  "status": "PASS",
+  "date": "2026-12-08",
+  "all_five_commands_exit_code": 0,
+  "all_five_reexecuted_by_root": true,
+  "manuscript_content_identity_checks": {
+    "ratios_round24.md": "f21ce91e71b0a71fc69ea46f8cd91bf49740013852a5ca58c88c6fa97d0288a2",
+    "conductor_round24.md": "f72e81a168ec8b5592c94858cb9c6ba444da308d3e5f51f5cd85dafdc05c3209",
+    "spectral_round24.md": "7599c5cc69ca491b7e07c03a3546e2a175bd272292aa42c87d44573dbf63ff46",
+    "p7_round24.md": "d2c59b6b930c07907ea5eeb207b04a7efec6dd01bec3ab8c2ebdf1323e4a8121"
+  },
+  "independent_p7_author_certificate_hash_matches": true,
+  "scope": "有限证书与解析审阅分别记录；不构成强哥德巴赫证明",
+  "certificates": {
+    "ratios_round24_certificate.json": {
+      "status": "PASS",
+      "sha256": "2ac89c3daf7b8039f610742d1b58121dce5a1562f43114f72d919070e0e64722"
+    },
+    "conductor_certificate_round24.json": {
+      "status": "PASS",
+      "sha256": "6eeac88928a6cb5cba2dd405344a77c0eda90e34f2f714451bdfdf5a789deebe"
+    },
+    "spectral_round24_certificate.json": {
+      "status": "PASS",
+      "sha256": "e1e01e6e3f047e699477224c94c1dd7ecf9d9673876abf884dcdbdc1cb63254f"
+    },
+    "q_p7_round24_certificate.json": {
+      "status": "PASS_INDEPENDENT_TYPE_COVERAGE_REVIEW",
+      "sha256": "119a3712f24e6c8b23bfcbadd685564824828acaf5b00afc9af9934b234b48e6"
+    },
+    "review_conductor_p7_round24_certificate.json": {
+      "status": "PASS",
+      "sha256": "e952178fcc12c17e6e0cacfd2572008e028d033c1415383449126ff776e3ac97"
+    }
+  },
+  "counts": {
+    "ratios_product_states": 896,
+    "ratios_factor_identities": 1792,
+    "p7_length7_all_type_orbits": 66795,
+    "p7_length7_reduced_type_orbits": 21238,
+    "p7_numeric_parameters_sampled": 0,
+    "q_character_small_squarefree_moduli": 122
+  },
+  "proof_scope_limits": [
+    "渐近分析不由有限证书验证",
+    "P7阈值只属于特定流的无返回定理",
+    "谱物理尾界仍带原来源条件",
+    "完整导子预算未结清",
+    "Möbius相消与逐中心素数供应未证明"
+  ],
+  "direct_archive_text_audit": {
+    "status": "PASS_TEXTUAL_SCOPE_ONLY",
+    "command": "python abc_audit/audit_archive.py abc_audit/input/statements_only.tar.gz",
+    "archive_sha256": "8320c39d8c43ba74d4ba5d3b2e3bb87a6340764d1c2e5d923d3f99f848636796",
+    "archive_size_bytes": 69913,
+    "file_count": 41,
+    "total_source_lines": 7424,
+    "total_sorry_tokens": 41,
+    "all_files_have_one_direct_sorry_target": true,
+    "lean_compiled": false,
+    "full_semantics_certified": false,
+    "independent_direct_abc_transfer_review": "PASS; includes gcd(t,N)>1 and original support quantifiers",
+    "new_audit_files": [
+      "Alpoge_Archive_Direct_Audit_20261208.md",
+      "abc_conductor_direct_audit.md",
+      "archive_inventory.json",
+      "archive_source_audit.json",
+      "audit_archive.py",
+      "geometric_transfer_direct_audit.md",
+      "mordell_quaternion_direct_audit.md",
+      "rh_spectral_direct_audit.md"
+    ]
+  }
+}

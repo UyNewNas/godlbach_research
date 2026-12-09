@@ -1,0 +1,498 @@
+{
+  "schema_version": 1,
+  "status": "NOT_PROVED",
+  "counter": "joint research rounds; separate from historical route branch counters",
+  "mathematical_verification": "Hash checks certify file identity only.",
+  "base_round": 24,
+  "rounds": [
+    {
+      "round": 24,
+      "status": "NOT_PROVED",
+      "parent_round": null,
+      "parent_directory": null,
+      "new_file_count": 80,
+      "files": [
+        {
+          "within_round_path": "Goldbach_Round24_20261208.md",
+          "archive_path": "joint_research_rounds/round_24/Goldbach_Round24_20261208.md",
+          "bytes": 25269,
+          "sha256": "8602a58ca561f19f88fa4bcab1c617cb2fcfca48ea494948378550b6814bdf14"
+        },
+        {
+          "within_round_path": "README.md",
+          "archive_path": "joint_research_rounds/round_24/README.md",
+          "bytes": 3479,
+          "sha256": "ce180762171316c6279320fe287ea06eeff86b3b67a32117635540f6a55bd5e0"
+        },
+        {
+          "within_round_path": "abc_audit/Alpoge_Archive_Direct_Audit_20261208.md",
+          "archive_path": "joint_research_rounds/round_24/abc_audit/Alpoge_Archive_Direct_Audit_20261208.md",
+          "bytes": 13090,
+          "sha256": "9f46127ce62c5589f8057d3d56a083cb7b711058e180fd3fd8866d6988d58646"
+        },
+        {
+          "within_round_path": "abc_audit/abc_conductor_direct_audit.md",
+          "archive_path": "joint_research_rounds/round_24/abc_audit/abc_conductor_direct_audit.md",
+          "bytes": 22480,
+          "sha256": "4c6fd04394ddd25ab3f5f418af67f22aefa81ab00c60c42a3d9db4f596d20771"
+        },
+        {
+          "within_round_path": "abc_audit/archive_inventory.json",
+          "archive_path": "joint_research_rounds/round_24/abc_audit/archive_inventory.json",
+          "bytes": 8528,
+          "sha256": "e13e0ec64aa478ae402e64d8e4d14b96d9e2fce6f9786a2460f86b72dfe084f7"
+        },
+        {
+          "within_round_path": "abc_audit/archive_source_audit.json",
+          "archive_path": "joint_research_rounds/round_24/abc_audit/archive_source_audit.json",
+          "bytes": 24888,
+          "sha256": "596b757fe0f964dfcaa4bc1cd4272c1c1bc18124caf63b66bdd8493114c3c645"
+        },
+        {
+          "within_round_path": "abc_audit/audit_archive.py",
+          "archive_path": "joint_research_rounds/round_24/abc_audit/audit_archive.py",
+          "bytes": 4808,
+          "sha256": "d3c5f0db7c5ca69290c9140472e548c8f461dbaaeabf376a6fddbb1005679635"
+        },
+        {
+          "within_round_path": "abc_audit/geometric_transfer_direct_audit.md",
+          "archive_path": "joint_research_rounds/round_24/abc_audit/geometric_transfer_direct_audit.md",
+          "bytes": 6035,
+          "sha256": "d59700d416bb06e47f684a0e9753f1b6f2c449007f70731705273b9c555835f7"
+        },
+        {
+          "within_round_path": "abc_audit/input/statements_only.tar.gz",
+          "archive_path": "joint_research_rounds/round_24/abc_audit/input/statements_only.tar.gz",
+          "bytes": 69913,
+          "sha256": "8320c39d8c43ba74d4ba5d3b2e3bb87a6340764d1c2e5d923d3f99f848636796"
+        },
+        {
+          "within_round_path": "abc_audit/mordell_quaternion_direct_audit.md",
+          "archive_path": "joint_research_rounds/round_24/abc_audit/mordell_quaternion_direct_audit.md",
+          "bytes": 19568,
+          "sha256": "20ebc2ea4baba724aba4f6e9ee396292ad154a7d5dec6d65aece001bc00ee4a8"
+        },
+        {
+          "within_round_path": "abc_audit/rh_spectral_direct_audit.md",
+          "archive_path": "joint_research_rounds/round_24/abc_audit/rh_spectral_direct_audit.md",
+          "bytes": 28132,
+          "sha256": "6f1a3d1e3805ce132aa4f35d902dbb8a18cebff838392ce4c5552875babaef0c"
+        },
+        {
+          "within_round_path": "abc_audit/source/statements_only/AbcInequalityFields.lean",
+          "archive_path": "joint_research_rounds/round_24/abc_audit/source/statements_only/AbcInequalityFields.lean",
+          "bytes": 2266,
+          "sha256": "6a7762e74cba930f011831e75bb0176ffcc625e4c64b9029047aaa6ad92db4c9"
+        },
+        {
+          "within_round_path": "abc_audit/source/statements_only/AbcInequalityRationals.lean",
+          "archive_path": "joint_research_rounds/round_24/abc_audit/source/statements_only/AbcInequalityRationals.lean",
+          "bytes": 926,
+          "sha256": "3272d992967acfe7799c9d401e6b77ae1fe6ff5dc43827cfd61ddfb9d7e8f1af"
+        },
+        {
+          "within_round_path": "abc_audit/source/statements_only/AbcInequalityRelative.lean",
+          "archive_path": "joint_research_rounds/round_24/abc_audit/source/statements_only/AbcInequalityRelative.lean",
+          "bytes": 2624,
+          "sha256": "1f5db0c4b60c98dcf3234e2df9cbca36893712fb734c7824cb16da05e023b185"
+        },
+        {
+          "within_round_path": "abc_audit/source/statements_only/ArtinHolomorphy.lean",
+          "archive_path": "joint_research_rounds/round_24/abc_audit/source/statements_only/ArtinHolomorphy.lean",
+          "bytes": 2507,
+          "sha256": "0f3662f92a496ac5a3160d0ab792dd4fe074c522c1ee615af0efd84c99349e84"
+        },
+        {
+          "within_round_path": "abc_audit/source/statements_only/BogomolovMiyaokaYau.lean",
+          "archive_path": "joint_research_rounds/round_24/abc_audit/source/statements_only/BogomolovMiyaokaYau.lean",
+          "bytes": 15849,
+          "sha256": "260297afd961e25a20b88d8ee1854883ba8a14603b644ff5f20339c8d7ba1f70"
+        },
+        {
+          "within_round_path": "abc_audit/source/statements_only/BombieriLangConjecture.lean",
+          "archive_path": "joint_research_rounds/round_24/abc_audit/source/statements_only/BombieriLangConjecture.lean",
+          "bytes": 9752,
+          "sha256": "9ce019f156c1238c39ead5dfc1f3d694288314fb43ce786f49dcdb7d1b4f16be"
+        },
+        {
+          "within_round_path": "abc_audit/source/statements_only/BombieriLangHeights.lean",
+          "archive_path": "joint_research_rounds/round_24/abc_audit/source/statements_only/BombieriLangHeights.lean",
+          "bytes": 19290,
+          "sha256": "4d776d2ffe2acb5f7814491a84ed637f51b184c8d282365ca35504c0d821d61d"
+        },
+        {
+          "within_round_path": "abc_audit/source/statements_only/BombieriLangHypersurface.lean",
+          "archive_path": "joint_research_rounds/round_24/abc_audit/source/statements_only/BombieriLangHypersurface.lean",
+          "bytes": 8910,
+          "sha256": "656d1e474e1d75ad4d2750290beeb145f9e67e87819948add4e20e280a4d5e2b"
+        },
+        {
+          "within_round_path": "abc_audit/source/statements_only/ClassGroupsAndFields.lean",
+          "archive_path": "joint_research_rounds/round_24/abc_audit/source/statements_only/ClassGroupsAndFields.lean",
+          "bytes": 5171,
+          "sha256": "f9639ab93cd0eabaa42d1cdc0296d9b809e9c266a888864785048431947370af"
+        },
+        {
+          "within_round_path": "abc_audit/source/statements_only/DedekindConjecture.lean",
+          "archive_path": "joint_research_rounds/round_24/abc_audit/source/statements_only/DedekindConjecture.lean",
+          "bytes": 848,
+          "sha256": "80db17aecf9496427e1672ecf6c01e87902702bce0fa041bde4010b33d59dfd4"
+        },
+        {
+          "within_round_path": "abc_audit/source/statements_only/EffectiveFaltings.lean",
+          "archive_path": "joint_research_rounds/round_24/abc_audit/source/statements_only/EffectiveFaltings.lean",
+          "bytes": 5371,
+          "sha256": "ae802dc4960fcbc48abc505a0fdb9defbc25b37186034dfa04fb6fdc0ddf3d5e"
+        },
+        {
+          "within_round_path": "abc_audit/source/statements_only/EffectiveFaltingsCosets.lean",
+          "archive_path": "joint_research_rounds/round_24/abc_audit/source/statements_only/EffectiveFaltingsCosets.lean",
+          "bytes": 21168,
+          "sha256": "51fd4eed0ad55569f90d76bbef394f6541ec0a6194cb39dc4c743f999685a3cb"
+        },
+        {
+          "within_round_path": "abc_audit/source/statements_only/EffectiveMordell.lean",
+          "archive_path": "joint_research_rounds/round_24/abc_audit/source/statements_only/EffectiveMordell.lean",
+          "bytes": 4884,
+          "sha256": "ce2d991133cb7bb241af7d03752acc94153e3a9bbf44dcb7d242ba00b6bf226a"
+        },
+        {
+          "within_round_path": "abc_audit/source/statements_only/EffectiveMordellSharp.lean",
+          "archive_path": "joint_research_rounds/round_24/abc_audit/source/statements_only/EffectiveMordellSharp.lean",
+          "bytes": 5485,
+          "sha256": "4f9466274fd650396006e1d18a877d755c09e73ea7d721bc511311e0a1590566"
+        },
+        {
+          "within_round_path": "abc_audit/source/statements_only/EffectiveRidout.lean",
+          "archive_path": "joint_research_rounds/round_24/abc_audit/source/statements_only/EffectiveRidout.lean",
+          "bytes": 1483,
+          "sha256": "ce500f6345c95ab8eecc511ab8f7e1187b9ef841be0f943d21fb9b71f4e27a2d"
+        },
+        {
+          "within_round_path": "abc_audit/source/statements_only/EffectiveRoth.lean",
+          "archive_path": "joint_research_rounds/round_24/abc_audit/source/statements_only/EffectiveRoth.lean",
+          "bytes": 951,
+          "sha256": "c7f5da17aac794d893f722db38bf2534de79d57581eecdd2e53d6f3cf576f548"
+        },
+        {
+          "within_round_path": "abc_audit/source/statements_only/EffectiveShafarevich.lean",
+          "archive_path": "joint_research_rounds/round_24/abc_audit/source/statements_only/EffectiveShafarevich.lean",
+          "bytes": 3507,
+          "sha256": "6db94726324e3b09d3a19411c5a3735c53e7ee6b5bfbd566e4d5012b16be32dd"
+        },
+        {
+          "within_round_path": "abc_audit/source/statements_only/EffectiveSubspace.lean",
+          "archive_path": "joint_research_rounds/round_24/abc_audit/source/statements_only/EffectiveSubspace.lean",
+          "bytes": 2929,
+          "sha256": "6d271723b79148490511871b0ed17a80e140cb0d3eb852500be2bca2546fc6a7"
+        },
+        {
+          "within_round_path": "abc_audit/source/statements_only/ErdosSzemeredi.lean",
+          "archive_path": "joint_research_rounds/round_24/abc_audit/source/statements_only/ErdosSzemeredi.lean",
+          "bytes": 2022,
+          "sha256": "2d5088decf56c641885be63a178bd882cf7690d654696a39921437ce50d12384"
+        },
+        {
+          "within_round_path": "abc_audit/source/statements_only/ExtendedRiemannHypothesis.lean",
+          "archive_path": "joint_research_rounds/round_24/abc_audit/source/statements_only/ExtendedRiemannHypothesis.lean",
+          "bytes": 452,
+          "sha256": "babfb014ca22748a77c0146d93eb6f8bcc41b66f978052f0078a31bb8d8c477f"
+        },
+        {
+          "within_round_path": "abc_audit/source/statements_only/FourTermEquation.lean",
+          "archive_path": "joint_research_rounds/round_24/abc_audit/source/statements_only/FourTermEquation.lean",
+          "bytes": 1347,
+          "sha256": "d3f2dd28ba65e089b505f5f7b7d706464e4b41dcfa8828cb2b170cd33820ca2e"
+        },
+        {
+          "within_round_path": "abc_audit/source/statements_only/FueterPolyaConjecture.lean",
+          "archive_path": "joint_research_rounds/round_24/abc_audit/source/statements_only/FueterPolyaConjecture.lean",
+          "bytes": 10254,
+          "sha256": "6263827cc42b657f75d30de92c543551b585b21736f2eed80823429467f42a92"
+        },
+        {
+          "within_round_path": "abc_audit/source/statements_only/FueterPolyaExplicit.lean",
+          "archive_path": "joint_research_rounds/round_24/abc_audit/source/statements_only/FueterPolyaExplicit.lean",
+          "bytes": 548,
+          "sha256": "86a32ddbafe5c734f6c135d3c512ee8f8b90f5101b6bbc52ee867118e7df6849"
+        },
+        {
+          "within_round_path": "abc_audit/source/statements_only/HeightConjecture.lean",
+          "archive_path": "joint_research_rounds/round_24/abc_audit/source/statements_only/HeightConjecture.lean",
+          "bytes": 14124,
+          "sha256": "0ae41a03687473843492c08245cd240257787bbc67f46e0eead8e643570f56a1"
+        },
+        {
+          "within_round_path": "abc_audit/source/statements_only/LangSilvermanConjecture.lean",
+          "archive_path": "joint_research_rounds/round_24/abc_audit/source/statements_only/LangSilvermanConjecture.lean",
+          "bytes": 16864,
+          "sha256": "2a090093480305844551f3e1e4eaef0bc8774b6fcbaf63c3359d900ed2c4abf1"
+        },
+        {
+          "within_round_path": "abc_audit/source/statements_only/MordellPlaneCurves.lean",
+          "archive_path": "joint_research_rounds/round_24/abc_audit/source/statements_only/MordellPlaneCurves.lean",
+          "bytes": 2276,
+          "sha256": "c13055d5ae5ec9e3734edc6b80d12c4aab876976b381642a136bb65ffc3b9b47"
+        },
+        {
+          "within_round_path": "abc_audit/source/statements_only/PolynomialValues.lean",
+          "archive_path": "joint_research_rounds/round_24/abc_audit/source/statements_only/PolynomialValues.lean",
+          "bytes": 2163,
+          "sha256": "d354dfbd3fbecd32f074da5291bb9b642f463c50a55f3ad24ce0c7504d61107a"
+        },
+        {
+          "within_round_path": "abc_audit/source/statements_only/SerreUniformityQuestion.lean",
+          "archive_path": "joint_research_rounds/round_24/abc_audit/source/statements_only/SerreUniformityQuestion.lean",
+          "bytes": 4877,
+          "sha256": "3b3654d52d7d8096451c355c56aec2aa982cf050ce5f8dd8384aad0d6473f8cc"
+        },
+        {
+          "within_round_path": "abc_audit/source/statements_only/ShafarevichVarieties.lean",
+          "archive_path": "joint_research_rounds/round_24/abc_audit/source/statements_only/ShafarevichVarieties.lean",
+          "bytes": 10646,
+          "sha256": "a753bc1bb1db405210164e92c3853bb2bdc9b36cba8c22ea7befaa2a34f4ca43"
+        },
+        {
+          "within_round_path": "abc_audit/source/statements_only/SharpMordellConjecture.lean",
+          "archive_path": "joint_research_rounds/round_24/abc_audit/source/statements_only/SharpMordellConjecture.lean",
+          "bytes": 38340,
+          "sha256": "2b81a4347503fd0e9083b6356b85c414acc34b54995a08212b87ced7f29d9283"
+        },
+        {
+          "within_round_path": "abc_audit/source/statements_only/SkolemPositivity.lean",
+          "archive_path": "joint_research_rounds/round_24/abc_audit/source/statements_only/SkolemPositivity.lean",
+          "bytes": 9236,
+          "sha256": "f161819761171e2896a388ac30e9165dc46c8e72fcbc70c5ffc856c143c32fe7"
+        },
+        {
+          "within_round_path": "abc_audit/source/statements_only/SkolemProblem.lean",
+          "archive_path": "joint_research_rounds/round_24/abc_audit/source/statements_only/SkolemProblem.lean",
+          "bytes": 5713,
+          "sha256": "5f819c7d08826e7ef3391ecaaf0547d56b1f05c4b093e170213f497bba86a19b"
+        },
+        {
+          "within_round_path": "abc_audit/source/statements_only/SzpiroConjecture.lean",
+          "archive_path": "joint_research_rounds/round_24/abc_audit/source/statements_only/SzpiroConjecture.lean",
+          "bytes": 7103,
+          "sha256": "5b263260bd27c4c5df723b5ad31f7bdfaf741e150e8454b59d168a8b76e0c77d"
+        },
+        {
+          "within_round_path": "abc_audit/source/statements_only/SzpiroConjectureSharp.lean",
+          "archive_path": "joint_research_rounds/round_24/abc_audit/source/statements_only/SzpiroConjectureSharp.lean",
+          "bytes": 9400,
+          "sha256": "b70a5b2689a0cc40611d3385f46158032b4e5c8c126905b7c6dcf4f3c2863bd9"
+        },
+        {
+          "within_round_path": "abc_audit/source/statements_only/TorsionConjecture.lean",
+          "archive_path": "joint_research_rounds/round_24/abc_audit/source/statements_only/TorsionConjecture.lean",
+          "bytes": 2824,
+          "sha256": "0fe297372b47e1874fa39ea69fc89ba00b86e05dd263e9aecac934272276f353"
+        },
+        {
+          "within_round_path": "abc_audit/source/statements_only/UniformBombieriLang.lean",
+          "archive_path": "joint_research_rounds/round_24/abc_audit/source/statements_only/UniformBombieriLang.lean",
+          "bytes": 3785,
+          "sha256": "67d4daeeba9253703487c9841615dcdecb04a47f4baf911fb9728593e371ede4"
+        },
+        {
+          "within_round_path": "abc_audit/source/statements_only/UniformMordellCount.lean",
+          "archive_path": "joint_research_rounds/round_24/abc_audit/source/statements_only/UniformMordellCount.lean",
+          "bytes": 2343,
+          "sha256": "9bc7b753e1190f9dcc3cfccf39de4b6b8d20393c76bd3db34edeb5b2646d1166"
+        },
+        {
+          "within_round_path": "abc_audit/source/statements_only/UniformMordellCountSharp.lean",
+          "archive_path": "joint_research_rounds/round_24/abc_audit/source/statements_only/UniformMordellCountSharp.lean",
+          "bytes": 3685,
+          "sha256": "1db181196e4639ca695b149fec110603ae04a3df9f9116caba7b37e355166a19"
+        },
+        {
+          "within_round_path": "abc_audit/source/statements_only/VojtaConjecture.lean",
+          "archive_path": "joint_research_rounds/round_24/abc_audit/source/statements_only/VojtaConjecture.lean",
+          "bytes": 14333,
+          "sha256": "85338fc1fa5666d25dfffaa21159c13a87d9a3db852a3f4a45e1ea6f7d69fcfd"
+        },
+        {
+          "within_round_path": "abc_audit/source/statements_only/ZilberPinkConjecture.lean",
+          "archive_path": "joint_research_rounds/round_24/abc_audit/source/statements_only/ZilberPinkConjecture.lean",
+          "bytes": 16798,
+          "sha256": "5f195ecbe9696f46b7e5f3d3a29296116d61c6ecaa4e0591ff724a464e274749"
+        },
+        {
+          "within_round_path": "abc_audit/source/statements_only/ZilberPinkHeights.lean",
+          "archive_path": "joint_research_rounds/round_24/abc_audit/source/statements_only/ZilberPinkHeights.lean",
+          "bytes": 21842,
+          "sha256": "0afd981ec05554a46e72ee968bbe6fb37c12c1820c3668d79bf3634ffbb1bf66"
+        },
+        {
+          "within_round_path": "conductor_certificate_round24.json",
+          "archive_path": "joint_research_rounds/round_24/conductor_certificate_round24.json",
+          "bytes": 1446,
+          "sha256": "6eeac88928a6cb5cba2dd405344a77c0eda90e34f2f714451bdfdf5a789deebe"
+        },
+        {
+          "within_round_path": "conductor_certificate_round24.py",
+          "archive_path": "joint_research_rounds/round_24/conductor_certificate_round24.py",
+          "bytes": 11999,
+          "sha256": "6ec732ba7b6efbaaa4cedd195152cdbd49abe8288185fc3572d1da17fa1dfaf8"
+        },
+        {
+          "within_round_path": "conductor_round24.md",
+          "archive_path": "joint_research_rounds/round_24/conductor_round24.md",
+          "bytes": 27611,
+          "sha256": "f72e81a168ec8b5592c94858cb9c6ba444da308d3e5f51f5cd85dafdc05c3209"
+        },
+        {
+          "within_round_path": "ledger_round24.json",
+          "archive_path": "joint_research_rounds/round_24/ledger_round24.json",
+          "bytes": 6769,
+          "sha256": "be55e8057d4b97db8766e90b92940835dfff1a13dc3af1ba37f35fe818034aae"
+        },
+        {
+          "within_round_path": "manifest_round24.json",
+          "archive_path": "joint_research_rounds/round_24/manifest_round24.json",
+          "bytes": 14926,
+          "sha256": "bca9beae0aabe19df026addbd42f8776ca2a4d739411e4c3540c4bcf79ea193d"
+        },
+        {
+          "within_round_path": "p7_round24.md",
+          "archive_path": "joint_research_rounds/round_24/p7_round24.md",
+          "bytes": 12544,
+          "sha256": "d2c59b6b930c07907ea5eeb207b04a7efec6dd01bec3ab8c2ebdf1323e4a8121"
+        },
+        {
+          "within_round_path": "q_p7_round24_certificate.json",
+          "archive_path": "joint_research_rounds/round_24/q_p7_round24_certificate.json",
+          "bytes": 10790,
+          "sha256": "119a3712f24e6c8b23bfcbadd685564824828acaf5b00afc9af9934b234b48e6"
+        },
+        {
+          "within_round_path": "q_p7_round24_certificate.py",
+          "archive_path": "joint_research_rounds/round_24/q_p7_round24_certificate.py",
+          "bytes": 9726,
+          "sha256": "b1dd3c83f90a1bba546098ccfaa495f058010472cd5f2e3dcef98fcd720ae3c2"
+        },
+        {
+          "within_round_path": "quaternion_round24.md",
+          "archive_path": "joint_research_rounds/round_24/quaternion_round24.md",
+          "bytes": 11469,
+          "sha256": "1d1b484196f177504e9f335eb5ce21226fed22004db30c0cf40df8d03e56c63a"
+        },
+        {
+          "within_round_path": "ratios_round24.md",
+          "archive_path": "joint_research_rounds/round_24/ratios_round24.md",
+          "bytes": 15570,
+          "sha256": "f21ce91e71b0a71fc69ea46f8cd91bf49740013852a5ca58c88c6fa97d0288a2"
+        },
+        {
+          "within_round_path": "ratios_round24_certificate.json",
+          "archive_path": "joint_research_rounds/round_24/ratios_round24_certificate.json",
+          "bytes": 2657,
+          "sha256": "2ac89c3daf7b8039f610742d1b58121dce5a1562f43114f72d919070e0e64722"
+        },
+        {
+          "within_round_path": "ratios_round24_certificate.py",
+          "archive_path": "joint_research_rounds/round_24/ratios_round24_certificate.py",
+          "bytes": 4854,
+          "sha256": "a5cf69fe9466f68b0dc3819370ee947a2b9154e392cb57524846ef98cc3be37d"
+        },
+        {
+          "within_round_path": "review_conductor_p7_round24.md",
+          "archive_path": "joint_research_rounds/round_24/review_conductor_p7_round24.md",
+          "bytes": 7743,
+          "sha256": "e8f70c229c3ad95324cafd072ce892b86829f4b35c6d678e79c1cc95421ac727"
+        },
+        {
+          "within_round_path": "review_conductor_p7_round24_certificate.json",
+          "archive_path": "joint_research_rounds/round_24/review_conductor_p7_round24_certificate.json",
+          "bytes": 3287,
+          "sha256": "e952178fcc12c17e6e0cacfd2572008e028d033c1415383449126ff776e3ac97"
+        },
+        {
+          "within_round_path": "review_conductor_p7_round24_certificate.py",
+          "archive_path": "joint_research_rounds/round_24/review_conductor_p7_round24_certificate.py",
+          "bytes": 6474,
+          "sha256": "0f71d8794f8b6fa3be8ae0ad55849684492b03d513217b7dbfe9a0ba1005fa47"
+        },
+        {
+          "within_round_path": "review_quaternion_ratios_round24.md",
+          "archive_path": "joint_research_rounds/round_24/review_quaternion_ratios_round24.md",
+          "bytes": 7903,
+          "sha256": "874ae7abd3b496fc5b863419a300920be4b312b247c530c69325cccc2e441ed2"
+        },
+        {
+          "within_round_path": "review_root_round24.md",
+          "archive_path": "joint_research_rounds/round_24/review_root_round24.md",
+          "bytes": 7081,
+          "sha256": "24688ee8718997e3c22900468ec93870f7ca47298b5de5824a952d8918c8f82e"
+        },
+        {
+          "within_round_path": "review_spectral_conductor_round24.md",
+          "archive_path": "joint_research_rounds/round_24/review_spectral_conductor_round24.md",
+          "bytes": 9109,
+          "sha256": "e48f674c1e31a42490c7dca2fe55a8d9d8f4310ab4ecb559afa9c42d68fd9dce"
+        },
+        {
+          "within_round_path": "source_cards_round24.md",
+          "archive_path": "joint_research_rounds/round_24/source_cards_round24.md",
+          "bytes": 9403,
+          "sha256": "f9ae42da6f071ffcc4b1d8e7bb762ece46f1820ad28a01b11772551b54e4b387"
+        },
+        {
+          "within_round_path": "spectral_round24.md",
+          "archive_path": "joint_research_rounds/round_24/spectral_round24.md",
+          "bytes": 28048,
+          "sha256": "7599c5cc69ca491b7e07c03a3546e2a175bd272292aa42c87d44573dbf63ff46"
+        },
+        {
+          "within_round_path": "spectral_round24_certificate.json",
+          "archive_path": "joint_research_rounds/round_24/spectral_round24_certificate.json",
+          "bytes": 1220,
+          "sha256": "e1e01e6e3f047e699477224c94c1dd7ecf9d9673876abf884dcdbdc1cb63254f"
+        },
+        {
+          "within_round_path": "spectral_round24_certificate.py",
+          "archive_path": "joint_research_rounds/round_24/spectral_round24_certificate.py",
+          "bytes": 9359,
+          "sha256": "4eee326f91f14184e74ae96b82550063481fb6c7cf53e44ccddfdaed5c44a04b"
+        },
+        {
+          "within_round_path": "spectral_round24_sources.json",
+          "archive_path": "joint_research_rounds/round_24/spectral_round24_sources.json",
+          "bytes": 5214,
+          "sha256": "878fe94f941db2446d101938de021167637b8f6f3032da6607993c29529f60e1"
+        },
+        {
+          "within_round_path": "spectral_source_snapshots/route1_STATUS_github.md",
+          "archive_path": "joint_research_rounds/round_24/spectral_source_snapshots/route1_STATUS_github.md",
+          "bytes": 7737,
+          "sha256": "88080687874b3d74d0a6f5f310a5fc3faabd41dafbab79b43e5d744a7098755e"
+        },
+        {
+          "within_round_path": "spectral_source_snapshots/route1_round_29_github.md",
+          "archive_path": "joint_research_rounds/round_24/spectral_source_snapshots/route1_round_29_github.md",
+          "bytes": 1545,
+          "sha256": "b4f100bc4f54b2b6c830c4c7105026b4599adfad43ecf76997df29e635b515ec"
+        },
+        {
+          "within_round_path": "spectral_source_snapshots/route1_round_30_github.md",
+          "archive_path": "joint_research_rounds/round_24/spectral_source_snapshots/route1_round_30_github.md",
+          "bytes": 1520,
+          "sha256": "efedbf94afe0feeda17ba4006d1afef650c32135afc3fb43fdb47c48d6789c54"
+        },
+        {
+          "within_round_path": "spectral_source_snapshots/route1_round_39_poisson_appendix.md",
+          "archive_path": "joint_research_rounds/round_24/spectral_source_snapshots/route1_round_39_poisson_appendix.md",
+          "bytes": 10600,
+          "sha256": "dd3c1a551f1ead7295e8807a3eac7c483fcbc2a499b5c6e9da88b91a1ad20809"
+        },
+        {
+          "within_round_path": "verification_round24.json",
+          "archive_path": "joint_research_rounds/round_24/verification_round24.json",
+          "bytes": 2997,
+          "sha256": "c281141a89db6279fd6d1be5e9a0b21e33969a91f81e76b1f492adb631e245fd"
+        }
+      ]
+    }
+  ]
+}

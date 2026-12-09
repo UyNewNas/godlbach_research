@@ -1,0 +1,130 @@
+{
+  "date": "2026-12-08",
+  "source_scope": "Bounded source-specific read-only trace; no repository write or full download.",
+  "fixed_historical_commit": "64c7cca1269290bbaaf85ddaa6a3ddeda4a31952",
+  "local_read_sources": [
+    {
+      "path": "research_round4/source_snapshots/route1_round_30.md",
+      "sha256": "d90b5e6e0ce529f797d83251798e643e706744d107729464b08c80323ff8299c",
+      "bytes": 1519
+    },
+    {
+      "path": "research_round4/source_snapshots/route1_round_35.md",
+      "sha256": "ade70e28978b24af2c933dc285b048a2589bf511db3cb7e8bb91a56b751f7729",
+      "bytes": 6017
+    },
+    {
+      "path": "research_round4/source_snapshots/route1_round_36.md",
+      "sha256": "0b6790b091977aa2417dc36fd9d472ffe9e0fd69cd87dfd1c6d43224d98dfdba",
+      "bytes": 7277
+    },
+    {
+      "path": "research_round9/spectral_source_snapshots/route1_round_38.md",
+      "sha256": "687d5d2f595c58d170d74c3ff6bb2785829edcfd5c59a0b0c49542efbf9ec161",
+      "bytes": 7789
+    },
+    {
+      "path": "research_round10/spectral_round10.md",
+      "sha256": "0bc43ab71e493a13be48d679eb58bf8dc6239ea6dc8b60014d5fb7b3a6165abb",
+      "bytes": 23198
+    },
+    {
+      "path": "research_round23/spectral_round23.md",
+      "sha256": "18a0107226fe64d9319e2ab0a0850bb01afeaa81f188ff9f6ebb4632f8582a78",
+      "bytes": 23110
+    },
+    {
+      "path": "research_round24/spectral_source_snapshots/route1_round_39_poisson_appendix.md",
+      "sha256": "dd3c1a551f1ead7295e8807a3eac7c483fcbc2a499b5c6e9da88b91a1ad20809",
+      "bytes": 10600
+    },
+    {
+      "path": "research_round24/spectral_source_snapshots/route1_round_30_github.md",
+      "sha256": "efedbf94afe0feeda17ba4006d1afef650c32135afc3fb43fdb47c48d6789c54",
+      "bytes": 1520
+    },
+    {
+      "path": "research_round24/spectral_source_snapshots/route1_round_29_github.md",
+      "sha256": "b4f100bc4f54b2b6c830c4c7105026b4599adfad43ecf76997df29e635b515ec",
+      "bytes": 1545
+    },
+    {
+      "path": "research_round24/spectral_source_snapshots/route1_STATUS_github.md",
+      "sha256": "88080687874b3d74d0a6f5f310a5fc3faabd41dafbab79b43e5d744a7098755e",
+      "bytes": 7737
+    }
+  ],
+  "github_direct_recheck": [
+    {
+      "path": "route_1_true_direction_spectral/round_30.md",
+      "ref": "research/route-1-true-direction-spectral-20261128",
+      "blob_sha": "f1fc4271c0849f5ffe8032291f1566cbceb3eb56",
+      "finding": "Original itself is a 1519-byte reconstruction. Core section gives U V^2 interface but no full Z_hi or a_pr source."
+    },
+    {
+      "path": "route_1_true_direction_spectral/round_29.md",
+      "ref": "research/route-1-true-direction-spectral-20261128",
+      "blob_sha": "6945fab88f077b434b36cba6f7c5ac9fdde2469a",
+      "finding": "Row sums, F and rank-one operator schema; no full physical amplitude."
+    },
+    {
+      "path": "route_1_true_direction_spectral/STATUS.md",
+      "ref": "research/route-1-true-direction-spectral-20261128",
+      "blob_sha": "2d8003dd5f0b4a51be078e6787695453e7e49f21",
+      "sections": [
+        "核验清单（未闭合）/原始权重",
+        "档案来源与完整性"
+      ],
+      "finding": "Explicitly records missing variablewise W_alpha formula, Fourier normalization, dyadic partitions; R02-R34 are reconstructed summaries without full replies."
+    }
+  ],
+  "library_bounded_trace": {
+    "title_query": "round_30",
+    "title_results": 0,
+    "semantic_queries": [
+      "高谱 W_alpha 原子 Poisson",
+      "好素数分母大筛 加权插值"
+    ],
+    "relevant_hits": [
+      "round_39_poisson_appendix.md",
+      "spectral_round10.md",
+      "spectral_round16.md"
+    ],
+    "conversation_candidates": [
+      "libfile_fde3_f-3603c96422648191a1509af5f158fc3c_b16923d1bd6881918dcbdee2321d458c",
+      "libfile_fde3_f-99b3def6f25c8191924cc0a613fc56c3_b16923d1bd6881918dcbdee2321d458c"
+    ],
+    "limitation": "No matching complete R30 synthesis recovered by this bounded query. Not a claim that every archive has been exhausted."
+  },
+  "external_primary_sources": [
+    {
+      "url": "https://arxiv.org/pdf/2501.17254",
+      "authors": "Jean Van Schaftingen and Leon Winter",
+      "title": "Trace theory for gauge-covariant Sobolev spaces",
+      "positions": [
+        "(2.4)",
+        "Lemma 2.1"
+      ],
+      "use": "Gauge-covariance mechanism; actual one-dimensional commutator statements independently proved in manuscript."
+    },
+    {
+      "url": "https://arxiv.org/pdf/2312.02895",
+      "authors": "Javier Parcet, Mikael de la Salle, Eduardo Tablate",
+      "title": "The local geometry of idempotent Schur multipliers",
+      "positions": [
+        "Theorem A"
+      ],
+      "use": "Continuous local obstruction for nonzero determinant thresholds. No quantitative lower bound asserted for actual arithmetic finite support."
+    },
+    {
+      "url": "https://ems.press/content/serial-article-files/39116?nt=1",
+      "authors": "Henryk Iwaniec",
+      "title": "The large sieve with prime moduli",
+      "positions": [
+        "Theorem 1 (D. Wolke), (1.3)",
+        "Section 2 dual formulation"
+      ],
+      "use": "All nonzero prime-denominator frequencies, arbitrary coefficients, X <= Q^2 log(Q)^(-8), loglog factor retained."
+    }
+  ]
+}

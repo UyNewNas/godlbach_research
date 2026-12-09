@@ -1,0 +1,186 @@
+{
+  "round": 24,
+  "date": "2026-12-08",
+  "timezone": "Asia/Shanghai",
+  "claims_unconditional_goldbach_proof": false,
+  "abc_or_grh_used_as_proven_input": false,
+  "old_rounds_modified": false,
+  "lean_run": false,
+  "engineering_dashboard_modified": false,
+  "claims": [
+    {
+      "id": "C24_FEATURE_MAX",
+      "status": "proved_local",
+      "claim": "固定k特征的矩形最大乘法大筛，费用log^(2k)",
+      "source": "conductor_round24.md",
+      "review": "review_spectral_conductor_round24.md"
+    },
+    {
+      "id": "C24_ALL_LOW",
+      "status": "proved_local_with_frozen_bridge",
+      "claim": "完整F23在e,ep,er模数上的三低矩与同一真实基线校准",
+      "source": "conductor_round24.md",
+      "review": "review_spectral_conductor_round24.md"
+    },
+    {
+      "id": "C24_BAD_POWER",
+      "status": "proved_method_stop",
+      "claim": "真实开放三素数源的现有零半径能量指数>813/800",
+      "source": "conductor_round24.md"
+    },
+    {
+      "id": "C24_BASELINE",
+      "status": "proved_method_stop",
+      "claim": "完整负基线系数>1/420>12*0.000195345；J>=0及上界不足",
+      "source": "conductor_round24.md"
+    },
+    {
+      "id": "C24_JOINT",
+      "status": "open",
+      "claim": "J23与V*B23的原绝对误差及其他全局费用",
+      "budget_is_proven": false,
+      "remaining_budget": "0.000195345"
+    },
+    {
+      "id": "R24_POSITIVE_LAW",
+      "status": "proved_local_with_R23_input",
+      "claim": "原正基测度小因子律及总质量11/27+o(1)",
+      "source": "ratios_round24.md",
+      "review": "review_quaternion_ratios_round24.md"
+    },
+    {
+      "id": "R24_MINIMUM_PRIME",
+      "status": "proved_local",
+      "claim": "原归一化正测度下P(Pminus>exp(c/delta))趋exp(-I(c))",
+      "source": "ratios_round24.md"
+    },
+    {
+      "id": "R24_ADAPTED_WEIGHTS",
+      "status": "proved_local",
+      "claim": "新尺度分组辅助权L2重构及保留原符号的选定因子恒等式",
+      "source": "ratios_round24.md",
+      "review": "review_quaternion_ratios_round24.md"
+    },
+    {
+      "id": "R24_SIGNED_TYPEII",
+      "status": "open",
+      "claim": "原w*kappa与Möbius粗糙符号的反射TypeII，总误差o(delta*N*S(N))"
+    },
+    {
+      "id": "S24_H1_SYNTHESIS",
+      "status": "proved_local",
+      "claim": "明确合成算子的慢H1四阶界，不额外支付X相位导数",
+      "source": "spectral_round24.md",
+      "review": "review_root_round24.md"
+    },
+    {
+      "id": "S24_PHYSICAL_MULTIPLIERS",
+      "status": "proved_local",
+      "claim": "R23母能量对固定联合物理系数统一",
+      "source": "spectral_round24.md"
+    },
+    {
+      "id": "S24_PHYSICAL_GCD",
+      "status": "conditional_source_transfer",
+      "claim": "原F,Q,w及逐原子来源一致时，尾尾物理gcd掩码以X^o(1)费用支付",
+      "source": "spectral_round24.md",
+      "review": "review_root_round24.md"
+    },
+    {
+      "id": "S24_ORIGINAL_SOURCE",
+      "status": "open_original_archive_schema",
+      "claim": "完整历史W_alpha, Z_hi归一化、相位和投影顺序未恢复",
+      "source": "spectral_round24.md"
+    },
+    {
+      "id": "S24_FREQUENCY_MASKS",
+      "status": "open",
+      "claim": "四个正阈值频率交叉行列式掩码及统一主包能量"
+    },
+    {
+      "id": "Q24_ROLES",
+      "status": "proved_source_classification",
+      "claim": "原四种物理层的P/S2余坐标角色",
+      "source": "quaternion_round24.md",
+      "review": "review_root_round24.md"
+    },
+    {
+      "id": "Q24_DISCRIMINANT_AVERAGE",
+      "status": "proved_local",
+      "claim": "每奇素数恰(p-1)/2个Hamilton判别式非平方；粗SF Jacobi比例同趋1/2",
+      "source": "quaternion_round24.md",
+      "review": "review_root_round24.md"
+    },
+    {
+      "id": "Q24_SUPPLY",
+      "status": "open",
+      "claim": "最终lambda清单与原a*b联合供应；旧I=4和核损失未改善"
+    },
+    {
+      "id": "P24_RECTANGLE",
+      "status": "proved_local_analytic",
+      "claim": "单个两行两列矩形的任意长整数参数词无不同原窗返回",
+      "source": "p7_round24.md",
+      "review": "review_conductor_p7_round24.md"
+    },
+    {
+      "id": "P24_SEVEN",
+      "status": "proved_local_computer_assisted_independently_reviewed",
+      "claim": "X>2^7000，全部长度<=7整数参数词无不同原角色窗返回",
+      "source": "p7_round24.md",
+      "review": "review_conductor_p7_round24.md",
+      "numeric_parameter_values_sampled": 0
+    },
+    {
+      "id": "P24_LONGER_NONRECTANGLE",
+      "status": "open",
+      "claim": "至少八步且跨矩形词尚未排除，几何返回仍不等于素数供应"
+    },
+    {
+      "id": "ABC24",
+      "status": "direct_statements_only_not_admitted",
+      "claim": "已直接读取实际上传归档：41份声明全部主定理sorry；未提供完整ABC等证明，未纳入无条件输入",
+      "source": "abc_audit/Alpoge_Archive_Direct_Audit_20261208.md",
+      "archive_sha256": "8320c39d8c43ba74d4ba5d3b2e3bb87a6340764d1c2e5d923d3f99f848636796"
+    },
+    {
+      "id": "ABC24_DIRECT_SOURCE_STOP",
+      "status": "proved_local_method_stop",
+      "claim": "原J23每个贡献点约分后rad(abc)>2c，直接ABC自动满足，包括gcd(t,N)>1；不排除间接迁移",
+      "source": "abc_audit/abc_conductor_direct_audit.md",
+      "independent_review": "quaternion branch narrow review: passed; scope recorded in direct audit main report"
+    },
+    {
+      "id": "ABC24_SUMPRODUCT_STOP",
+      "status": "proved_local_method_stop",
+      "claim": "原不交素数窗口乘积映射单射，直接和积析取的乘积集分支已自动满足",
+      "source": "abc_audit/abc_conductor_direct_audit.md"
+    },
+    {
+      "id": "GOLDBACH24",
+      "status": "not_proved",
+      "claim": "全部充分大偶数目标下界、显式衔接阈值与完整有限范围认证尚未获得"
+    }
+  ],
+  "priority_next_inputs": [
+    "原F23联合项对真实基线的两侧控制，尤其明确坏区域",
+    "新delta*log(p)尺度上保留原kappa的反射TypeII",
+    "完整逐原子谱来源及实际频率乘子统一估计",
+    "落实lambda来源后的P/S2真实联合计数",
+    "至少八步跨矩形返回只有在有新的解析结构时重开"
+  ],
+  "direct_archive_audit": {
+    "actual_upload_read": true,
+    "archive_size_bytes": 69913,
+    "files": 41,
+    "lines": 7424,
+    "main_theorem_sorry": 41,
+    "full_read_files": 32,
+    "full_read_lines": 4584,
+    "remaining_files_statement_and_object_review": 9,
+    "lean_compiled": false,
+    "all_semantics_certified": false,
+    "proof_of_abc_received": false,
+    "original_five_branch_manuscripts_modified": false
+  }
+}

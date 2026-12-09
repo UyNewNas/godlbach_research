@@ -1,0 +1,97 @@
+{
+  "status": "PASS",
+  "scope": "Finite exact product tilt, block means, independent-group variance, and selected-prime-factor identity only. No asymptotic or Goldbach claim.",
+  "product_states_checked": 896,
+  "planting_identities_checked": 1792,
+  "cases": [
+    {
+      "excluded_primes": [],
+      "test_delta": 1,
+      "states": 256,
+      "mass_exact": "32875620117836606123/54836061790473216000",
+      "block_means_exact": [
+        "716/2003",
+        "92656/417781",
+        "44568/259363",
+        "1686376/13784077"
+      ],
+      "average_variance_exact": "1133196391749035969/77908376469327552"
+    },
+    {
+      "excluded_primes": [],
+      "test_delta": 2,
+      "states": 256,
+      "mass_exact": "19344035424873087440773456627/27188915298521181881195520000",
+      "block_means_exact": [
+        "473360/1125869",
+        "1027232/4097857",
+        "46561104/246535249",
+        "2220752/17006831"
+      ],
+      "average_variance_exact": "9434532754484340810295379/785603579068989518653440"
+    },
+    {
+      "excluded_primes": [
+        3
+      ],
+      "test_delta": 1,
+      "states": 128,
+      "mass_exact": "2528893855218200471/3046447877248512000",
+      "block_means_exact": [
+        "92656/417781",
+        "44568/259363",
+        "1686376/13784077",
+        "144/2003"
+      ],
+      "average_variance_exact": "60035091958189019/1740969306577152"
+    },
+    {
+      "excluded_primes": [
+        3
+      ],
+      "test_delta": 2,
+      "states": 128,
+      "mass_exact": "449861288950536917227289689/503498431454095960762880000",
+      "block_means_exact": [
+        "1027232/4097857",
+        "46561104/246535249",
+        "2220752/17006831",
+        "2016/26183"
+      ],
+      "average_variance_exact": "459210915835284101543/15489902128001032704"
+    },
+    {
+      "excluded_primes": [
+        3,
+        7
+      ],
+      "test_delta": 1,
+      "states": 64,
+      "mass_exact": "440981490767586559/507741312874752000",
+      "block_means_exact": [
+        "127676/587951",
+        "1686376/13784077",
+        "144/2003",
+        "256/4591"
+      ],
+      "average_variance_exact": "70713261016744439/992147291947008"
+    },
+    {
+      "excluded_primes": [
+        3,
+        7
+      ],
+      "test_delta": 2,
+      "states": 64,
+      "mass_exact": "673781261533505118163689/733962728067195278080000",
+      "block_means_exact": [
+        "4748656/19324031",
+        "2220752/17006831",
+        "2016/26183",
+        "1536/26101"
+      ],
+      "average_variance_exact": "31871994151879969393/510237696373751808"
+    }
+  ],
+  "manuscript_sha256": "f21ce91e71b0a71fc69ea46f8cd91bf49740013852a5ca58c88c6fa97d0288a2"
+}
