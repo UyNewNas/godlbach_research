@@ -1,0 +1,58 @@
+{
+  "round": 46,
+  "status": "NOT_PROVED",
+  "parent": "5e03aa9a4dafce9b613e39267b45a018beac64f8",
+  "resource_priority": {
+    "spectral": 60,
+    "ratios": 40,
+    "meaning": "research emphasis; not measured compute"
+  },
+  "subrounds": [
+    {
+      "id": "46.1",
+      "route": "spectrum",
+      "results": [
+        "nonzero determinant delta=k t with long primitive K>X^(9/50), 1<=|t|<=log^C, either orientation: actual counting fourth arbitrary logarithmic saving",
+        "full-row Q recovery and original good-row subsource"
+      ],
+      "scope": "fixed separable canonical windows and recovered R42 smooth weight; historical full binding OPEN",
+      "open": [
+        "positive-power reduced determinant range and two-short-content nonzero source",
+        "historical SOURCE and remaining original conditional inputs"
+      ],
+      "stop": "retain R45; no repeat of zero source or fixed-log reduced determinant estimates; do not infer full nonzero source or arbitrary additional masks",
+      "restart": "actual remaining signed nonzero physical estimates or verified historical same-source map with remaining consumers"
+    },
+    {
+      "id": "46.2",
+      "route": "Ratios",
+      "results": [
+        "Evans exact E2 shift-correlation admission failed for original fixed reflection and weighted core"
+      ],
+      "new_paid_original_ABS_obligations": 0,
+      "open": [
+        "original ABS, true B coverage, matched T4^sep or V^-",
+        "signed fiber energy"
+      ],
+      "stop": "unchanged R42–45; stop direct average-shift invocation; no further substitute goals or necessary conditions as payment",
+      "restart": "unchanged original fixed-N weighted arithmetic supply paying ABS or original deficit/correlation"
+    }
+  ],
+  "frozen": [
+    {
+      "id": "37.3",
+      "route": "conductor"
+    },
+    {
+      "id": "37.4",
+      "route": "P5/P7"
+    },
+    {
+      "id": "37.5",
+      "route": "quaternion/actual prime graph"
+    }
+  ],
+  "frozen_restart_file": "../round_37/stopping_signals_round37_3_5.json",
+  "verification": "Finite spectral diagnostics executed; Ratios admission audit only. No Lean, independent review or global proof.",
+  "old_rounds_37_50": "cancelled history not inherited"
+}

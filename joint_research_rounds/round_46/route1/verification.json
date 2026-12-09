@@ -1,0 +1,8 @@
+{
+  "status": "PASS_FINITE_DIAGNOSTICS_ONLY",
+  "reduced_determinant_cases": 99216,
+  "partner_progression_cases": 5160,
+  "opposite_content_cases": 16536,
+  "finite_factorization_cases": 860,
+  "note": "integer signed stand-ins; no independent analytic verification"
+}
