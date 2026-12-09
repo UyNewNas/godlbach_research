@@ -16,7 +16,31 @@
       "report": "route2/ratios_round37_2.md",
       "manifest": "route2/manifest_round37_2.json",
       "status": "partial mathematical result; T4 open"
+    },
+    {
+      "id": "37.3",
+      "route": "conductor",
+      "report": "conductor_round37_3.md",
+      "manifest": "manifest_round37_3_5.json",
+      "status": "FROZEN_NO_ADMITTED_RESTART",
+      "stopping_signals": "stopping_signals_round37_3_5.json"
+    },
+    {
+      "id": "37.4",
+      "route": "P5/P7",
+      "report": "route3/p7_round37_4.md",
+      "manifest": "manifest_round37_3_5.json",
+      "status": "FROZEN_NO_ADMITTED_RESTART",
+      "stopping_signals": "stopping_signals_round37_3_5.json"
+    },
+    {
+      "id": "37.5",
+      "route": "quaternion/actual prime graph",
+      "report": "route3/quaternion_round37_5.md",
+      "manifest": "manifest_round37_3_5.json",
+      "status": "FROZEN_NO_ADMITTED_RESTART",
+      "stopping_signals": "stopping_signals_round37_3_5.json"
     }
   ],
-  "other_routes": "Frozen at R36; canceled R37–50 not inherited."
+  "other_routes": "37.3–37.5 freeze after explicit restart audit; 37.1–37.2 results preserved; cancelled old 37–50 not inherited."
 }

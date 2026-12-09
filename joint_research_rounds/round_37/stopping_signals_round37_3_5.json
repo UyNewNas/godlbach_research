@@ -1,0 +1,50 @@
+{
+  "round": 37,
+  "status": "NOT_PROVED",
+  "mathematical_base": "a4407a905d99e0fbe879884d508bdd286625e6c9",
+  "direct_parent": "6d9bcaa561a789dadd5028f682453c9b53b9fe35",
+  "decision": "freeze only routes without admitted restart; no change to R37.1/R37.2 mathematical evidence",
+  "routes": [
+    {
+      "id": "37.3",
+      "route": "conductor",
+      "state": "FROZEN_NO_ADMITTED_RESTART",
+      "new_paid_original_obligations": 0,
+      "report": "conductor_round37_3.md",
+      "blocker": "original four-distinct signed term; actual masks; common large multiplier and recombination",
+      "restart": "admitted E_F <= x^(2-Gamma-2omega-eta) or actual strict o(x) consumer with all costs",
+      "pending_unverified_lead": "Pascadi arXiv:2611.34917 Theorem 3.10 full RHS unavailable; not certified or ruled out",
+      "audit": "exact rational exponent budget only"
+    },
+    {
+      "id": "37.4",
+      "route": "P5/P7",
+      "state": "FROZEN_NO_ADMITTED_RESTART",
+      "new_paid_original_obligations": 0,
+      "report": "route3/p7_round37_4.md",
+      "blocker": "actual weighted source and return positivity; singleton loss; general-center coverage",
+      "restart": "actual weighted return lower bound or source lower and singleton upper with original losses; or valid new fixed-N prime supply with full masks"
+    },
+    {
+      "id": "37.5",
+      "route": "quaternion/actual prime graph",
+      "state": "FROZEN_NO_ADMITTED_RESTART",
+      "new_paid_original_obligations": 0,
+      "report": "route3/quaternion_round37_5.md",
+      "blocker": "actual prime edge mass (not candidate graph spectrum)",
+      "restart": "direct quantitative original prime-edge mass lower bound or original sufficient core plus paid true degree and common-neighbor estimates"
+    }
+  ],
+  "retained_research": [
+    {
+      "id": "37.1",
+      "status": "retain results; source and signed obligations open"
+    },
+    {
+      "id": "37.2",
+      "status": "retain results; T4 upper and ABS/signed obligations open"
+    }
+  ],
+  "verification": "Only 37.3 exact exponent arithmetic was executed in this turn; no independent review, Lean, or new full analytic proof. R37.1 and R37.2 results not re-certified.",
+  "old_rounds_37_to_50": "cancelled history not inherited"
+}

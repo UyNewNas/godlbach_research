@@ -1,0 +1,5 @@
+fix_small prices ['949/800', '923/800', '1199/1000', '1147/1000', '857/800'] max 1199/1000 1.199
+fix_large NOT_ADMITTED 29/50 2/5
+recip_fix_s prices ['1977/1600', '483/400', '617/500', '4749/4000', '1773/1600'] max 1977/1600 1.235625
+recip_fix_t prices ['1987/1600', '97/80', '1239/1000', '4763/4000', '71/64'] max 1987/1600 1.241875
+pascadi multiplier term price: 113/100 four-distinct gap: 13/100

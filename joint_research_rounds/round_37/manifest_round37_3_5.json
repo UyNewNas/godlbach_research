@@ -1,0 +1,43 @@
+{
+  "round": 37,
+  "subrounds": [
+    "37.3",
+    "37.4",
+    "37.5"
+  ],
+  "status": "NOT_PROVED",
+  "base_commit": "6d9bcaa561a789dadd5028f682453c9b53b9fe35",
+  "scope": "File identity only; no new paid original analytic obligation",
+  "files": [
+    {
+      "path": "conductor_round37_3.md",
+      "bytes": 7571,
+      "sha256": "66495e15e9e483bb2b13524b8bbf2412a6ce88a51f07625736b2527c432b26e8"
+    },
+    {
+      "path": "route3/p7_round37_4.md",
+      "bytes": 4624,
+      "sha256": "f70ec3e52237760d64cca6433f42f1364321d24de68a075530a66db8589aba2c"
+    },
+    {
+      "path": "route3/quaternion_round37_5.md",
+      "bytes": 3936,
+      "sha256": "051894ed0c43e4786e5718bd16ea35cbc387999fc4c5478027bb65712c214f53"
+    },
+    {
+      "path": "exponent_audit_37_3.py",
+      "bytes": 615,
+      "sha256": "af7ff8bbe419de3e009ac8a885c856cd79428d2e0f293491e89dc59c0fb826a7"
+    },
+    {
+      "path": "exponent_audit_37_3.txt",
+      "bytes": 399,
+      "sha256": "1cbfffde067352c0f6a98ae733777ed6a0d3f3b6283d5e8cffad9f821ac13490"
+    },
+    {
+      "path": "stopping_signals_round37_3_5.json",
+      "bytes": 2268,
+      "sha256": "a30fdb6d3574b41d77c0001c1b9e392fc34a3685e0143cc9bdd7ecfacbc5c0a2"
+    }
+  ]
+}
