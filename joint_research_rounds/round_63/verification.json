@@ -1,0 +1,6 @@
+{
+  "status": "PASS_FINITE_CRT_ONLY",
+  "cases": 1944,
+  "exponents": "1-2*(13/20)+1/5=-1/10",
+  "limitations": "No actual arithmetic asymptotic or prime correlation test."
+}
