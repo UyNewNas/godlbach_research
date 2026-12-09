@@ -1,0 +1,60 @@
+{
+  "round": 58,
+  "status": "NOT_PROVED",
+  "parent": "806df2a4ffc83c67f60a35cc823235fd4f7b478d",
+  "resource_priority": {
+    "spectral": 60,
+    "ratios": 40,
+    "meaning": "research emphasis; not measured compute"
+  },
+  "subrounds": [
+    {
+      "id": "58.1",
+      "route": "spectrum",
+      "results": [
+        "actual complete physical coefficient l2 energy O(H^-1 log^15 X), including slow derivative",
+        "all same-modulus fourth terms O_eps(X^-1/4+eps); two distinct prime denominator exact-collision terms O(X^-3/10 log^30 X)",
+        "mixed-modulus nonexact terms OPEN"
+      ],
+      "scope": "R41 fixed complete canonical unprojected source, R42 recovered weight; Q/P4 separate; fourth expansion components not atom-disjoint payments; historical binding OPEN",
+      "open": [
+        "general natural frequency short-content and signed nonzero source",
+        "historical SOURCE and original external conditions"
+      ],
+      "stop": "retain R45–57; stop optimizing exact collision or single-arc terms; mixed-modulus nonexact actual arithmetic required",
+      "restart": "actual remaining signed nonzero physical estimates or verified historical mapping with remaining consumers"
+    },
+    {
+      "id": "58.2",
+      "route": "Ratios",
+      "results": [
+        "actual fixed-N far covariance admission audit: proportional affine pairs and dependent polynomial translate/product constraint block direct standard prime-pattern theorem transfer",
+        "NEW_PAID_ABS=0"
+      ],
+      "new_paid_original_ABS_obligations": 0,
+      "open": [
+        "original ABS, true B coverage, T4^sep/V^-",
+        "signed fiber energy"
+      ],
+      "stop": "retain R42–57; no direct independent-translate polynomial or finite-complexity theorem transfer; actual fixed-center weighted arithmetic needed",
+      "restart": "unchanged original fixed-N weighted arithmetic supply paying ABS or original deficit/correlation"
+    }
+  ],
+  "frozen": [
+    {
+      "id": "37.3",
+      "route": "conductor"
+    },
+    {
+      "id": "37.4",
+      "route": "P5/P7"
+    },
+    {
+      "id": "37.5",
+      "route": "quaternion/actual prime graph"
+    }
+  ],
+  "frozen_restart_file": "../round_37/stopping_signals_round37_3_5.json",
+  "verification": "Finite exact congruence/identity checks and floating Fourier identity diagnostics; no Lean or independent review.",
+  "old_rounds_37_50": "cancelled history not inherited"
+}

@@ -1,0 +1,8 @@
+{
+  "status": "PASS_FINITE_DIAGNOSTICS_ONLY",
+  "exact_frequency_collision_cases": 4836,
+  "two_prime_collision_cases": 1656,
+  "same_modulus_energy_cases": 120,
+  "reflection_stretch_cases": 183365,
+  "note": "Exact integer congruences and floating point Fourier identities at relative tolerance 1e-7; not asymptotic proof or reflected-prime correlation."
+}

@@ -5128,6 +5128,63 @@
           "sha256": "a188626d130c9500a16a3c496bbae2713a6e87a72a83cab714bf8bfb42726547"
         }
       ]
+    },
+    {
+      "round": 58,
+      "status": "NOT_PROVED",
+      "parent_round": 57,
+      "parent_directory": "prior_round57",
+      "new_file_count": 8,
+      "files": [
+        {
+          "within_round_path": "Goldbach_Round58_20261210.md",
+          "archive_path": "joint_research_rounds/round_58/Goldbach_Round58_20261210.md",
+          "bytes": 528,
+          "sha256": "4c278c2e69f2e1ccd4846573b0d10cfced129e3191f70ec39f9f01ab44d158f3"
+        },
+        {
+          "within_round_path": "route1/spectral_round58_1.md",
+          "archive_path": "joint_research_rounds/round_58/route1/spectral_round58_1.md",
+          "bytes": 5564,
+          "sha256": "7afcf2e7fad5ab2b452548579d66d9bdb567b2e46c3afa8a9f6e578f45da331b"
+        },
+        {
+          "within_round_path": "route2/ratios_round58_2.md",
+          "archive_path": "joint_research_rounds/round_58/route2/ratios_round58_2.md",
+          "bytes": 5055,
+          "sha256": "78f2f5b727f0991a0f6cd4d6584fc4a8e8bf22d2a636a682817c29838121e3f0"
+        },
+        {
+          "within_round_path": "check.js",
+          "archive_path": "joint_research_rounds/round_58/check.js",
+          "bytes": 2103,
+          "sha256": "f037cb856dbb962afe8aac623ff5cc6f83623bf62214bef355eee147ad67b08c"
+        },
+        {
+          "within_round_path": "verification.json",
+          "archive_path": "joint_research_rounds/round_58/verification.json",
+          "bytes": 359,
+          "sha256": "a3f1f4bb6e7b5ecf70fefe8ff0673e29509ec448079b1978f176245fd27f2bf2"
+        },
+        {
+          "within_round_path": "stopping_signals_round58.json",
+          "archive_path": "joint_research_rounds/round_58/stopping_signals_round58.json",
+          "bytes": 2438,
+          "sha256": "3ab468904b6243d978d4ede84c64ddef99d87afe29f342bfb7d8acf44240e3e1"
+        },
+        {
+          "within_round_path": "SUBROUNDS.json",
+          "archive_path": "joint_research_rounds/round_58/SUBROUNDS.json",
+          "bytes": 556,
+          "sha256": "5b73e74e671afa9317abe2609aa7f92867f69518c22a06b0071e89b69769297f"
+        },
+        {
+          "within_round_path": "manifest_round58.json",
+          "archive_path": "joint_research_rounds/round_58/manifest_round58.json",
+          "bytes": 1242,
+          "sha256": "6edf65a017ab6da793855b425457ebec1c28eb35f9a47c377cf6785bcaf1d190"
+        }
+      ]
     }
   ]
 }
