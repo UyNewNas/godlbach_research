@@ -1,0 +1,242 @@
+{
+  "round": 26,
+  "date": "2026-12-08",
+  "timezone": "Asia/Shanghai",
+  "baseline": "prior_round25/Goldbach_Round25_20261208.md",
+  "final_status": "NOT_PROVED",
+  "claims_unconditional_goldbach_proof": false,
+  "lean_kernel_run": false,
+  "abc_engineering_modified": false,
+  "g19_modified": false,
+  "remote_git_written": false,
+  "old_rounds_modified": false,
+  "unproved_conjectures_admitted_as_proven_inputs": [],
+  "conductor_budget": {
+    "scope": "Inherited local sufficient target only; full global source obligations remain open",
+    "r25_paid_source": "1_B25 E25",
+    "r25_paid_strict_local_price": "0.00000401",
+    "r25_deduction_count": 1,
+    "r25_superseded_provisional_price": "0.00002813",
+    "r26_new_paid_sources": [],
+    "r26_new_deduction": "0",
+    "remaining_target": "0.000191335",
+    "remaining_target_fraction": "38267/200000000",
+    "remaining_budget_is_proven": false,
+    "normalization": "Q_N = S(N)*x/(2 log x), x=2N/3"
+  },
+  "claims": [
+    {
+      "id": "C26_RAW_ENERGY",
+      "status": "proved_local_identity_and_method_stop",
+      "claim": "Exact raw-energy uniform term and its full original-prime-family lower bound; rephased counterexample to unweighted centering inside arbitrary-coefficient Holder",
+      "source": "conductor_round26.md",
+      "review": "route1/review_conductor_round26.md",
+      "scope": "Complete original prime families for the asymptotic lower bound; not arbitrary sparse subfamilies"
+    },
+    {
+      "id": "C26_CENTERED_SIX",
+      "status": "proved_local_reduction_and_restricted_method_stop",
+      "claim": "Correct Gram sixth-trace deficit; uniform unit-numerator lower bound stops the current outer-Holder route where Gamma+5(u+v)/6>1",
+      "source": "conductor_round26.md",
+      "review": "route1/review_conductor_round26.md",
+      "open": "No small upper bound for the actual numerator -Nh"
+    },
+    {
+      "id": "C26_FRACTION_ADMISSION",
+      "status": "specified_theorems_insufficient_in_original_grouping",
+      "claim": "Actual large numerator and critical frequency band keep the audited BC and Pascadi direct bounds above the required power",
+      "source": "conductor_round26.md",
+      "scope": "Only exact stated versions, coefficients and grouping; not a lower bound for the actual sum"
+    },
+    {
+      "id": "C26_ORIGINAL_JOINT",
+      "status": "open",
+      "claim": "F25 actual joint count against the identical baseline, outside-box and high-conductor terms, full source and positivity"
+    },
+    {
+      "id": "R26_L1_GROWING_K",
+      "status": "proved_local_with_frozen_R24_positive_law",
+      "claim": "L1 signed reconstruction with error 2h*r+O(epsilon); growing K, subpower selected product, whole marked-process TV and fixed interior Beta/Gamma window",
+      "source": "route2/ratios_round26.md",
+      "review": "route3/review_ratios_round26.md"
+    },
+    {
+      "id": "R26_ACTUAL_SMALL_SIGN",
+      "status": "proved_local_with_frozen_R24_positive_law",
+      "claim": "Actual residual small-prime Mobius sign is o(1) against bounded past-measurable tests; O(exp(-lambda*J)+epsilon+delta^2)",
+      "source": "route2/ratios_round26.md",
+      "review": "route3/review_ratios_round26.md",
+      "scope": "The rough factor and original kappa are not past-measurable by this proof"
+    },
+    {
+      "id": "R26_FIXED_PARAMETER_DIAGONAL",
+      "status": "proved_conditional_quantifier_reduction",
+      "claim": "A matched fixed-(K,C) source theorem with the needed parameter-window control would permit a sufficiently slow staircase sequence",
+      "source": "route2/ratios_round26.md",
+      "open": "No such matched arithmetic input has been supplied"
+    },
+    {
+      "id": "R26_ROUGH_COVARIANCE",
+      "status": "open",
+      "claim": "Original weighted conditional covariance between residual active parity and w*kappa*mu(rough part)"
+    },
+    {
+      "id": "S26_TRANSLATED_MOTHER",
+      "status": "proved_in_explicit_retained_mother_model",
+      "claim": "Exact p-independent translated mother; fixed-h collisions paid; complete uniform energy exponent 39/20 at subpower kernel cost",
+      "source": "route1/spectral_round26.md",
+      "reviews": [
+        "route2/review_spectral_fixed_h_round26.md",
+        "review_root_round26.md"
+      ],
+      "scope": "Full historical source, extra centering and tail-main obligations remain open"
+    },
+    {
+      "id": "S26_ZERO_MODE",
+      "status": "proved_true_prime_subsource_counterexample_and_projection_audit",
+      "claim": "An admitted physical choice and bounded modulation have zero-mode energy at least X^(39/20-o(1)); original Q/F conditions recorded",
+      "source": "route1/spectral_round26.md",
+      "review": "route3/review_spectral_source_round26.md",
+      "scope": "Existence in the admitted class, not a lower bound for every frozen window"
+    },
+    {
+      "id": "S26_FOUR_SOFT",
+      "status": "proved_same_source_interface_bound_not_budget_closed",
+      "claim": "Joint four-soft-window bound X^(13/8+epsilon) at the original scale; coarse two-ended S range can be paid",
+      "source": "route1/spectral_round26.md",
+      "review": "route2/review_spectral_fixed_h_round26.md",
+      "effective_exponent": "13/8",
+      "superseded_in_round_exponent": "131/80",
+      "target_exponent": "8/5",
+      "unpaid_gap": "1/40"
+    },
+    {
+      "id": "S26_INCIDENCE",
+      "status": "proved_local_grid_injection_and_finite_field_identity",
+      "claim": "Same-row distinct primitive-column embedding and exact K*K* identity; true labels first aggregated",
+      "source": "route1/spectral_round26.md",
+      "scope": "Does not pay original four-column Schur norm, cross-row cost or other-column atom multiplicity"
+    },
+    {
+      "id": "S26_HARD_AND_FULL_SOURCE",
+      "status": "open",
+      "claim": "Original hard transition, full historical source equality, tail-main packets and final original row budget"
+    },
+    {
+      "id": "P26_ALL_FINITE_WORDS",
+      "status": "proved_local_analytic_independently_reviewed",
+      "claim": "At a single explicit threshold, every finite integer-parameter word in the original nine flows has no distinct original-window return",
+      "source": "route3/p7_round26.md",
+      "review": "route2/review_p7_round26.md",
+      "thresholds": {
+        "P7": "X>2^(3200/19)",
+        "P5": "X>2^(160000/1333)"
+      },
+      "supersedes": "P25_BEYOND_GROWING_LENGTH only for this same-nine-flow mechanism",
+      "scope": "Frozen six roles and original windows; no prime supply or Goldbach conclusion"
+    },
+    {
+      "id": "P26_PRIME_SUPPLY",
+      "status": "open",
+      "claim": "An independent arithmetic correspondence or actual six-prime positive count"
+    },
+    {
+      "id": "Q26_EXACT_CRT",
+      "status": "proved_local_exact_algebra_independently_reviewed",
+      "claim": "Complete Jacobi mean mu(n), original-weighted covariance and orthogonal divisor variance decomposition",
+      "source": "route3/quaternion_round26.md",
+      "review": "route2/review_quaternion_round26.md"
+    },
+    {
+      "id": "Q26_ESTIMATOR_STOPS",
+      "status": "proved_for_explicit_estimators_only",
+      "claim": "Importance-sampled independent, shared-CRT uncorrected, and raw equal-weight truncation precision lower bounds",
+      "source": "route3/quaternion_round26.md",
+      "review": "route2/review_quaternion_round26.md",
+      "scope": "No general computational lower bound; no exclusion of new control variates or nonuniform quadrature"
+    },
+    {
+      "id": "Q26_ORIGINAL_JOINT_SUPPLY",
+      "status": "open",
+      "claim": "Original strict P/P,P/S2,S2/P,S2/S2 same-center signed supply and covariance budget"
+    },
+    {
+      "id": "GOLDBACH26",
+      "status": "not_proved",
+      "claim": "Uniform positivity for all sufficiently large even N, effective joining threshold and all remaining even N"
+    }
+  ],
+  "stop_signals": [
+    {
+      "code": "C26-RAW",
+      "trigger": "Uniform raw energy already fills the stated leading power",
+      "resume_requires": "Actual phase-centered quantity, special coefficient structure, or inter-modulus cancellation"
+    },
+    {
+      "code": "C26-SIX-UNIFORM",
+      "trigger": "Gamma+5(u+v)/6>1 for the uniform-numerator sixth-moment plus current Holder method",
+      "resume_requires": "Actual -Nh correlation, corrected higher moments, or a different operator estimate"
+    },
+    {
+      "code": "C26-FRACTION-DIRECT",
+      "trigger": "Audited direct fraction bounds fail at the actual large numerator and critical band",
+      "resume_requires": "Original joint endpoint estimate or fully paid new decomposition"
+    },
+    {
+      "code": "R26-COV",
+      "trigger": "Rough-factor/kappa conditional covariance remains unbounded",
+      "resume_requires": "Original-source covariance bound or a matched fixed-parameter theorem plus legal diagonalization"
+    },
+    {
+      "code": "R26-RANDOMIZE",
+      "trigger": "Corrected Mobius sign is constant when the original integer is fixed",
+      "resume_requires": "Cancellation between different actual integers"
+    },
+    {
+      "code": "S26-MASK",
+      "trigger": "13/8 exceeds 8/5; original hard transition remains unpaid",
+      "resume_requires": "Actual nonzero mother energy below 19/10 or corresponding Fourier-weighted average, plus hard-boundary estimate"
+    },
+    {
+      "code": "P26-ALL-WORDS",
+      "trigger": "Uniform true-coordinate growth beyond the explicit threshold",
+      "resume_requires": "A new role-preserving arithmetic correspondence or independent prime supply"
+    },
+    {
+      "code": "Q26-SAMPLING",
+      "trigger": "Exact variance/lattice lower bounds for the explicitly specified estimators",
+      "resume_requires": "Arithmetically supplied control variates, nonuniform quadrature or genuine source correlation"
+    }
+  ],
+  "file_hashes": {
+    "Goldbach_Round26_20261208.md": "8897b21ecf03e72407cc2b0d7b44160db0bbac5c72f8f34cfe0947243013f813",
+    "conductor_round26.md": "fab91fc2b3d67d598203ff74b6586ee641ea6c0062a78e7999c3e33c50cb169b",
+    "route1/spectral_round26.md": "b34efaec94609b791da68cfae9b27c2de29afd549268a348e0a647a294b9df1a",
+    "route2/ratios_round26.md": "80a57e05f83ec80fee1c1d25deb4767cded01bb50a2432fc8ff23663d97205d3",
+    "route3/p7_round26.md": "f5939a9c332e351dc9fca7a2d990f0f43a8a6fd9e44948fd5a6409f3fa9424af",
+    "route3/quaternion_round26.md": "fe342c1a28fba7542f3b05f410fe11f1d2034cc62ea1e5abc5071aabde8f69a4",
+    "review_root_round26.md": "739ca13caa63ce4dfd15daae8f8effd1eb74fad9f663d11d58da781951ab7a68",
+    "route1/review_conductor_round26.md": "610be12154c680ec10c8227202d7e550dfddeba4f5d0ac61db9713b892f35821",
+    "route2/review_p7_round26.md": "9178b6d043b5f1356f1ae706f643c09802ba6b49a0d306028743fd3de5d30264",
+    "route2/review_quaternion_round26.md": "aee2fe37598b482f05d5a7dc3a476c9dcef96e92500f82720cc0d68e52a010eb",
+    "route2/review_spectral_fixed_h_round26.md": "28ed42874b80cfa6b122b754716042b8c6dacab95edb6a425231e5c48b088cf4",
+    "route3/review_ratios_round26.md": "931c472a153809ce26ead8332f4c3434a6fb2a4354d2131e3b1f603f8678be52",
+    "route3/review_spectral_source_round26.md": "c21e7cd6ab695498d6baf47135f3cd83a451d970628649f3d8bd26871c4befaf",
+    "source_cards_round26.md": "ad8043e081a8b005cfc6ca217637a7a60e923f21b970e3bb2b91e4a14d0c91f1"
+  },
+  "finite_verification": "verification_round26.json",
+  "integrity_manifest": "manifest_round26.json",
+  "research_admission_record": "source_cards_round26.md",
+  "global_obligations": [
+    "Actual original signed arithmetic correlation or a fully proved sufficient substitute",
+    "Full source recovery and all omitted errors",
+    "Strict positivity for each sufficiently large even N",
+    "An effective joining threshold and coverage of the remaining finite even range"
+  ],
+  "limitations": [
+    "Finite certificates are not infinite-range proofs",
+    "Source interfaces inherit the explicitly named upstream hypotheses",
+    "Stops apply only to their specified methods and quantifiers",
+    "No continual background work is represented as active after this report"
+  ]
+}

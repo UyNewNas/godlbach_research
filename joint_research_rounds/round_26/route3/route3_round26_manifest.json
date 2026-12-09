@@ -1,0 +1,68 @@
+{
+  "round": 26,
+  "date": "2026-12-08",
+  "timezone": "Asia/Shanghai",
+  "status": "Two route continuations independently reviewed PASS; Ratios and spectral-source audits completed.",
+  "goldbach_proved": false,
+  "files": {
+    "README.md": {
+      "sha256": "3bd0386b584ca80a6d63b3d9f4be9757407722c198666e2e67d34f728d5d1622",
+      "bytes": 2128
+    },
+    "p7_round26.md": {
+      "sha256": "f5939a9c332e351dc9fca7a2d990f0f43a8a6fd9e44948fd5a6409f3fa9424af",
+      "bytes": 13833
+    },
+    "p7_round26_certificate.json": {
+      "sha256": "e09baee526a5f3ddb66eaaee929a6b1eceb44507474cc516f9b7e4425f0436aa",
+      "bytes": 869
+    },
+    "p7_round26_certificate.py": {
+      "sha256": "a3cbf23eeb43b18a38fcce7ee9349f204afa562de8252fa5ab348dd7b942d0e4",
+      "bytes": 9196
+    },
+    "quaternion_round26.md": {
+      "sha256": "fe342c1a28fba7542f3b05f410fe11f1d2034cc62ea1e5abc5071aabde8f69a4",
+      "bytes": 13490
+    },
+    "quaternion_round26_certificate.json": {
+      "sha256": "13466822078cbebb45875c511770f9759ea9c64b5b75879c62f37af0953702fc",
+      "bytes": 1727
+    },
+    "quaternion_round26_certificate.py": {
+      "sha256": "20fac0edf95a08e198d44c26cd68da3db970ca0ca5b3a92b8d796bd7725339b1",
+      "bytes": 6003
+    },
+    "review_ratios_round26.md": {
+      "sha256": "931c472a153809ce26ead8332f4c3434a6fb2a4354d2131e3b1f603f8678be52",
+      "bytes": 10153
+    },
+    "review_ratios_round26_certificate.json": {
+      "sha256": "40433c4ef3937890e202d8b4d95e2fbebf7b8f25c9cd929ef96a22204ecf3ae4",
+      "bytes": 737
+    },
+    "review_ratios_round26_certificate.py": {
+      "sha256": "3e2000748b1866e1248e363d8c2641546b8e9860ae2e9e68c8b7988d96e3f282",
+      "bytes": 6230
+    },
+    "review_spectral_source_round26.md": {
+      "sha256": "c21e7cd6ab695498d6baf47135f3cd83a451d970628649f3d8bd26871c4befaf",
+      "bytes": 7312
+    }
+  },
+  "independent_reviews": {
+    "route2/review_p7_round26.md": "9178b6d043b5f1356f1ae706f643c09802ba6b49a0d306028743fd3de5d30264",
+    "route2/review_quaternion_round26.md": "aee2fe37598b482f05d5a7dc3a476c9dcef96e92500f82720cc0d68e52a010eb"
+  },
+  "frozen_round25_hashes_verified": {
+    "p7_round25.md": "40009a81f4734ba2713ec49b9cdfdf26baca6c3b99b472566e93e6b9855fc03b",
+    "quaternion_round25.md": "1cae996a1f387f16054e54a1e77c4325b8ece97d7f93cb0177a02a300b750a4c"
+  },
+  "source_boundaries": [
+    "P5/P7 is an arbitrary-finite-word no-return theorem for the original nine flows and six roles.",
+    "Quaternion bounds concern stated estimators and exact identities, not general computational impossibility.",
+    "Ratios retains the original rough-factor/kappa conditional covariance gap.",
+    "Spectral short audit covers source boundaries and zero mode, not the full four-window estimate."
+  ],
+  "spectral_source_audit_target_sha256": "b34efaec94609b791da68cfae9b27c2de29afd549268a348e0a647a294b9df1a"
+}

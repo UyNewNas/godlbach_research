@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "source": "route3/quaternion_round26.md",
+  "source_sha256": "fe342c1a28fba7542f3b05f410fe11f1d2034cc62ea1e5abc5071aabde8f69a4",
+  "checks": {
+    "complete_Jacobi_mean_second_moment": 15,
+    "exact_CRT_covariances": 225,
+    "weighted_orthogonal_variance_identities": 4,
+    "pointwise_CRT_orthogonal_expansions": 4620,
+    "dyadic_highest_divisor_lower_bounds": 1,
+    "equal_weight_lattice_checks": 1532,
+    "two_role_shifted_probe_checks": 16
+  },
+  "scope": "Exact finite verification only; not a complexity lower bound or Goldbach proof."
+}

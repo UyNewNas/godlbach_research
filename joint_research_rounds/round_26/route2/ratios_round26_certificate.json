@@ -1,0 +1,24 @@
+{
+  "status": "PASS",
+  "scope": "Finite exact algebra checks only; analytic asymptotics are proved in the report.",
+  "report": "ratios_round26.md",
+  "report_sha256": "80a57e05f83ec80fee1c1d25deb4767cded01bb50a2432fc8ff23663d97205d3",
+  "checks": {
+    "bernoulli_states": 320,
+    "exact_L1_support_checks": 20,
+    "beta_kernel_moment_triples": 2080,
+    "label_permutations": 5913,
+    "uniform_subset_checks": 28,
+    "poisson_beta_joint_density_checks": 7440,
+    "parity_series_coefficients": 101,
+    "pointwise_corrected_sign_checks": 10640,
+    "exact_selected_factor_averages": 3072,
+    "exact_conditional_drift_coordinates": 20,
+    "rough_parity_countermodels": 3
+  },
+  "not_claimed": [
+    "No estimate of the actual kappa-weighted rough-factor conditional covariance.",
+    "No unconditional Goldbach proof.",
+    "No Lean kernel verification."
+  ]
+}

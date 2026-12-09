@@ -1,0 +1,102 @@
+{
+  "round": 26,
+  "timestamp": "2026-12-08T18:45:17.876814+08:00",
+  "status": "PASS",
+  "python": "3.12.16 (main, Oct 26 2026, 14:08:45) [Clang 23.1.3 ]",
+  "finite_scripts_passed": 8,
+  "checks": [
+    {
+      "script": "conductor_round26_certificate.py",
+      "script_sha256": "7d348a27486b641c4199fabcbae33bf7a1394c55922120b78074ecf169aaac00",
+      "returncode": 0,
+      "certificate": "conductor_round26_certificate.json",
+      "certificate_status": "PASS",
+      "generated_certificate_sha256": "7436d9925dd9dd3f96d2b0ac01a5cd4b32e743f88be6bf3d7e2df0cd49e610bd",
+      "generated_equals_stored": true,
+      "source_binding_verified": true
+    },
+    {
+      "script": "route1/verify_spectral_round26.py",
+      "script_sha256": "9a27d2e5c70507ab56c5ce5c572477911edbf5a0c3779c7b13c1c0205323fd25",
+      "returncode": 0,
+      "certificate": "route1/spectral_round26_certificate.json",
+      "certificate_status": "PASS",
+      "generated_certificate_sha256": "32bd358cc805d37a1f69001f186e3685e4f56d55cf36f598ea7a5e8de9c0d722",
+      "generated_equals_stored": true,
+      "source_binding_verified": false
+    },
+    {
+      "script": "route2/ratios_round26_certificate.py",
+      "script_sha256": "3ba75aadd9f023f9268512334d66c3403fd76f03d7bbccfd19fe03ce85c02b19",
+      "returncode": 0,
+      "certificate": "route2/ratios_round26_certificate.json",
+      "certificate_status": "PASS",
+      "generated_certificate_sha256": "655109036c6dab2a2b2ea9fb3f75e2443df3cd702d8b01c2fdf9a59a0c4cd893",
+      "generated_equals_stored": true,
+      "source_binding_verified": true
+    },
+    {
+      "script": "route2/review_p7_round26_certificate.py",
+      "script_sha256": "7f5c4d5522dd9a22e03c16537ad00f3e42e7544670ad7750765229f3819466bb",
+      "returncode": 0,
+      "certificate": "route2/review_p7_round26_certificate.json",
+      "certificate_status": "PASS",
+      "generated_certificate_sha256": "8e526a82d9f9bac45a76133e8a6f80a6ab278a1323328f99b1ebb3634b93312c",
+      "generated_equals_stored": true,
+      "source_binding_verified": true
+    },
+    {
+      "script": "route2/review_quaternion_round26_certificate.py",
+      "script_sha256": "80c60ae44752074a8d239e09cccfe9c10c9a3fdd72788dbcf35cfd1f5aba83a1",
+      "returncode": 0,
+      "certificate": "route2/review_quaternion_round26_certificate.json",
+      "certificate_status": "PASS",
+      "generated_certificate_sha256": "dc50554fe43c0f2c1ec8aca15b49a5366282d5ab5fc6193ba24a037d1986914f",
+      "generated_equals_stored": true,
+      "source_binding_verified": true
+    },
+    {
+      "script": "route3/p7_round26_certificate.py",
+      "script_sha256": "a3cbf23eeb43b18a38fcce7ee9349f204afa562de8252fa5ab348dd7b942d0e4",
+      "returncode": 0,
+      "certificate": "route3/p7_round26_certificate.json",
+      "certificate_status": "finite exact diagnostics passed; analytic proof is in manuscript",
+      "generated_certificate_sha256": "e09baee526a5f3ddb66eaaee929a6b1eceb44507474cc516f9b7e4425f0436aa",
+      "generated_equals_stored": true,
+      "source_binding_verified": true
+    },
+    {
+      "script": "route3/quaternion_round26_certificate.py",
+      "script_sha256": "20fac0edf95a08e198d44c26cd68da3db970ca0ca5b3a92b8d796bd7725339b1",
+      "returncode": 0,
+      "certificate": "route3/quaternion_round26_certificate.json",
+      "certificate_status": "finite exact diagnostics passed; analytic proofs are in manuscript",
+      "generated_certificate_sha256": "13466822078cbebb45875c511770f9759ea9c64b5b75879c62f37af0953702fc",
+      "generated_equals_stored": true,
+      "source_binding_verified": true
+    },
+    {
+      "script": "route3/review_ratios_round26_certificate.py",
+      "script_sha256": "3e2000748b1866e1248e363d8c2641546b8e9860ae2e9e68c8b7988d96e3f282",
+      "returncode": 0,
+      "certificate": "route3/review_ratios_round26_certificate.json",
+      "certificate_status": "PASS: independent finite algebra checks; analytic audit in review_ratios_round26.md",
+      "generated_certificate_sha256": "40433c4ef3937890e202d8b4d95e2fbebf7b8f25c9cd929ef96a22204ecf3ae4",
+      "generated_equals_stored": true,
+      "source_binding_verified": true
+    }
+  ],
+  "reviewed_manuscript_hashes": {
+    "conductor_round26.md": "fab91fc2b3d67d598203ff74b6586ee641ea6c0062a78e7999c3e33c50cb169b",
+    "route1/spectral_round26.md": "b34efaec94609b791da68cfae9b27c2de29afd549268a348e0a647a294b9df1a",
+    "route2/ratios_round26.md": "80a57e05f83ec80fee1c1d25deb4767cded01bb50a2432fc8ff23663d97205d3",
+    "route3/p7_round26.md": "f5939a9c332e351dc9fca7a2d990f0f43a8a6fd9e44948fd5a6409f3fa9424af",
+    "route3/quaternion_round26.md": "fe342c1a28fba7542f3b05f410fe11f1d2034cc62ea1e5abc5071aabde8f69a4"
+  },
+  "frozen_round25_file_count": 126,
+  "frozen_round25_unchanged": true,
+  "available_original_round25_matches": true,
+  "goldbach_proved": false,
+  "lean_kernel_run": false,
+  "scope": "Finite diagnostics and hash bindings only; analytic proofs and upstream source boundaries remain as stated in the manuscripts."
+}

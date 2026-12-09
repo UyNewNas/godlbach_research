@@ -1,0 +1,191 @@
+{
+  "round": 26,
+  "date": "2026-12-08",
+  "timezone": "Asia/Shanghai",
+  "scope": "New route1 spectral research plus independent conductor audit. R25 frozen; no external mutation.",
+  "outputs": [
+    {
+      "path": "/workspace/scratch/89d9b4082981/research_work/round26/route1/spectral_round26.md",
+      "sha256": "b34efaec94609b791da68cfae9b27c2de29afd549268a348e0a647a294b9df1a",
+      "bytes": 28463
+    },
+    {
+      "path": "/workspace/scratch/89d9b4082981/research_work/round26/route1/verify_spectral_round26.py",
+      "sha256": "9a27d2e5c70507ab56c5ce5c572477911edbf5a0c3779c7b13c1c0205323fd25",
+      "bytes": 8744
+    },
+    {
+      "path": "/workspace/scratch/89d9b4082981/research_work/round26/route1/spectral_round26_certificate.json",
+      "sha256": "32bd358cc805d37a1f69001f186e3685e4f56d55cf36f598ea7a5e8de9c0d722",
+      "bytes": 2293
+    },
+    {
+      "path": "/workspace/scratch/89d9b4082981/research_work/round26/route1/review_conductor_round26.md",
+      "sha256": "610be12154c680ec10c8227202d7e550dfddeba4f5d0ac61db9713b892f35821",
+      "bytes": 6090
+    }
+  ],
+  "read_local_dependencies": [
+    {
+      "path": "/workspace/scratch/89d9b4082981/research_work/round26/dependencies/spectral_round10.md",
+      "sha256": "0bc43ab71e493a13be48d679eb58bf8dc6239ea6dc8b60014d5fb7b3a6165abb",
+      "bytes": 23198
+    },
+    {
+      "path": "/workspace/scratch/89d9b4082981/research_work/round26/dependencies/spectral_round23.md",
+      "sha256": "18a0107226fe64d9319e2ab0a0850bb01afeaa81f188ff9f6ebb4632f8582a78",
+      "bytes": 23110
+    },
+    {
+      "path": "/workspace/scratch/89d9b4082981/research_work/inputs/round24_bundle/research_round24/spectral_round24.md",
+      "sha256": "7599c5cc69ca491b7e07c03a3546e2a175bd272292aa42c87d44573dbf63ff46",
+      "bytes": 28048
+    },
+    {
+      "path": "/workspace/scratch/89d9b4082981/research_work/route1/spectral_round25.md",
+      "sha256": "889f7577804d32387e8ea311ba76e5966d34732ff52f7405a4a66a7873dc910d",
+      "bytes": 13109
+    },
+    {
+      "path": "/workspace/scratch/89d9b4082981/research_work/inputs/round24_bundle/research_round24/spectral_source_snapshots/route1_round_39_poisson_appendix.md",
+      "sha256": "dd3c1a551f1ead7295e8807a3eac7c483fcbc2a499b5c6e9da88b91a1ad20809",
+      "bytes": 10600
+    },
+    {
+      "path": "/workspace/scratch/89d9b4082981/research_work/round26/conductor_round26.md",
+      "sha256": "fab91fc2b3d67d598203ff74b6586ee641ea6c0062a78e7999c3e33c50cb169b",
+      "bytes": 14620
+    }
+  ],
+  "historical_repository": {
+    "repository": "UyNewNas/godlbach_research",
+    "branch": "research/route-1-true-direction-spectral-20261128",
+    "inherited_fixed_commit": "64c7cca1269290bbaaf85ddaa6a3ddeda4a31952",
+    "directly_reread": [
+      "route_1_true_direction_spectral/round_35.md",
+      "route_1_true_direction_spectral/round_36.md",
+      "route_1_true_direction_spectral/round_38.md"
+    ],
+    "newer_research_source": "Local research Round24 and Round25, including R39 Poisson appendix. Remote R38 is not the newest research state."
+  },
+  "openai_catalog_refresh": {
+    "read_date": "2026-12-08",
+    "read": [
+      "README.md",
+      "CONTENTS.md",
+      "history.md"
+    ],
+    "connector_modified_date": "2026-12-05T00:56:16Z",
+    "catalog_self_report": "736 manuscripts / 376 families",
+    "history_latest_heading": "2026-12-04",
+    "commit_sha": "not supplied by this fetch; no invented pinned SHA",
+    "scope": "Mechanism lookup, not independent validation of all manuscripts."
+  },
+  "primary_source_cards": [
+    {
+      "authors": "Parcet–de la Salle–Tablate",
+      "title": "The local geometry of idempotent Schur multipliers",
+      "version": "arXiv:2312.02895v2, 2024-04-10",
+      "url": "https://arxiv.org/pdf/2312.02895v2",
+      "read": "Theorem A and its hypotheses",
+      "refs": [
+        "turn291790644view2"
+      ],
+      "admission": "Continuous local obstruction only; no quantitative estimate on the actual finite arithmetic support."
+    },
+    {
+      "authors": "Marcel K. Goh–Hamed Hatami",
+      "title": "A characterization of idempotent Schur multipliers",
+      "version": "arXiv:2607.14316v3, 2026-09-21",
+      "url": "https://arxiv.org/html/2607.14316v3",
+      "read": "Theorem 1.1, gamma2 definition, Lemma 2.1; comparison with earlier v1 search result",
+      "refs": [
+        "turn291790644view1",
+        "turn410337806view1"
+      ],
+      "admission": "Conditional on a pre-existing gamma2 bound. Does not establish a small arithmetic-mask norm or physical dependence of the blocks."
+    },
+    {
+      "authors": "Le Anh Vinh",
+      "title": "The solvability of norm, bilinear and quadratic equations over finite fields via spectra of graphs",
+      "version": "arXiv:0904.0441v1; accessed PDF carries a 2018 recompilation date",
+      "url": "https://arxiv.org/pdf/0904.0441v1",
+      "read": "Section 8, Lemma 8.1; independently proved determinant KK* identity rather than presuming symmetry",
+      "refs": [
+        "turn291790644view0",
+        "turn463145684view1"
+      ],
+      "admission": "Weighted finite-field determinant incidence after primitive-lattice injection; not a four-column Schur-cost estimate."
+    },
+    {
+      "authors": "Alexandru Pascadi",
+      "title": "Non-abelian amplification and bilinear forms with Kloosterman sums",
+      "version": "arXiv:2511.08445v2, 2026-06-21",
+      "url": "https://arxiv.org/html/2511.08445v2",
+      "read": "Sections 4.1–4.2, Proposition 4.10 and formulas 4.9–4.15; Theorem 7.1 cross-check already treated in R10",
+      "refs": [
+        "turn640715091view0",
+        "turn410337806view2",
+        "turn410337806view3"
+      ],
+      "admission": "Full Kloosterman matrix and sifted-projector bridge; no automatic match to truncated Möbius reciprocal curves."
+    },
+    {
+      "authors": "Bettin–Chandee",
+      "title": "Trilinear forms with Kloosterman fractions",
+      "version": "arXiv:1502.00769v1, 2015-02-03",
+      "url": "https://arxiv.org/html/1502.00769v1",
+      "read": "Theorem 1 and Remark 1, for independent conductor audit",
+      "refs": [
+        "turn739349214view0"
+      ],
+      "admission": "Conductor direct-model exponents checked; no complete-source conversion claimed."
+    },
+    {
+      "authors": "Alexandru Pascadi",
+      "title": "Sums of Kloosterman fractions and applications",
+      "version": "arXiv:2611.34917v1, 2026-11-25",
+      "url": "https://arxiv.org/html/2611.34917v1",
+      "read": "Formula 4.11 and following proof, for independent conductor audit",
+      "refs": [
+        "turn739349214view1",
+        "turn660394955view0"
+      ],
+      "admission": "Actual large numerator retained; this available bound does not pay the original H≈H0 frequency band."
+    }
+  ],
+  "certificate_status": "PASS",
+  "final_spectral_interface_exponent": "13/8",
+  "earlier_superseded_exponent": "131/80",
+  "spectral_budget_exponent": "8/5",
+  "unpaid_row_exponent_gap": "1/40",
+  "translated_mother_exponent": "39/20",
+  "mother_target": "19/10",
+  "unpaid_mother_exponent_gap": "1/20",
+  "coarse_soft_window": {
+    "lower": "X^(3/10+kappa)",
+    "upper": "X^(13/40-kappa)",
+    "kappa": "0<kappa<1/80",
+    "scope": "New soft-mask admission class only; does not replace original S=X^(3/20)/log(X)^5."
+  },
+  "still_open": [
+    "Complete historical W_alpha identification and centering",
+    "Original hard four-column mask boundary",
+    "Tail–main joint multiplier energy",
+    "Global pointwise Goldbach positivity"
+  ],
+  "conductor_audit": {
+    "accepted_sha256": "fab91fc2b3d67d598203ff74b6586ee641ea6c0062a78e7999c3e33c50cb169b",
+    "sections_passed": [
+      "2",
+      "3",
+      "4",
+      "5.2 exponents",
+      "5.3 large-numerator exponent"
+    ],
+    "fixed_notation": "Composite q=pr uses (Z/qZ)^times, not a finite field. Numerator renamed nu.",
+    "remaining_conditional_ledger_target": "0.000191335",
+    "new_paid_source": false
+  },
+  "goldbach_proved": false
+}

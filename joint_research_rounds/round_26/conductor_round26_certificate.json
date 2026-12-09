@@ -1,0 +1,157 @@
+{
+  "status": "PASS",
+  "scope": "Finite exact identities and rational gates, plus floating-point matrix diagnostics; analytic proofs are in the manuscript.",
+  "goldbach_proved": false,
+  "new_source_paid": false,
+  "remaining_target": "0.000191335",
+  "energy_exact_checks": 72,
+  "rephasing_counterexamples": [
+    {
+      "q": 3,
+      "sum_abs": 2,
+      "hypothetical_bound_fourth_power": 2
+    },
+    {
+      "q": 5,
+      "sum_abs": 4,
+      "hypothetical_bound_fourth_power": 4
+    },
+    {
+      "q": 7,
+      "sum_abs": 6,
+      "hypothetical_bound_fourth_power": 6
+    },
+    {
+      "q": 11,
+      "sum_abs": 10,
+      "hypothetical_bound_fourth_power": 10
+    },
+    {
+      "q": 17,
+      "sum_abs": 16,
+      "hypothetical_bound_fourth_power": 16
+    },
+    {
+      "q": 31,
+      "sum_abs": 30,
+      "hypothetical_bound_fourth_power": 30
+    }
+  ],
+  "matrix_diagnostics": [
+    {
+      "p": 3,
+      "r": 11,
+      "unit_numerators": 20,
+      "mean_delta": 165.6,
+      "rigorous_formula_lower": "432/5",
+      "max_cycle_identity_residual": 2.0109936426094232e-13
+    },
+    {
+      "p": 5,
+      "r": 17,
+      "unit_numerators": 64,
+      "mean_delta": 321.56249999999994,
+      "rigorous_formula_lower": "156",
+      "max_cycle_identity_residual": 3.240217153980685e-12
+    },
+    {
+      "p": 3,
+      "r": 19,
+      "unit_numerators": 36,
+      "mean_delta": 611.3333333333334,
+      "rigorous_formula_lower": "320",
+      "max_cycle_identity_residual": 9.777083581546254e-12
+    }
+  ],
+  "rational_corners": [
+    {
+      "u": "7/25",
+      "v": "29/100",
+      "Gamma": "51/100",
+      "baseline_exponent": "47/50",
+      "needed_deficit_exponent": "87/50",
+      "uniform_deficit_floor_exponent": "33/20",
+      "uniform_sixth_method_exponent": "197/200",
+      "BC_favourable_first": "2097/2000",
+      "BC_second": "813/800"
+    },
+    {
+      "u": "7/25",
+      "v": "29/100",
+      "Gamma": "11/20",
+      "baseline_exponent": "49/50",
+      "needed_deficit_exponent": "77/50",
+      "uniform_deficit_floor_exponent": "169/100",
+      "uniform_sixth_method_exponent": "41/40",
+      "BC_favourable_first": "2153/2000",
+      "BC_second": "841/800"
+    },
+    {
+      "u": "7/25",
+      "v": "59/200",
+      "Gamma": "51/100",
+      "baseline_exponent": "189/200",
+      "needed_deficit_exponent": "69/40",
+      "uniform_deficit_floor_exponent": "83/50",
+      "uniform_sixth_method_exponent": "1187/1200",
+      "BC_favourable_first": "4213/4000",
+      "BC_second": "817/800"
+    },
+    {
+      "u": "7/25",
+      "v": "59/200",
+      "Gamma": "11/20",
+      "baseline_exponent": "197/200",
+      "needed_deficit_exponent": "61/40",
+      "uniform_deficit_floor_exponent": "17/10",
+      "uniform_sixth_method_exponent": "247/240",
+      "BC_favourable_first": "173/160",
+      "BC_second": "169/160"
+    },
+    {
+      "u": "57/200",
+      "v": "29/100",
+      "Gamma": "51/100",
+      "baseline_exponent": "377/400",
+      "needed_deficit_exponent": "69/40",
+      "uniform_deficit_floor_exponent": "83/50",
+      "uniform_sixth_method_exponent": "1187/1200",
+      "BC_favourable_first": "4213/4000",
+      "BC_second": "817/800"
+    },
+    {
+      "u": "57/200",
+      "v": "29/100",
+      "Gamma": "11/20",
+      "baseline_exponent": "393/400",
+      "needed_deficit_exponent": "61/40",
+      "uniform_deficit_floor_exponent": "17/10",
+      "uniform_sixth_method_exponent": "247/240",
+      "BC_favourable_first": "173/160",
+      "BC_second": "169/160"
+    },
+    {
+      "u": "57/200",
+      "v": "59/200",
+      "Gamma": "51/100",
+      "baseline_exponent": "379/400",
+      "needed_deficit_exponent": "171/100",
+      "uniform_deficit_floor_exponent": "167/100",
+      "uniform_sixth_method_exponent": "149/150",
+      "BC_favourable_first": "529/500",
+      "BC_second": "821/800"
+    },
+    {
+      "u": "57/200",
+      "v": "59/200",
+      "Gamma": "11/20",
+      "baseline_exponent": "79/80",
+      "needed_deficit_exponent": "151/100",
+      "uniform_deficit_floor_exponent": "171/100",
+      "uniform_sixth_method_exponent": "31/30",
+      "BC_favourable_first": "543/500",
+      "BC_second": "849/800"
+    }
+  ],
+  "manuscript_sha256": "fab91fc2b3d67d598203ff74b6586ee641ea6c0062a78e7999c3e33c50cb169b"
+}

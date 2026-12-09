@@ -1,0 +1,24 @@
+{
+  "status": "PASS",
+  "source": "route3/p7_round26.md",
+  "source_sha256": "f5939a9c332e351dc9fca7a2d990f0f43a8a6fd9e44948fd5a6409f3fa9424af",
+  "scope": "Exact finite identity diagnostics. All finite word lengths require the independent analytic induction.",
+  "margins": {
+    "P7": {
+      "kappa": "19/400",
+      "threshold_log2_X": "3200/19"
+    },
+    "P5": {
+      "kappa": "1333/20000",
+      "threshold_log2_X": "160000/1333"
+    }
+  },
+  "checks": {
+    "initial_cross_gaps": 36,
+    "exact_bootstrap_constants": 3,
+    "formal_activity_and_cone_checks": 4064,
+    "formal_reduced_words": 32,
+    "true_gap_multiplicative_identities": 540,
+    "signed_integer_steps": 60
+  }
+}

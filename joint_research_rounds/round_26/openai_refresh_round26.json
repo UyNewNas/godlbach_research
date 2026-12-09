@@ -1,0 +1,30 @@
+{
+  "checked_date": "2026-12-08",
+  "timezone": "Asia/Shanghai",
+  "repo": "openai/math",
+  "head": "231fff3d84657fd4e36282e32c099d048bbe6b68",
+  "committed_at": "2026-12-05T01:03:54Z",
+  "message": "Merge pull request #7 from openai/codex/update-12-04\n\nAdd six manuscripts on exotic four-spheres and the accompanying Lean formalization",
+  "raw_files_read": [
+    {
+      "path": "README.md",
+      "git_blob_sha": "4b7858421d783b3dcb43c37a180c09949526ffe9",
+      "characters": 4411,
+      "url": "https://github.com/openai/math/blob/main/README.md"
+    },
+    {
+      "path": "CONTENTS.md",
+      "git_blob_sha": "4437c312534cbac5a213f2025c677db21a009a77",
+      "characters": 652637,
+      "url": "https://github.com/openai/math/blob/main/CONTENTS.md"
+    },
+    {
+      "path": "history.md",
+      "git_blob_sha": "dd08e5ea6d80eeb57df1906b93d2f94e20286370",
+      "characters": 7119,
+      "url": "https://github.com/openai/math/blob/main/history.md"
+    }
+  ],
+  "new_catalogue_entry_admitted_as_mathematical_input": false,
+  "note": "README, CONTENTS and history refreshed. Catalogue presence is a lead, not a theorem validation. Same HEAD as R25."
+}

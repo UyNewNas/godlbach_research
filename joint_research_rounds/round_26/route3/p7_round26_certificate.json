@@ -1,0 +1,30 @@
+{
+  "status": "finite exact diagnostics passed; analytic proof is in manuscript",
+  "manuscript": "p7_round26.md",
+  "manuscript_sha256": "f5939a9c332e351dc9fca7a2d990f0f43a8a6fd9e44948fd5a6409f3fa9424af",
+  "kappa": {
+    "P7": "19/400",
+    "P5": "1333/20000"
+  },
+  "uniform_threshold_log2_X": {
+    "P7": "3200/19",
+    "P5": "160000/1333"
+  },
+  "constants": {
+    "d_sum": "1/14",
+    "gap_loss": "71/84",
+    "theta_loss": "29/210"
+  },
+  "exact_signed_gap_transition_checks": 108,
+  "formal_reduced_word_checks": 96,
+  "formal_steps": 5460,
+  "largest_formal_coefficient_bits": 147,
+  "reduction_endpoint_checks": 115,
+  "actual_signed_integer_paths": {
+    "paths": 40,
+    "steps": 480,
+    "initial_min_ratio": "16512/133",
+    "max_coordinate_bit_length": 6854
+  },
+  "scope": "No primality claim, no Goldbach proof, no finite-to-infinite extrapolation."
+}

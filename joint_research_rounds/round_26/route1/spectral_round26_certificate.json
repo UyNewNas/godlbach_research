@@ -1,0 +1,86 @@
+{
+  "status": "PASS",
+  "gaussian_rows_checked": 36,
+  "max_poisson_absolute_error": "2.90163450039267337591255584936566942530620664454e-51",
+  "max_ordinary_derivative_absolute_error": "4.75083136631903903831617127318275242938783754258e-51",
+  "finite_field_integer_entry_checks": 160256,
+  "finite_field_spectra": [
+    {
+      "q": 3,
+      "centered_operator_norm": 1.7320508075688774,
+      "expected": 1.7320508075688772
+    },
+    {
+      "q": 5,
+      "centered_operator_norm": 2.2360679774997902,
+      "expected": 2.23606797749979
+    },
+    {
+      "q": 7,
+      "centered_operator_norm": 2.645751311064591,
+      "expected": 2.6457513110645907
+    },
+    {
+      "q": 11,
+      "centered_operator_norm": 3.3166247903554016,
+      "expected": 3.3166247903554
+    }
+  ],
+  "primitive_lattice_injection_points": 906,
+  "original_projection_cases": 9,
+  "multiplied_fraction_kernel_checks": 7200,
+  "gcd_h_average_checks": 2400,
+  "rational_exponents": {
+    "mother_baseline": "15/8",
+    "zero_mode": "39/20",
+    "second_mother_term": "71/40",
+    "soft_mask_intermediate": "131/80",
+    "soft_mask_final": "13/8",
+    "uniform_translated_mother": "39/20",
+    "mother_target": "19/10",
+    "mother_unpaid_gap": "1/20",
+    "budget": "8/5",
+    "unpaid_exponent_gap": "1/40",
+    "zero_fourier_strip": "57/40",
+    "coarse_windows": [
+      {
+        "kappa": "1/1000",
+        "S_exponent_interval": [
+          "301/1000",
+          "81/250"
+        ],
+        "nonzero_gate": "6399/4000",
+        "zero_gate": "1599/1000"
+      },
+      {
+        "kappa": "1/800",
+        "S_exponent_interval": [
+          "241/800",
+          "259/800"
+        ],
+        "nonzero_gate": "5119/3200",
+        "zero_gate": "1279/800"
+      },
+      {
+        "kappa": "1/400",
+        "S_exponent_interval": [
+          "121/400",
+          "129/400"
+        ],
+        "nonzero_gate": "2559/1600",
+        "zero_gate": "639/400"
+      },
+      {
+        "kappa": "1/160",
+        "S_exponent_interval": [
+          "49/160",
+          "51/160"
+        ],
+        "nonzero_gate": "1023/640",
+        "zero_gate": "51/32"
+      }
+    ]
+  },
+  "scope": "Finite identities and rational exponents only; Gaussian is a regression model, not the compact-support theorem.",
+  "goldbach_proved": false
+}

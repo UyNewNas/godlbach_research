@@ -1,0 +1,77 @@
+{
+  "status": "finite exact diagnostics passed; analytic proofs are in manuscript",
+  "manuscript": "quaternion_round26.md",
+  "manuscript_sha256": "fe342c1a28fba7542f3b05f410fe11f1d2034cc62ea1e5abc5071aabde8f69a4",
+  "complete_jacobi_moment_checks": 25,
+  "exact_covariance_checks": 49,
+  "orthogonal_decompositions": [
+    {
+      "moduli": [
+        3,
+        5,
+        7,
+        15,
+        21,
+        35,
+        105
+      ],
+      "period": 105,
+      "mean": "-16/5",
+      "variance": "283232/75",
+      "components": {
+        "3": "8/25",
+        "5": "47096/225",
+        "7": "1024/75",
+        "15": "448/225",
+        "21": "6272/75",
+        "35": "81312/25",
+        "105": "5376/25"
+      },
+      "dyadic": false,
+      "highest_divisor_lower_bound": "719584/225"
+    },
+    {
+      "moduli": [
+        15,
+        21
+      ],
+      "period": 105,
+      "mean": "5/2",
+      "variance": "1148",
+      "components": {
+        "3": "50",
+        "5": "14",
+        "7": "108",
+        "15": "112",
+        "21": "864"
+      },
+      "dyadic": true,
+      "highest_divisor_lower_bound": "976"
+    },
+    {
+      "moduli": [
+        35,
+        55,
+        65
+      ],
+      "period": 5005,
+      "mean": "7/2",
+      "variance": "8624",
+      "components": {
+        "5": "343/2",
+        "7": "48",
+        "11": "480",
+        "13": "71/2",
+        "35": "672",
+        "55": "6720",
+        "65": "497"
+      },
+      "dyadic": true,
+      "highest_divisor_lower_bound": "7889"
+    }
+  ],
+  "sampling_optimality_algebra_checks": 3,
+  "equal_weight_grid_checks": 3038,
+  "two_role_shift_checks": 5,
+  "scope": "Bounds apply only to specified estimators; no general complexity barrier or Goldbach proof."
+}

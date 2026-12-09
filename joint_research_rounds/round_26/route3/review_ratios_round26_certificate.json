@@ -1,0 +1,14 @@
+{
+  "status": "PASS: independent finite algebra checks; analytic audit in review_ratios_round26.md",
+  "target": "../route2/ratios_round26.md",
+  "target_sha256": "80a57e05f83ec80fee1c1d25deb4767cded01bb50a2432fc8ff23663d97205d3",
+  "l1_and_external_signed_weight_checks": 21,
+  "conditional_tv_rational_checks": 250,
+  "exact_factor_reconstruction_checks": 192,
+  "beta_moment_checks": 270,
+  "uniform_selected_subset_counts": 21,
+  "poisson_beta_density_coefficient_checks": 288,
+  "conditional_drift_countermodel_checks": 4,
+  "remaining_gap": "Original rough-factor/kappa conditional covariance (26.R22) is not supplied.",
+  "scope": "Retains R24 uniform small-factor input; not a re-proof of all prior number theory or Goldbach."
+}
