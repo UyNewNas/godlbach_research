@@ -1,0 +1,43 @@
+{
+  "round": 57,
+  "status": "NOT_PROVED",
+  "parent": "52b39faef349738e2900859425b54f26f11f9ae0",
+  "scope": "file identity only",
+  "files": [
+    {
+      "path": "Goldbach_Round57_20261209.md",
+      "bytes": 609,
+      "sha256": "98ad3967f16175012bcdef64264b42c1bed1cfbdd26951c6afb884ad05e60202"
+    },
+    {
+      "path": "route1/spectral_round57_1.md",
+      "bytes": 5170,
+      "sha256": "2433f4c08711ba5478adb832cd01469351da34073ab72bca22f020cc7053415a"
+    },
+    {
+      "path": "route2/ratios_round57_2.md",
+      "bytes": 5199,
+      "sha256": "a8e8d2c88b32ebca255b3895210ced3d00a7885200f84697a1b33442e3353cc8"
+    },
+    {
+      "path": "check.js",
+      "bytes": 2412,
+      "sha256": "d97d5d3a34e7861f7ec54fa417ac3da830b9e474550523c4c9bbb0c79ed1730b"
+    },
+    {
+      "path": "verification.json",
+      "bytes": 337,
+      "sha256": "308af72ec5c28d07abb9085aaa2849389129fff655f30d71e9388d5c82bce2a9"
+    },
+    {
+      "path": "stopping_signals_round57.json",
+      "bytes": 2412,
+      "sha256": "9c92b01442f3a3366a44ec1a9ab03b092590b6075bdabc7eb38451128f350bc5"
+    },
+    {
+      "path": "SUBROUNDS.json",
+      "bytes": 556,
+      "sha256": "5a3577a400d362e3183a396d8ce216a38282a90d0862d50af7143e756b72bd88"
+    }
+  ]
+}

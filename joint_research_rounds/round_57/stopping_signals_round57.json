@@ -1,0 +1,59 @@
+{
+  "round": 57,
+  "status": "NOT_PROVED",
+  "parent": "52b39faef349738e2900859425b54f26f11f9ae0",
+  "resource_priority": {
+    "spectral": 60,
+    "ratios": 40,
+    "meaning": "research emphasis; not measured compute"
+  },
+  "subrounds": [
+    {
+      "id": "57.1",
+      "route": "spectrum",
+      "results": [
+        "actual original three-factor U_i,p(r) uniform O(sqrt(pX) log^(5/2) X) via dk grouping and finite-field orthogonality",
+        "any circular arc length 1/X: unprojected original physical counting fourth O(X^-2/5 log^20 X); single narrow-cluster mechanism excluded; complete inter-arc sum OPEN"
+      ],
+      "scope": "R41 fixed complete separable canonical block, R42 original recovered weight; fixed row selection before original full Q, historical binding OPEN",
+      "open": [
+        "general natural frequency short-content and signed nonzero source",
+        "historical SOURCE and original external conditions"
+      ],
+      "stop": "retain R45–56; do not optimize arc cutoff as substitute for full signed source; dense generic norm stopped",
+      "restart": "actual remaining signed nonzero physical estimates or verified historical mapping with remaining consumers"
+    },
+    {
+      "id": "57.2",
+      "route": "Ratios",
+      "results": [
+        "original rough reference g uniform additive Fourier bound O(B log^-9/5 N); finite-mode actual signed representation contribution o(1), no concentration estimate",
+        "actual far centered reflected correlation and full signed energy OPEN"
+      ],
+      "new_paid_original_ABS_obligations": 0,
+      "open": [
+        "original ABS, true B coverage, T4^sep/V^-",
+        "signed fiber energy"
+      ],
+      "stop": "retain R42–56; no repeated reference Fourier or mode-count tuning; actual fixed-center arithmetic needed",
+      "restart": "unchanged original fixed-N weighted arithmetic supply paying ABS or original deficit/correlation"
+    }
+  ],
+  "frozen": [
+    {
+      "id": "37.3",
+      "route": "conductor"
+    },
+    {
+      "id": "37.4",
+      "route": "P5/P7"
+    },
+    {
+      "id": "37.5",
+      "route": "quaternion/actual prime graph"
+    }
+  ],
+  "frozen_restart_file": "../round_37/stopping_signals_round37_3_5.json",
+  "verification": "Finite integer spacing and floating-point algebra diagnostics only; no Lean or independent review.",
+  "old_rounds_37_50": "cancelled history not inherited"
+}
