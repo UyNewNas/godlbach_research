@@ -1,0 +1,57 @@
+{
+  "round": 53,
+  "status": "NOT_PROVED",
+  "parent": "b6c66c6e77f8f2c94ac5353d69b055a2a9c68fb6",
+  "resource_priority": {
+    "spectral": 60,
+    "ratios": 40,
+    "meaning": "research emphasis; not measured compute"
+  },
+  "subrounds": [
+    {
+      "id": "53.1",
+      "route": "spectrum",
+      "results": [
+        "d1 divides both h1,h2 and long reduced content K=M/b: actual nonzero physical fourth O_A(log^-A X); mixed lattice second moment; exchanged side separately"
+      ],
+      "scope": "R32 fixed separable canonical source, R42 weight, full row Q; no arbitrary j masks; historical binding OPEN",
+      "open": [
+        "general natural frequency short-content and signed nonzero source",
+        "historical SOURCE and original external conditions"
+      ],
+      "stop": "retain R45–52; stop repeats of paid domains and mixed-divisibility cutoff tuning; no extrapolation to general natural-frequency pairs",
+      "restart": "actual remaining signed nonzero physical estimates or verified historical mapping with remaining consumers"
+    },
+    {
+      "id": "53.2",
+      "route": "Ratios",
+      "results": [
+        "actual coarse prime extraction and uncentered Katai Cauchy admission failed; positive mean square remains"
+      ],
+      "new_paid_original_ABS_obligations": 0,
+      "open": [
+        "original ABS, true B coverage, T4^sep/V^-",
+        "signed fiber energy"
+      ],
+      "stop": "retain R42–52; no substitute targets; stop uncentered Katai or averaged-shift transfer",
+      "restart": "unchanged original fixed-N weighted arithmetic supply paying ABS or original deficit/correlation"
+    }
+  ],
+  "frozen": [
+    {
+      "id": "37.3",
+      "route": "conductor"
+    },
+    {
+      "id": "37.4",
+      "route": "P5/P7"
+    },
+    {
+      "id": "37.5",
+      "route": "quaternion/actual prime graph"
+    }
+  ],
+  "frozen_restart_file": "../round_37/stopping_signals_round37_3_5.json",
+  "verification": "Finite spectral diagnostics executed; Ratios analytic audit only; no Lean or independent review.",
+  "old_rounds_37_50": "cancelled history not inherited"
+}

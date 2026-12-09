@@ -1,0 +1,10 @@
+{
+  "status": "PASS_FINITE_DIAGNOSTICS_ONLY",
+  "determinant_factorizations": 1092100,
+  "matching_cases": 41250,
+  "nonzero_matching_cases": 34388,
+  "mobius_product_cases": 10000,
+  "nondegenerate_boxes": 462,
+  "row_second_moment_identities": 36,
+  "note": "Finite integer tests; not a proof of asymptotic bounds."
+}
