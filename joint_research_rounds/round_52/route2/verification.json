@@ -1,0 +1,7 @@
+{
+  "status": "PASS_FINITE_DIAGNOSTICS_ONLY",
+  "moving_shift_determinant_cases": 6401250,
+  "actual_cofactor_equalities": 9276,
+  "outside_small_determinant_cutoff_cases": 9276,
+  "note": "integer identity diagnostics only; original tilted mass estimate is analytic and uses inherited TV"
+}

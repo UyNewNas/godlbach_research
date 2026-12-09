@@ -1,0 +1,59 @@
+{
+  "round": 52,
+  "status": "NOT_PROVED",
+  "parent": "c7342041038892907e4d800d67eaee5e4f16b8a9",
+  "resource_priority": {
+    "spectral": 60,
+    "ratios": 40,
+    "meaning": "research emphasis; not measured compute"
+  },
+  "subrounds": [
+    {
+      "id": "52.1",
+      "route": "spectrum",
+      "results": [
+        "full actual nonzero K1,K2>=T critical content subsource counting fourth O(log^-3 X)",
+        "full actual d1|h1,d2|h2 nonzero subsource counting fourth O(log^-3 X), including genuine short effective Mobius lengths",
+        "long effective and sparse true prime-power branches controlled with original row frequency energy"
+      ],
+      "scope": "fixed canonical full separable smooth multiplier source, recovered R42 weight, original full-row Q; historical binding OPEN",
+      "open": [
+        "general natural frequency short-content and signed nonzero source",
+        "historical SOURCE and original external conditions"
+      ],
+      "stop": "retain R45–51; no repeat paid zero, effective-length, small delta, low frequency, common multiplier or critical double content cutoff; no extrapolation to arbitrary masks",
+      "restart": "actual remaining signed nonzero physical estimates or verified historical mapping with remaining consumers"
+    },
+    {
+      "id": "52.2",
+      "route": "Ratios",
+      "results": [
+        "Lichtman arXiv:2611.28392 determinant and active-prime extraction admission failed: actual original tilt gives o(1) mass to these small factors; moving N changes determinant from O(Y) to N(b-a)"
+      ],
+      "new_paid_original_ABS_obligations": 0,
+      "open": [
+        "original ABS, true B coverage, T4^sep/V^-",
+        "signed fiber energy"
+      ],
+      "stop": "retain R42–51; no new necessary conditions or substitute targets as payment; stop direct fixed-shift determinant and unweighted typical-set transfer",
+      "restart": "unchanged original fixed-N weighted arithmetic supply paying ABS or original deficit/correlation"
+    }
+  ],
+  "frozen": [
+    {
+      "id": "37.3",
+      "route": "conductor"
+    },
+    {
+      "id": "37.4",
+      "route": "P5/P7"
+    },
+    {
+      "id": "37.5",
+      "route": "quaternion/actual prime graph"
+    }
+  ],
+  "frozen_restart_file": "../round_37/stopping_signals_round37_3_5.json",
+  "verification": "Executed finite diagnostics on both routes; no Lean, independent review or global proof.",
+  "old_rounds_37_50": "cancelled history not inherited"
+}

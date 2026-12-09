@@ -1,0 +1,11 @@
+{
+  "status": "PASS_FINITE_DIAGNOSTICS_ONLY",
+  "reduced_matching_cases": 995328,
+  "nonzero_matching_cases": 24064,
+  "prime_divisibility_cases": 3836,
+  "lattice_boxes": 1536,
+  "independent_lattice_boxes": 960,
+  "primitive_lattice_boxes": 1536,
+  "exponents": "PASS",
+  "note": "finite integer identities and geometry checks, not independent analytic verification"
+}
