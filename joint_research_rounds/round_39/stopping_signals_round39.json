@@ -1,0 +1,66 @@
+{
+  "round": 39,
+  "status": "NOT_PROVED",
+  "parent": "57e897e9de655ff0d0614372f54eb845bc51850e",
+  "resource_priority": {
+    "spectral": 60,
+    "ratios": 40,
+    "meaning": "research emphasis; not measured compute"
+  },
+  "subrounds": [
+    {
+      "id": "39.1",
+      "route": "spectrum",
+      "results": [
+        "uniform nonzero-delta row cap X^(1/2+eps)",
+        "near-delta full prime-power hard pair bound V_nu^2 X^(121/80+eps)",
+        "conditional exact R24 all-row rank-one physical fourth moment bound",
+        "explicit R39 versus R24 normalization comparison"
+      ],
+      "open": [
+        "historical complete SOURCE and actual U/nu/a",
+        "delta=0 and far delta",
+        "nonmatching centerization atoms",
+        "true signed primitive-basis covariance",
+        "global physical normalization and all conditional inputs"
+      ],
+      "stop": "do not require PP mother estimate for already paid near-delta hard pair; no redoing paid caps; do not identify W_* and V_nu without source map",
+      "restart": "recover actual original physical synthesis and weights, or prove remaining true signed/other-delta estimates; original global counting measure retained"
+    },
+    {
+      "id": "39.2",
+      "route": "Ratios",
+      "results": [
+        "soft squarefree weight exact positive sieve representation",
+        "true marked log mass uniform a in [0,1/2]",
+        "T1 and T1^S main term for gamma in [1/2,2/3]",
+        "nonzero reference supply proportion in fixed complete shells"
+      ],
+      "open": [
+        "matching T4^S upper or direct original lower loss",
+        "gamma<1/2",
+        "stronger 1/t rate",
+        "signed fiber energy"
+      ],
+      "stop": "old absolute truncation 3/8 restriction bypassed only for first moment; no gratuitous BV beyond 1/2; no repeated T0/T1/overlap/double-large work",
+      "restart": "same fixed-N actual short/long two-reflection-prime correlation or original one-sided deficit with all weights"
+    }
+  ],
+  "frozen": [
+    {
+      "id": "37.3",
+      "route": "conductor"
+    },
+    {
+      "id": "37.4",
+      "route": "P5/P7"
+    },
+    {
+      "id": "37.5",
+      "route": "quaternion/actual prime graph"
+    }
+  ],
+  "frozen_restart_file": "../round_37/stopping_signals_round37_3_5.json",
+  "verification": "Executed exact finite JS diagnostics; no Lean, independent review, or global proof.",
+  "old_rounds_37_50": "cancelled history not inherited"
+}

@@ -1,0 +1,8 @@
+{
+  "status": "PASS_FINITE_DIAGNOSTICS_ONLY",
+  "soft_squarefree_weight_cases": 500,
+  "reduced_residue_density_cases": 158,
+  "injective_marked_moduli": 1280,
+  "actual_reflection_CRT_cases": 7680,
+  "finite_weights": "probability 1/(p+1) stand-in for p^(-delta); exact BigInt"
+}

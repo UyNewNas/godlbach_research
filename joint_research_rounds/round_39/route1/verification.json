@@ -1,0 +1,13 @@
+{
+  "status": "PASS_FINITE_DIAGNOSTICS_ONLY",
+  "lattice_boxes": 480,
+  "independent_boxes": 250,
+  "near_column_cases": 2000,
+  "kernel_rectangles": 20736,
+  "ramanujan_residue_cases": 216,
+  "good_identity": "121/80",
+  "bad_identity": "1103/800",
+  "low_rank": "121/80",
+  "physical_rank_one_full_fourth": "-1/5",
+  "physical_rank_one_near_fourth": "-1"
+}
