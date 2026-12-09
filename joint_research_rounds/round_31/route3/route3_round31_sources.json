@@ -1,0 +1,99 @@
+{
+  "round": 31,
+  "branch": "route3",
+  "date": "2026-12-08",
+  "timezone": "Asia/Shanghai",
+  "status": "Two local analytic advances and specified-mechanism stopping results; original joint prime supply remains OPEN.",
+  "frozen_inputs": [
+    {
+      "path": "../prior_round30/route3/p7_round30.md",
+      "sha256": "8279a232db19213254aa5709318a819bce931c00c0c1027e0d671767fc5e9474",
+      "consumed": "Exact divisor cutoff, single residue, original sufficient threshold, original six-role necessary envelopes and per-type heights. No original window enlarged."
+    },
+    {
+      "path": "../prior_round30/route3/quaternion_round30.md",
+      "sha256": "ea62b415898c20200f10cbc738e07389c25ccbde9479c7d1b1c087ef300ec15d",
+      "consumed": "Original fixed-label integer line, true P/S2 roles, coarse finite admissibility checks, and scope of previous forest theorem. Forest/PZ results are not counted again."
+    }
+  ],
+  "primary_sources": [
+    {
+      "id": "P31-S1",
+      "author": "Ofir Gorodetsky",
+      "title_published": "Smooth numbers and the Dickman rho function",
+      "title_arxiv_catalog": "Smooth integers and the Dickman rho function",
+      "journal": "Journal d'Analyse Mathématique 151 (2023), 139–169",
+      "doi": "10.1007/s11854-023-0328-6",
+      "url": "https://arxiv.org/pdf/2211.08973",
+      "version": "2211.08973v6, 2023-12-19",
+      "publisher_url": "https://link.springer.com/article/10.1007/s11854-023-0328-6",
+      "read_scope": "Introduction definitions, equations (1.1)–(1.2), Theorem 1.2(1) and separation from the RH-dependent part (2).",
+      "web_refs": [
+        "turn917815926view0",
+        "turn299939265view1",
+        "turn299939265search0"
+      ],
+      "used_result": "The unconditional fixed-power smooth-number asymptotic. The moving threshold is handled by an explicit eta sandwich in the report.",
+      "admitted_to": "Unweighted natural density of eligible even centers only.",
+      "not_admitted_to": [
+        "Per-center original prime-role supply",
+        "Original-origin weights or modular-inverse correlations",
+        "RH-dependent small-y claims"
+      ],
+      "negative_queries": [
+        "\"Smooth numbers and the Dickman\" \"erratum\"",
+        "\"Smooth integers and the Dickman\" \"correction\""
+      ],
+      "negative_result": "No formal correction affecting the fixed-power interface was retrieved; no assertion that the search proves absence of errata."
+    },
+    {
+      "id": "Q31-S1",
+      "author": "Seth Sullivant",
+      "title": "Toric fiber products",
+      "journal": "Journal of Algebra 316 (2007), 560–577",
+      "doi": "10.1016/j.jalgebra.2006.10.004",
+      "url": "https://arxiv.org/pdf/math/0602052",
+      "version": "math/0602052v1, 2006-02-02",
+      "author_publication_page": "https://sethsullivant.wordpress.ncsu.edu/publications/",
+      "read_scope": "Definition 1.1; Definitions 2.7 and Theorems 2.8–2.9 with proof; Corollary 2.10; Example 2.13 on the linearly-independent-grading assumption.",
+      "web_refs": [
+        "turn917815926view1",
+        "turn441485930view1",
+        "turn299939265view0",
+        "turn648168733search4"
+      ],
+      "used_result": "Compatible common multigrading and the stated linear-independence hypothesis are necessary admission checks for the explicit lifting/generation interface.",
+      "admitted_to": "Framing the actual fixed-endpoint label fiber. All needed graph-cycle and factor-count statements are proved self-contained.",
+      "not_admitted_to": [
+        "Completing forbidden original label pairs",
+        "Asserting every allowed fiber is nonempty",
+        "Deriving true-prime support or positive original mass from ideal generation"
+      ],
+      "negative_queries": [
+        "\"Toric fiber products\" Sullivant erratum correction"
+      ],
+      "negative_result": "No formal correction changing the stated interface was retrieved. Higher-codimension follow-up work is not treated as removing original arithmetic admission conditions."
+    }
+  ],
+  "additional_screened_source_not_imported": {
+    "author": "Fabio Rapallo",
+    "title": "Markov bases and structural zeros",
+    "doi": "10.1016/j.jsc.2005.04.002",
+    "publisher_url": "https://www.sciencedirect.com/science/article/pii/S0747717105001100",
+    "author_repository": "https://iris.uniupo.it/handle/11579/20440",
+    "scope": "Primary publisher abstract and institutional metadata only; repository full text restricted. No unread theorem imported."
+  },
+  "new_results": [
+    "Exact prime-power formula for L_H and a one-prime-power-gap classification when H>sqrt(N).",
+    "With frozen global H,T, the uniqueness criterion is equivalent to a prime P>H dividing N.",
+    "Per-type original heights permit a square-prime gap; full 12/16 classification and N=2p^2 counts 2/10.",
+    "Even-center natural density -log(nu), with moving threshold and no every-center interpretation.",
+    "Exact original-origin Fourier interface and explicit target-reconstruction rejection mass.",
+    "Original fixed-label four-corner formulas, conformal integer cycle decomposition on the actual allowed graph, and the exact first-role cycle difference.",
+    "Finite true-prime/coarse-rough diagnostics with both correlation signs; no claim of asymptotic original fine-box admission.",
+    "Legal fixed-physical-endpoint label refactorization preserves Omega; original weights are retained in an exact fiber sum."
+  ],
+  "budget_changed": false,
+  "Goldbach_proved": false,
+  "third_party_full_text_in_delivery": false
+}

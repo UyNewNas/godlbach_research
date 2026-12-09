@@ -1,0 +1,153 @@
+{
+  "round": 31,
+  "status": "PASS",
+  "reviewed_sha256": {
+    "route3/p7_round31.md": "2143d2a1c397ee8874bc32d4c984830e2b38e8567a1614fdfa236779ba94b4e2",
+    "route3/quaternion_round31.md": "062d1f0bd32d54a384dde210c9515722861be2cae9753cd7c389693cd6ee49fd"
+  },
+  "divisors": {
+    "lcm_checks": 6733,
+    "unique_prime_power_checks": 3663,
+    "generic_type_gate_checks": 7193,
+    "positive_examples": [
+      {
+        "N": 5,
+        "H": 4,
+        "threshold": 2,
+        "G": 5
+      },
+      {
+        "N": 5,
+        "H": 4,
+        "threshold": 3,
+        "G": 5
+      },
+      {
+        "N": 7,
+        "H": 6,
+        "threshold": 2,
+        "G": 7
+      },
+      {
+        "N": 7,
+        "H": 6,
+        "threshold": 4,
+        "G": 7
+      }
+    ],
+    "boundary": "Finite checks do not certify the original large-X fine windows."
+  },
+  "cycles": {
+    "cycles": [
+      {
+        "N": 828497160,
+        "k": [
+          3648067,
+          3233801,
+          3190541,
+          2734663
+        ],
+        "P_indicators": [
+          1,
+          0,
+          0,
+          1
+        ],
+        "delta": 2,
+        "determinant": 1,
+        "covariance": "1/4",
+        "factorizations": [
+          {
+            "3648067": 1
+          },
+          {
+            "127": 1,
+            "25463": 1
+          },
+          {
+            "1493": 1,
+            "2137": 1
+          },
+          {
+            "2734663": 1
+          }
+        ]
+      },
+      {
+        "N": 828606846,
+        "k": [
+          3649153,
+          3234887,
+          3191627,
+          2735749
+        ],
+        "P_indicators": [
+          1,
+          1,
+          1,
+          0
+        ],
+        "delta": -1,
+        "determinant": -1,
+        "covariance": "-1/9",
+        "factorizations": [
+          {
+            "3649153": 1
+          },
+          {
+            "3234887": 1
+          },
+          {
+            "3191627": 1
+          },
+          {
+            "607": 1,
+            "4507": 1
+          }
+        ]
+      },
+      {
+        "N": 828806220,
+        "k": [
+          3651127,
+          3236861,
+          3193601,
+          2737723
+        ],
+        "P_indicators": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "delta": 0,
+        "determinant": 0,
+        "covariance": "0",
+        "factorizations": [
+          {
+            "3651127": 1
+          },
+          {
+            "3236861": 1
+          },
+          {
+            "3193601": 1
+          },
+          {
+            "2737723": 1
+          }
+        ]
+      }
+    ],
+    "tag_switches": 4,
+    "roughness_certificate": "log(2)<7/10; log(101)^2>21; x<2^30",
+    "original_large_window_admission": false
+  },
+  "transport": {
+    "exact_target_evaluations": 3040,
+    "note": "Auxiliary table optimization does not select the original arithmetic coupling."
+  },
+  "goldbach_proved": false,
+  "finite_diagnostics_only": true,
+  "lean_kernel_run": false
+}

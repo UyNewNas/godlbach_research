@@ -1,0 +1,64 @@
+{
+  "status": "PASS",
+  "reviewed_source_sha256": "706a42e6b4eac70f7d133ea41c07698cabbe8a5929a0073b252259a965bb7929",
+  "review_sha256": "0d9e2bcbc14bf8967312ea1c8e01a0a7f9e185de6c3c4b7d70470e8ccc8aff59",
+  "probability_and_amplitude_are_original_weights": false,
+  "actual_path": {
+    "N": 7014,
+    "diagnostic_y": 7,
+    "full_X1_vertices": 256,
+    "restricted_V": [
+      4807,
+      4883,
+      4933,
+      4927
+    ],
+    "outside_points_kept_as_self_loops": 252,
+    "cores": [
+      1,
+      19
+    ],
+    "rho_each": "1/256",
+    "canonical_b": [
+      "1/3072",
+      "1/2304",
+      "1/2304"
+    ],
+    "demand": [
+      "1/256",
+      "0",
+      "0",
+      "-1/256"
+    ],
+    "exact_Thomson_cost": "15/64",
+    "L_infinity_min": "12",
+    "cuts_checked": 14,
+    "W1": "3/256",
+    "optimized_budget": "3/256",
+    "optimized_cost": "3/64",
+    "TV_primal_dual": "1409/221184",
+    "target_demand_not_original_U": true
+  },
+  "Hall_actual_fibre": {
+    "N": 300,
+    "diagnostic_y": 7,
+    "vertices": 18,
+    "plus": 2,
+    "minus": 16,
+    "p": "1/9",
+    "one_step_transport_verified": true,
+    "full_flux_endpoint_checks": [
+      {
+        "epsilon": "1/9",
+        "exact_cost": "1024/729"
+      },
+      {
+        "epsilon": "2/9",
+        "exact_cost": "512/729"
+      }
+    ],
+    "amplitude_a_one_is_diagnostic": true
+  },
+  "Goldbach_proved": false,
+  "original_arithmetic_energy_estimate_proved": false
+}

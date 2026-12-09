@@ -1,0 +1,28 @@
+{
+  "status": "PASS",
+  "date": "2026-12-08",
+  "main_sha256": "8741de8b8c89c18d2eff12277bfd86a2b2131ccc53ce3bb41f086009c693f5c2",
+  "frozen_r30_sha256": "b1b519a8f6c85531778a9dc477e176f1d3ae0c580ec5c7c3f271e61cdfbe3d5d",
+  "checks": {
+    "exact_historical_git_blobs": 19,
+    "absolute_centering_matrices": 348,
+    "rank_one_and_positive_error_cases": 108,
+    "inverse_sqrt_projection_cases": 49,
+    "noncommuting_selector_projection_cases": 47,
+    "exact_complex_direction_checks": 196,
+    "incomplete_active_low_root_diagnostic": 1,
+    "complex_polynomial_reproductions": 210,
+    "exact_local_error_scalings": 60,
+    "rational_exponent_assertions": 11
+  },
+  "arithmetic": "Python fractions.Fraction and integers only; no floating point",
+  "scope": "Finite diagnostics of centering, positive separation, fixed-time interpolation, original projection order and exponent arithmetic.",
+  "not_certified": [
+    "Poisson/PNT asymptotics",
+    "ND for historical cutoffs",
+    "historical F identity",
+    "arbitrary frequency masks",
+    "global SOURCE",
+    "Goldbach"
+  ]
+}

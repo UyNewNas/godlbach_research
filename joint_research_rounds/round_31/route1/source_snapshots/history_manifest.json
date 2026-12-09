@@ -1,0 +1,182 @@
+{
+  "head": "64c7cca1269290bbaaf85ddaa6a3ddeda4a31952",
+  "branch": "research/route-1-true-direction-spectral-20261128",
+  "retrieved_on": "2026-12-08",
+  "tree_entries": 43,
+  "tree_truncated": false,
+  "read_files": [
+    {
+      "round": 15,
+      "source": "https://github.com/UyNewNas/godlbach_research/blob/64c7cca1269290bbaaf85ddaa6a3ddeda4a31952/route_1_true_direction_spectral/round_15.md",
+      "git_blob_sha": "3b9ec1c804c9e5d5d1d84025f72b5ff866bf6f68",
+      "path": "source_snapshots/route1_historical_round_15.md",
+      "local_sha256": "9b6fb08df270de663d9cffd6929896a4e4b03295948c125e07767f359a5b2572",
+      "byte_length": 1549,
+      "git_blob_verified": true
+    },
+    {
+      "round": 16,
+      "source": "https://github.com/UyNewNas/godlbach_research/blob/64c7cca1269290bbaaf85ddaa6a3ddeda4a31952/route_1_true_direction_spectral/round_16.md",
+      "git_blob_sha": "0344625efe018572bb3681032f046a251a7945dd",
+      "path": "source_snapshots/route1_historical_round_16.md",
+      "local_sha256": "b5c4660c29b28bb630cb3715b2966f0d0ea0663d9591d2e6bf53cd9e35045377",
+      "byte_length": 1557,
+      "git_blob_verified": true
+    },
+    {
+      "round": 17,
+      "source": "https://github.com/UyNewNas/godlbach_research/blob/64c7cca1269290bbaaf85ddaa6a3ddeda4a31952/route_1_true_direction_spectral/round_17.md",
+      "git_blob_sha": "32e08a50d57800d872aa4c4b9627b5a53f665f60",
+      "path": "source_snapshots/route1_historical_round_17.md",
+      "local_sha256": "d94d995f473ed98bcccd449f6000f7d75893f2c48b2a4bb1ad6cbec67c6e4141",
+      "byte_length": 1394,
+      "git_blob_verified": true
+    },
+    {
+      "round": 18,
+      "source": "https://github.com/UyNewNas/godlbach_research/blob/64c7cca1269290bbaaf85ddaa6a3ddeda4a31952/route_1_true_direction_spectral/round_18.md",
+      "git_blob_sha": "04589999b43c0d88cfafb379549de5d6f5394e39",
+      "path": "source_snapshots/route1_historical_round_18.md",
+      "local_sha256": "bdbb048da9674716cbfe8506e4ea26a7f3ca233cd53f5f64931157117dfff343",
+      "byte_length": 1472,
+      "git_blob_verified": true
+    },
+    {
+      "round": 19,
+      "source": "https://github.com/UyNewNas/godlbach_research/blob/64c7cca1269290bbaaf85ddaa6a3ddeda4a31952/route_1_true_direction_spectral/round_19.md",
+      "git_blob_sha": "f4a36e44eec661b011b979b7830dabd4fd8230ab",
+      "path": "source_snapshots/route1_historical_round_19.md",
+      "local_sha256": "d3bdce7f5520fe711e4dfc2677152157a04e444ccbfb82872fb70ccc6589662e",
+      "byte_length": 1256,
+      "git_blob_verified": true
+    },
+    {
+      "round": 20,
+      "source": "https://github.com/UyNewNas/godlbach_research/blob/64c7cca1269290bbaaf85ddaa6a3ddeda4a31952/route_1_true_direction_spectral/round_20.md",
+      "git_blob_sha": "e7dd9e0047f908fe16391829b9d65e7a579ab090",
+      "path": "source_snapshots/route1_historical_round_20.md",
+      "local_sha256": "e6539fc69c57c13e13fd9e9d80074b9925e781478d7b160043f590a6746452a1",
+      "byte_length": 1329,
+      "git_blob_verified": true
+    },
+    {
+      "round": 21,
+      "source": "https://github.com/UyNewNas/godlbach_research/blob/64c7cca1269290bbaaf85ddaa6a3ddeda4a31952/route_1_true_direction_spectral/round_21.md",
+      "git_blob_sha": "7b1488b03412cf5efad0031ead4ec3ecb10b07d5",
+      "path": "source_snapshots/route1_historical_round_21.md",
+      "local_sha256": "3a1b3259a90e1aabc37e0d937f13995dd7edfa59bdcf2b226b8f1fec5864cf38",
+      "byte_length": 1398,
+      "git_blob_verified": true
+    },
+    {
+      "round": 22,
+      "source": "https://github.com/UyNewNas/godlbach_research/blob/64c7cca1269290bbaaf85ddaa6a3ddeda4a31952/route_1_true_direction_spectral/round_22.md",
+      "git_blob_sha": "46bd287c4f22a51a8b2652a9fcb5340065133897",
+      "path": "source_snapshots/route1_historical_round_22.md",
+      "local_sha256": "75c02be4715bb78074e5ed5a75b23bdf9b8c3ebdfce010f7d4db970eca37a6e8",
+      "byte_length": 1446,
+      "git_blob_verified": true
+    },
+    {
+      "round": 23,
+      "source": "https://github.com/UyNewNas/godlbach_research/blob/64c7cca1269290bbaaf85ddaa6a3ddeda4a31952/route_1_true_direction_spectral/round_23.md",
+      "git_blob_sha": "f313b4325c820e3f7bef84d43e152f772ded123f",
+      "path": "source_snapshots/route1_historical_round_23.md",
+      "local_sha256": "3800ebf54e6793c5571871cede369f493c226ba26cf1c73fa54a63039e5acb80",
+      "byte_length": 1304,
+      "git_blob_verified": true
+    },
+    {
+      "round": 24,
+      "source": "https://github.com/UyNewNas/godlbach_research/blob/64c7cca1269290bbaaf85ddaa6a3ddeda4a31952/route_1_true_direction_spectral/round_24.md",
+      "git_blob_sha": "3d92af6c8bfc452fd13b0dfb54fd7483bdf80d1a",
+      "path": "source_snapshots/route1_historical_round_24.md",
+      "local_sha256": "e3f2c33673a612f634d964067062fd096423b49c8b17f4487520c5e21c28bac4",
+      "byte_length": 1383,
+      "git_blob_verified": true
+    },
+    {
+      "round": 25,
+      "source": "https://github.com/UyNewNas/godlbach_research/blob/64c7cca1269290bbaaf85ddaa6a3ddeda4a31952/route_1_true_direction_spectral/round_25.md",
+      "git_blob_sha": "76f520592f076dd713107221ad08726d2b615214",
+      "path": "source_snapshots/route1_historical_round_25.md",
+      "local_sha256": "bd2520fd727b195af4c9e5115d15fc56cbb9887453857c1fd1cd47e10589b8b3",
+      "byte_length": 1533,
+      "git_blob_verified": true
+    },
+    {
+      "round": 26,
+      "source": "https://github.com/UyNewNas/godlbach_research/blob/64c7cca1269290bbaaf85ddaa6a3ddeda4a31952/route_1_true_direction_spectral/round_26.md",
+      "git_blob_sha": "9133b2aec6486cc0621cd8cac402a096a0e88883",
+      "path": "source_snapshots/route1_historical_round_26.md",
+      "local_sha256": "67e01a76cd94a1c69a69d912529d4f3b82983a0f4a3905a56e39223bc6a5d20c",
+      "byte_length": 1505,
+      "git_blob_verified": true
+    },
+    {
+      "round": 28,
+      "source": "https://github.com/UyNewNas/godlbach_research/blob/64c7cca1269290bbaaf85ddaa6a3ddeda4a31952/route_1_true_direction_spectral/round_28.md",
+      "git_blob_sha": "d581386a3e80f444c4e4ebd691936c7f816ea6f6",
+      "path": "source_snapshots/route1_historical_round_28.md",
+      "local_sha256": "cd436f1027642bf43dc818d073bbfb169be4692d3da721ac9b4545cbbfa1d735",
+      "byte_length": 1486,
+      "git_blob_verified": true
+    },
+    {
+      "round": 29,
+      "source": "https://github.com/UyNewNas/godlbach_research/blob/64c7cca1269290bbaaf85ddaa6a3ddeda4a31952/route_1_true_direction_spectral/round_29.md",
+      "git_blob_sha": "6945fab88f077b434b36cba6f7c5ac9fdde2469a",
+      "path": "source_snapshots/route1_historical_round_29.md",
+      "local_sha256": "4410b7eeb1858415103b83c66c590c4205454ba131ade4bdeb584c7fdeedf357",
+      "byte_length": 1544,
+      "git_blob_verified": true
+    },
+    {
+      "round": 30,
+      "source": "https://github.com/UyNewNas/godlbach_research/blob/64c7cca1269290bbaaf85ddaa6a3ddeda4a31952/route_1_true_direction_spectral/round_30.md",
+      "git_blob_sha": "f1fc4271c0849f5ffe8032291f1566cbceb3eb56",
+      "path": "source_snapshots/route1_historical_round_30.md",
+      "local_sha256": "d90b5e6e0ce529f797d83251798e643e706744d107729464b08c80323ff8299c",
+      "byte_length": 1519,
+      "git_blob_verified": true
+    },
+    {
+      "round": 31,
+      "source": "https://github.com/UyNewNas/godlbach_research/blob/64c7cca1269290bbaaf85ddaa6a3ddeda4a31952/route_1_true_direction_spectral/round_31.md",
+      "git_blob_sha": "ada2f48fcf140f11678769fcfef74ba869ac52e4",
+      "path": "source_snapshots/route1_historical_round_31.md",
+      "local_sha256": "389c6a8b7812a8c2947addbad1f73cf942b0efb2f35f0ad24add899866b95ce2",
+      "byte_length": 1377,
+      "git_blob_verified": true
+    },
+    {
+      "round": 32,
+      "source": "https://github.com/UyNewNas/godlbach_research/blob/64c7cca1269290bbaaf85ddaa6a3ddeda4a31952/route_1_true_direction_spectral/round_32.md",
+      "git_blob_sha": "1d4c73bad8747233cd97fedeed77bd5cdafc7d31",
+      "path": "source_snapshots/route1_historical_round_32.md",
+      "local_sha256": "701a9ba55eab8bad166ac0ef83b31398121ea4a54fd9948630addbb64a2c8482",
+      "byte_length": 1509,
+      "git_blob_verified": true
+    },
+    {
+      "round": 33,
+      "source": "https://github.com/UyNewNas/godlbach_research/blob/64c7cca1269290bbaaf85ddaa6a3ddeda4a31952/route_1_true_direction_spectral/round_33.md",
+      "git_blob_sha": "b16d3f5c4f226f21e544040201d9457c91cfe751",
+      "path": "source_snapshots/route1_historical_round_33.md",
+      "local_sha256": "028bf4000569526bdbcb6f57892d94eaf5265bd917433068278f662c6e556e73",
+      "byte_length": 1518,
+      "git_blob_verified": true
+    },
+    {
+      "round": 34,
+      "source": "https://github.com/UyNewNas/godlbach_research/blob/64c7cca1269290bbaaf85ddaa6a3ddeda4a31952/route_1_true_direction_spectral/round_34.md",
+      "git_blob_sha": "8dd492139846a79590577ea91f11e9d5be3151b8",
+      "path": "source_snapshots/route1_historical_round_34.md",
+      "local_sha256": "7f423d65210af3a213d00a3b1d26f2ac3d1db96e72e458c0968af5fa3f41a5f6",
+      "byte_length": 1802,
+      "git_blob_verified": true
+    }
+  ],
+  "read_scope": "Full files enumerated here; tree metadata is not a claim that all 38 rounds were read in this round.",
+  "local_cache_note": "Fetched UTF-8 contents preserved byte-for-byte; an extra local serialization newline was removed after matching the Git blob identity."
+}

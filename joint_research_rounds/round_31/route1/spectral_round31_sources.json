@@ -1,0 +1,162 @@
+{
+  "round": 31,
+  "route": "route1_spectral",
+  "date": "2026-12-08",
+  "timezone": "Asia/Shanghai",
+  "manuscript": "spectral_round31.md",
+  "manuscript_sha256": "8741de8b8c89c18d2eff12277bfd86a2b2131ccc53ce3bb41f086009c693f5c2",
+  "task": "追查原 F、K_X 和原秩一低模；针对明确 R39 基本块构造可核对的包络，不自动替换历史来源。",
+  "skill": {
+    "package": "c24/goldbach-research-search",
+    "resource": "skill://plugins_6b0e1c252e008191b93df0c99fe9ecd9/goldbach-research-search/SKILL.md",
+    "scope": "本线按机制准入及反向查询执行；OpenAI/RH动态由根代理刷新。"
+  },
+  "exact_goal": {
+    "K": "F_match(r)/F_original(r)",
+    "low_mode": "A_p(I)=||P D_F^(-1/2) Q P D_F^(1/2)||_{infty->2}",
+    "sufficient_R30_region": "eta+chi<1/80 and 6eta+chi<1/16, with actual V_nu retained"
+  },
+  "cards": [
+    {
+      "id": "R31-LIN",
+      "title": "Forward stable eigenvalue decomposition of rank-one modifications of diagonal matrices",
+      "authors": [
+        "Nevena Jakovčević Stor",
+        "Ivan Slapničar",
+        "Jesse L. Barlow"
+      ],
+      "url": "https://arxiv.org/abs/1405.7537",
+      "fulltext": "https://arxiv.org/pdf/1405.7537v2",
+      "version": "v2",
+      "version_date": "2015-09-21",
+      "doi": "10.1016/j.laa.2015.09.025",
+      "web_refs": [
+        "turn508785411view1",
+        "turn508785411view2",
+        "turn760678278view2"
+      ],
+      "read_scope": "§1 secular equation (3), eigenvector (4), irreducible distinct-pole assumptions and treatment of reducible cases; not a claim to re-prove the numerical algorithm.",
+      "exact_input": "A diagonal matrix plus a rank-one perturbation has an eigenvalue equation and an explicit resolvent-shaped eigenvector away from the diagonal poles.",
+      "mechanism": "Resolve the original low vector from the actual F and rank-one term instead of selecting a convenient projection.",
+      "map": "A=D_F-vv*/(p-1). For all p-1 rows active the low root is 0 and g=F^(-1/2)1; fewer rows generally give a positive root.",
+      "hypotheses_not_transferred": "The paper's numerical accuracy and irreducibility hypotheses do not imply arithmetic distribution of F. The manuscript proves its own identities also with repeated F.",
+      "admission": "准入：结构定位；实际低模及原来源仍须本轮独证。",
+      "math_audit": "Own algebra proved in manuscript §1 and §5.",
+      "formal_audit": "No Lean/kernel verification invoked."
+    },
+    {
+      "id": "R31-INT",
+      "title": "DLMF §3.3 Interpolation",
+      "authors": [
+        "NIST Digital Library of Mathematical Functions"
+      ],
+      "url": "https://dlmf.nist.gov/3.3",
+      "errata_url": "https://dlmf.nist.gov/errata/",
+      "web_refs": [
+        "turn657558953view0",
+        "turn684924458view1"
+      ],
+      "read_scope": "§3.3(i), formulas 3.3.1–3.3.5, Lagrange interpolation and remainder hypotheses; current official annotations.",
+      "exact_input": "For fixed distinct nodes, interpolation preserves polynomials of the prescribed degree. A fixed-node interpolation operator has a finite constant after affine rescaling.",
+      "mechanism": "Local high-order sampling in the time variable converts the C1 atom norm into a sum of positive separated matrices plus an error controlled by fixed higher derivatives.",
+      "map": "Apply a self-contained Taylor/interpolation argument separately to b and b' on q intervals; complex values handled as complex linear functions, not by a real single-xi remainder.",
+      "hypotheses_not_transferred": "Fixed order s, fixed nodes and C^{s+1} regularity; constants may depend on s. Order is chosen before the asymptotic limit. No assumption of analytic cutoffs.",
+      "corrections": "The current official page records v1.1.3 additions of barycentric formulas. We use basic Lagrange reproduction and our own complex-valued remainder proof.",
+      "admission": "准入：自足证明支持的新机制。",
+      "math_audit": "Manuscript §4.2–§4.3.",
+      "formal_audit": "Exact rational finite diagnostics only; no formal proof claimed."
+    },
+    {
+      "id": "R31-PNT",
+      "title": "254A, Notes 2: Complex-analytic multiplicative number theory",
+      "authors": [
+        "Terence Tao"
+      ],
+      "url": "https://terrytao.wordpress.com/2014/12/09/254a-notes-2-complex-analytic-multiplicative-number-theory/",
+      "date": "2014-12-09",
+      "web_refs": [
+        "turn684924458view0"
+      ],
+      "read_scope": "Displayed equation (3), the ordinary unconditional prime number theorem; no invented theorem number.",
+      "exact_input": "The von Mangoldt sum has main term x+o(x), hence each fixed positive proportional interval has prime-log mass comparable to its scale.",
+      "mechanism": "Supply positive mass in a fixed genuine-prime label window after Poisson inversion has located nonzero physical mass.",
+      "map": "Together with the elementary squarefree count and fixed nondegenerate cutoff windows, obtain W asymptotic to p B1 B2 and uniform fixed-order derivative totals.",
+      "hypotheses_not_transferred": "No growing-modulus arithmetic progression theorem, no prime-pair lower bound, no RH/GRH; ND must hold on common fixed windows.",
+      "admission": "准入：完整基本块的正质量下界；任意频率删点不准继承。",
+      "math_audit": "Manuscript §3 includes the separate elementary mu^2 argument.",
+      "formal_audit": "No asymptotic theorem is certified by finite tests."
+    }
+  ],
+  "own_new_results": [
+    "Canonical termwise Poisson-centered envelope: F_r>=W/(p-1)^2 and K_X<=((p-1)/(p-2))^2.",
+    "High-order time sampling with positive separated matrices: sum_r sqrt(F_r) <<_s sqrt(W)(q+sqrt((p-1)q^{-s})).",
+    "Original inverse-square-root low mode: A_p(I)<<_s sqrt(|I|)(p-1)^{1/(s+2)}; weighted total retained before taking a supremum.",
+    "Under the explicit basic-block and cutoff hypotheses, K bounded and arbitrary fixed small exponent loss in the low mode allow the R30 local hard tail-main gate.",
+    "Necessary bookkeeping: U_canonical >> X^{27/10}/log X, and full-mass transfer to arbitrary masks pays sqrt(W/W_mask)."
+  ],
+  "open_gates": [
+    "Historical atomization and F identity",
+    "Actual original cutoff ND and masks",
+    "Original numerical U budget with this envelope",
+    "Other delta sectors and prime-power matching",
+    "Actual nu and full SOURCE",
+    "Goldbach"
+  ],
+  "history": {
+    "repo": "UyNewNas/godlbach_research",
+    "branch": "research/route-1-true-direction-spectral-20261128",
+    "head": "64c7cca1269290bbaaf85ddaa6a3ddeda4a31952",
+    "tree_sha": "a524534f32b220c4516bb458c9e2028b47450a1c",
+    "tree_entries": 43,
+    "tree_truncated": false,
+    "full_files_read": "R15–R26 and R28–R34 (19 files); local complete R35, R36 and R39 appendix",
+    "local_manifest": "source_snapshots/history_manifest.json",
+    "retrieval": "GitHub connector branch search, commit listing, full recursive tree and fetch_file at the fixed commit",
+    "failure": "Direct encoded branch REST path was rejected; recovered through commits endpoint and fixed-commit tree/file reads.",
+    "cache_integrity": "All 19 remote file snapshots match exact Git blob SHA after removal of an extra local serialization newline; both Git SHA and local SHA256 recorded."
+  },
+  "reverse_queries": [
+    {
+      "q": "\"Forward stable eigenvalue decomposition\" \"rank-one\" erratum correction",
+      "result": "No authoritative correction changing the algebra used was retrieved; this does not certify absence of errors."
+    },
+    {
+      "q": "\"1405.7537\" \"correction\" \"erratum\"",
+      "result": "Official arXiv version and publication metadata checked; no new mathematical assumption inferred."
+    },
+    {
+      "q": "site.dlmf.nist.gov \"3.3.5\" \"erratum\"",
+      "result": "Official current interpolation page and errata entry point opened; real-versus-complex remainder restriction explicitly addressed."
+    },
+    {
+      "q": "weighted oblique projection infinity norm high coordinates secular equation leverage scores rank one",
+      "result": "Used to locate a specific projection mechanism, not treated as a numerical-library black box."
+    }
+  ],
+  "retrieval_limits": [
+    {
+      "url": "https://eudml.org/doc/132565",
+      "item": "Bunch–Nielsen–Sorensen 1978 original paper",
+      "status": "Open failed; metadata only, not cited as fully read."
+    },
+    {
+      "item": "Historical complete source atom table",
+      "status": "Not recovered from the enumerated current tree; row-sum identities do not identify the positive envelope."
+    }
+  ],
+  "conductor_cross_audit": {
+    "path": "review_conductor_round31.md",
+    "sha_bound": "3abdaeb8d97a4ea1c13602c96f73b10b1df1b5428388267ab8b5f5fbe5d20b67",
+    "primary_urls": [
+      "https://arxiv.org/pdf/2611.34917",
+      "https://arxiv.org/html/2511.08445v2"
+    ],
+    "refs": [
+      "turn540916962view0",
+      "turn527817509view2",
+      "turn527817509view3"
+    ],
+    "status": "Passed within the stated scope after explicit auxiliary range clarification."
+  },
+  "evidence": "Manuscript analytic derivations plus exact finite diagnostics; no Goldbach proof, no new unconditional absolute budget payment, no Lean activity."
+}

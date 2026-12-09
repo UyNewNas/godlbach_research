@@ -1,0 +1,95 @@
+{
+  "status": "PASS",
+  "main_sha256": "706a42e6b4eac70f7d133ea41c07698cabbe8a5929a0073b252259a965bb7929",
+  "scope": "finite actual support; diagnostic probability; no asymptotic arithmetic claim",
+  "graph_cases": [
+    {
+      "N": 300,
+      "diagnostic_y": 7,
+      "vertices": 22,
+      "complete_X_fibres": 2,
+      "three_bit_edges": 32,
+      "nonempty_core_blocks": 1
+    },
+    {
+      "N": 1000,
+      "diagnostic_y": 7,
+      "vertices": 53,
+      "complete_X_fibres": 4,
+      "three_bit_edges": 236,
+      "nonempty_core_blocks": 2
+    },
+    {
+      "N": 7014,
+      "diagnostic_y": 7,
+      "vertices": 321,
+      "complete_X_fibres": 2,
+      "three_bit_edges": 16924,
+      "nonempty_core_blocks": 7
+    },
+    {
+      "N": 10000,
+      "diagnostic_y": 7,
+      "vertices": 378,
+      "complete_X_fibres": 4,
+      "three_bit_edges": 13217,
+      "nonempty_core_blocks": 9
+    }
+  ],
+  "full_actual_fibre_electrical": {
+    "vertices": 256,
+    "lumped_states": 12,
+    "exact_cost": "10939411927375188451277230558437785/1905899518136645533832536026775552",
+    "epsilon": "1433260057/7999100928",
+    "unrestricted_same_flux_cost": "1042196239559475/187860262191104",
+    "cost_ratio": "25915739111696268529030322633039143074469/25048642885573551352583402056461576163920",
+    "strict_cost_loss": true,
+    "checked_original_vertex_equations": 256
+  },
+  "full_actual_fibre_Hall": {
+    "normalized_parity_Hall_verified": true,
+    "integer_total_flow": 16335,
+    "nonzero_transport_edges": 257,
+    "one_step_W1_factor": "1",
+    "opposite_parity_distance_example": {
+      "m": 4927,
+      "m_prime": 4807,
+      "distance": 3,
+      "reflected_primes": [
+        2087,
+        2207
+      ]
+    }
+  },
+  "finite_cut_and_TV": {
+    "actual_path_m": [
+      4807,
+      4883,
+      4933,
+      4927
+    ],
+    "restricted_path_only": true,
+    "exact_path_witness_cost": "15/8",
+    "exact_min_witness_supnorm": "3",
+    "cuts_enumerated": 14,
+    "quadratic_TV_primal_dual_value": "11/24"
+  },
+  "actual_complete_bipartite_block": {
+    "N": 7014,
+    "core": 1,
+    "prime_side_size": 130,
+    "semiprime_side_size": 121,
+    "explicit_K33_left": [
+      4933,
+      4931,
+      4903
+    ],
+    "explicit_K33_right": [
+      4927,
+      4883,
+      4873
+    ],
+    "planar_assumption_not_admissible_for_this_diagnostic_graph": true,
+    "no_asymptotic_treewidth_claim": true
+  }
+}

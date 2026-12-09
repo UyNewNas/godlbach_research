@@ -1,0 +1,120 @@
+{
+  "round": 31,
+  "date": "2026-12-08",
+  "timezone": "Asia/Shanghai",
+  "repository": "https://github.com/openai/math",
+  "observed_head": {
+    "head": "231fff3d84657fd4e36282e32c099d048bbe6b68",
+    "date": "2026-12-05T01:03:54Z"
+  },
+  "observed_requested_ref": "main",
+  "files": [
+    {
+      "name": "README.md",
+      "blob_sha": "4b7858421d783b3dcb43c37a180c09949526ffe9",
+      "characters": 4411,
+      "url": "https://github.com/openai/math/blob/main/README.md",
+      "coverage": "Read full file."
+    },
+    {
+      "name": "history.md",
+      "blob_sha": "dd08e5ea6d80eeb57df1906b93d2f94e20286370",
+      "characters": 7119,
+      "url": "https://github.com/openai/math/blob/main/history.md",
+      "coverage": "Read full file."
+    },
+    {
+      "name": "CONTENTS.md",
+      "blob_sha": "4437c312534cbac5a213f2025c677db21a009a77",
+      "characters": 652637,
+      "url": "https://github.com/openai/math/blob/main/CONTENTS.md",
+      "coverage": "Retrieved complete map; mechanism-oriented screening. Not every manuscript was read."
+    }
+  ],
+  "new_repository_theorems_imported": 0,
+  "mechanism_queries": [
+    "non-Abelian amplification",
+    "reciprocal energies",
+    "Fourier restriction",
+    "rank-one secular equation",
+    "time interpolation",
+    "electrical resistance",
+    "Thomson principle",
+    "optimal transport",
+    "flow-cut",
+    "bounded treewidth",
+    "toric fiber products",
+    "smooth-number center classification"
+  ],
+  "repository_candidates": [
+    {
+      "family": "089",
+      "title": "Planar Graph Metrics Embed into L1 with Constant Distortion",
+      "path": "preprints/Planar-Graph-Metrics-Embed-into-L1-with-Constant-Distortion-September-23-2026/paper.pdf",
+      "status": "CATALOGUE_ONLY",
+      "boundary": "No proof that the actual reflected-prime graph is planar; not imported."
+    },
+    {
+      "family": "089",
+      "title": "L1 Embeddings of Graphs of Bounded Treewidth",
+      "path": "preprints/L1-Embeddings-of-Graphs-of-Bounded-Treewidth-September-23-2026/paper.pdf",
+      "status": "CATALOGUE_ONLY",
+      "boundary": "No uniform treewidth bound for the actual graph; not imported."
+    },
+    {
+      "family": "077",
+      "title": "Elliptic capacity propagation and Fourier restriction to the sphere",
+      "status": "CATALOGUE_ONLY",
+      "boundary": "No established transfer from continuous curvature restriction to the original finite reciprocal matrix."
+    },
+    {
+      "family": "238",
+      "title": "Conditional coordinate sweeps and analytic transfer",
+      "status": "PREVIOUSLY_READ_R28_NOT_NEW",
+      "boundary": "Previously identified directional regularity obligations remain."
+    }
+  ],
+  "rh_grh": {
+    "url": "https://www.math.uwaterloo.ca/~mrubinst/alpoge_claude_grh/",
+    "coverage": "Official author-maintained status and links refreshed; prior archive audit remains frozen.",
+    "new_external_kernel_run": false,
+    "goldbach_implication_automatic": false,
+    "abc_or_mordell_imported": false
+  },
+  "spectral_frontier": {
+    "url": "https://shoal.club/shoal/goldbach-spectral-bridge/issues/16",
+    "observed_status": "OPEN",
+    "latest_items": [
+      209,
+      210
+    ],
+    "boundary": "Converse/equivalent criteria do not establish the missing analytic limit; no imported closure."
+  },
+  "additional_primary_sources": [
+    {
+      "url": "https://arxiv.org/pdf/2611.34917",
+      "version": "v1",
+      "coverage": "Theorem 4.1; Theorem 4.7; (4.11),(4.12), and relevant proof mechanism read."
+    },
+    {
+      "url": "https://arxiv.org/abs/2511.08445",
+      "version": "v2",
+      "journal": "https://doi.org/10.1007/s00039-026-00746-0",
+      "coverage": "Theorem 1.2, Example 1.3, sections 2.2-2.3, Proposition 5.1/5.5, Theorem 7.1 and related proof read."
+    },
+    {
+      "url": "https://arxiv.org/pdf/1211.4184",
+      "version": "v1",
+      "coverage": "Primary statements in section 2, especially prime-field reciprocal energy; not a full proof audit.",
+      "status": "SCREENED_NOT_IMPORTED",
+      "boundary": "Prime-field estimates are not automatically estimates at original balanced composite levels or the mixed closed-walk phase."
+    }
+  ],
+  "negative_searches": [
+    "binary Goldbach proof 2026 correction Li Liu",
+    "Non-Abelian Amplification Kloosterman erratum correction",
+    "Sumsets of reciprocals primary version"
+  ],
+  "caveat": "Search hits and catalogue entries are retrieval leads, not proof admission. No claim of exhaustive coverage of all mathematics.",
+  "goldbach_proved": false
+}

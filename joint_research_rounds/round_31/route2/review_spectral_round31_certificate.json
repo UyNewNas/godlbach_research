@@ -1,0 +1,48 @@
+{
+  "status": "PASS",
+  "reviewed_source_sha256": "8741de8b8c89c18d2eff12277bfd86a2b2131ccc53ce3bb41f086009c693f5c2",
+  "reviewed_source_relative": "../route1/spectral_round31.md",
+  "scope": "independent exact finite diagnostics; asymptotic and source conditions audited in prose",
+  "centered": {
+    "exact_coefficient_and_positive_matrix_cases": 24,
+    "interval_square_roots_are_certified_rational": true
+  },
+  "sampling": {
+    "exact_complex_polynomial_local_interpolation_checks": 2800,
+    "derivative_orders_tested": [
+      0,
+      1
+    ],
+    "fixed_sampling_orders": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "scope": "finite checks of the Taylor/interpolation inequality, not arbitrary-function proof"
+  },
+  "projection": {
+    "exact_full_projection_and_mask_sign_tests": 2168,
+    "scope": "real cube probes; complex operator bound is proved in review by rank-one norm"
+  },
+  "exponents": {
+    "total_W_exponent": "2",
+    "F_min_exponent": "7/10",
+    "U_cen_exponent": "27/10",
+    "retained_matching_mass_upper_exponent": "-13/40",
+    "s": 63,
+    "chi": "1/100",
+    "k": "7/400",
+    "hard_main_exponent": "639/400",
+    "fixed_order_margin": "1/400",
+    "arbitrary_fixed_order_limit": "763/480"
+  },
+  "open_boundaries": [
+    "ND for actual fixed cutoffs",
+    "historical F/Q atom identity",
+    "full U positive-mass payment",
+    "remaining SOURCE branches",
+    "strong Goldbach"
+  ]
+}

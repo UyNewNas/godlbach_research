@@ -1,0 +1,77 @@
+{
+  "round": 31,
+  "route": 2,
+  "date_Asia_Shanghai": "2026-12-08",
+  "status": "frozen after independent review; signed arithmetic target remains OPEN",
+  "main_sha256": "706a42e6b4eac70f7d133ea41c07698cabbe8a5929a0073b252259a965bb7929",
+  "own_certificate_status": "PASS",
+  "independent_Ratios_review": {
+    "path": "../route3/review_ratios_round31.md",
+    "sha256": "0d9e2bcbc14bf8967312ea1c8e01a0a7f9e185de6c3c4b7d70470e8ccc8aff59",
+    "source_sha256": "706a42e6b4eac70f7d133ea41c07698cabbe8a5929a0073b252259a965bb7929",
+    "status": "PASS"
+  },
+  "spectral_review": {
+    "source": "../route1/spectral_round31.md",
+    "source_sha256": "8741de8b8c89c18d2eff12277bfd86a2b2131ccc53ce3bb41f086009c693f5c2",
+    "review_file": "review_spectral_round31.md",
+    "certificate_status": "PASS"
+  },
+  "files": [
+    {
+      "file": "ratios_round31.md",
+      "sha256": "706a42e6b4eac70f7d133ea41c07698cabbe8a5929a0073b252259a965bb7929",
+      "bytes": 26001
+    },
+    {
+      "file": "ratios_round31_certificate.py",
+      "sha256": "e5f2a95c533d17a1bdab063b3ba644dd2ec1eff4ec037e17e2860ffd970660e5",
+      "bytes": 14540
+    },
+    {
+      "file": "ratios_round31_certificate.json",
+      "sha256": "585a1edc5786191ed698ae3f969ebb98ad83e115400117b0ca9d6de25a3f24a1",
+      "bytes": 2404
+    },
+    {
+      "file": "ratios_round31_sources.json",
+      "sha256": "d6f9b6cee4451e5b71a76fca9d5cd9422ecb3a2ebc24657cb239a1e6eb12e938",
+      "bytes": 7687
+    },
+    {
+      "file": "review_spectral_round31.md",
+      "sha256": "b583d82f40b9ca2290ef7b3418cdcc2e317c954ccf019047207c78dd158b74df",
+      "bytes": 8607
+    },
+    {
+      "file": "review_spectral_round31_certificate.py",
+      "sha256": "7c254b70f24f04f422447a2322c6cb13bd544481fd7e28cb99d6dc06dba7e09f",
+      "bytes": 8243
+    },
+    {
+      "file": "review_spectral_round31_certificate.json",
+      "sha256": "bb88af5b7417fe5aeb568ac87b82327bbed5a24623f795e5e381aab62452da30",
+      "bytes": 1437
+    }
+  ],
+  "replay_commands": [
+    "python ratios_round31_certificate.py",
+    "python review_spectral_round31_certificate.py"
+  ],
+  "portable_paths": true,
+  "R30_or_older_modified": false,
+  "remote_modified": false,
+  "Lean_run": false,
+  "finite_diagnostic_limits": [
+    "finite y=7 differs from asymptotic y_N",
+    "uniform/rational diagnostic law differs from original positive arithmetic law",
+    "finite graph checks do not prove all-N cut/Hall or signed energy"
+  ],
+  "unpaid": [
+    "original fixed w kappa chi signed fibre energy o(lambda_N)",
+    "all arithmetic component demands and cuts",
+    "historical spectral F identity",
+    "complete SOURCE",
+    "strong Goldbach"
+  ]
+}

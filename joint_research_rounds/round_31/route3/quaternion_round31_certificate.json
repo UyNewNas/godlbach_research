@@ -1,0 +1,226 @@
+{
+  "status": "PASS",
+  "round": 31,
+  "branch": "quaternion",
+  "fixed_prime_slots": {
+    "d": 101,
+    "e": 103,
+    "left": [
+      2011,
+      2213
+    ],
+    "right": [
+      2221,
+      2423
+    ],
+    "terminal_values": [
+      4466431,
+      4872653,
+      4915073,
+      5362099
+    ]
+  },
+  "arithmetic_cycle_cases": [
+    {
+      "N": 828497160,
+      "first_coordinates": [
+        3648067,
+        3233801,
+        3190541,
+        2734663
+      ],
+      "factorizations": [
+        [
+          3648067
+        ],
+        [
+          127,
+          25463
+        ],
+        [
+          1493,
+          2137
+        ],
+        [
+          2734663
+        ]
+      ],
+      "P_indicator": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "cycle_difference": 2,
+      "indicator_determinant": 1,
+      "conditional_covariance": "1/4",
+      "actual_graph_kernel_dimension": 0,
+      "original_asymptotic_fine_box_example": false
+    },
+    {
+      "N": 828606846,
+      "first_coordinates": [
+        3649153,
+        3234887,
+        3191627,
+        2735749
+      ],
+      "factorizations": [
+        [
+          3649153
+        ],
+        [
+          3234887
+        ],
+        [
+          3191627
+        ],
+        [
+          607,
+          4507
+        ]
+      ],
+      "P_indicator": [
+        1,
+        1,
+        1,
+        0
+      ],
+      "cycle_difference": -1,
+      "indicator_determinant": -1,
+      "conditional_covariance": "-1/9",
+      "actual_graph_kernel_dimension": 0,
+      "original_asymptotic_fine_box_example": false
+    },
+    {
+      "N": 828806220,
+      "first_coordinates": [
+        3651127,
+        3236861,
+        3193601,
+        2737723
+      ],
+      "factorizations": [
+        [
+          3651127
+        ],
+        [
+          3236861
+        ],
+        [
+          3193601
+        ],
+        [
+          2737723
+        ]
+      ],
+      "P_indicator": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "cycle_difference": 0,
+      "indicator_determinant": 0,
+      "conditional_covariance": "0",
+      "actual_graph_kernel_dimension": 1,
+      "original_asymptotic_fine_box_example": false
+    }
+  ],
+  "full_cycle_incidence_rank": 3,
+  "full_cycle_kernel_vector": [
+    1,
+    -1,
+    -1,
+    1
+  ],
+  "abstract_six_cycle": {
+    "arithmetic_source_claim": false,
+    "incidence_rank": 5,
+    "has_four_cycle": false,
+    "kernel_vector": [
+      1,
+      -1,
+      1,
+      -1,
+      1,
+      -1
+    ]
+  },
+  "label_refactorization": {
+    "N": 22311246,
+    "U": 10496627,
+    "V": 11814619,
+    "labels": [
+      {
+        "d": 101,
+        "e": 107,
+        "k": 103927,
+        "n": 110417,
+        "first_factors": [
+          103,
+          1009
+        ],
+        "terminal_factors": [
+          109,
+          1013
+        ],
+        "weight_symbol": "omega_101_107"
+      },
+      {
+        "d": 101,
+        "e": 109,
+        "k": 103927,
+        "n": 108391,
+        "first_factors": [
+          103,
+          1009
+        ],
+        "terminal_factors": [
+          107,
+          1013
+        ],
+        "weight_symbol": "omega_101_109"
+      },
+      {
+        "d": 103,
+        "e": 107,
+        "k": 101909,
+        "n": 110417,
+        "first_factors": [
+          101,
+          1009
+        ],
+        "terminal_factors": [
+          109,
+          1013
+        ],
+        "weight_symbol": "omega_103_107"
+      },
+      {
+        "d": 103,
+        "e": 109,
+        "k": 101909,
+        "n": 108391,
+        "first_factors": [
+          101,
+          1009
+        ],
+        "terminal_factors": [
+          107,
+          1013
+        ],
+        "weight_symbol": "omega_103_109"
+      }
+    ],
+    "original_weights_kept_symbolic": true,
+    "original_asymptotic_fine_box_example": false
+  },
+  "roughness_method": "Rational atanh intervals, strict log(x)<log(101)^2",
+  "prior_sha256": "ea62b415898c20200f10cbc738e07389c25ccbde9479c7d1b1c087ef300ec15d",
+  "prior_hash_checked": true,
+  "source_sha256": "062d1f0bd32d54a384dde210c9515722861be2cae9753cd7c389693cd6ee49fd",
+  "Goldbach_proved": false,
+  "original_joint_positive_lower_bound_proved": false,
+  "diagnostics_not_original_large_N_cover_supply": true
+}

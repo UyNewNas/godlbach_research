@@ -1,0 +1,185 @@
+{
+  "round": 31,
+  "route": "Ratios / actual three-factor parity-changing graph",
+  "date_Asia_Shanghai": "2026-12-08",
+  "main_file": "ratios_round31.md",
+  "main_sha256": "706a42e6b4eac70f7d133ea41c07698cabbe8a5929a0073b252259a965bb7929",
+  "upstream_files": [
+    {
+      "path_relative_to_research_work": "round30/route2/ratios_round30.md",
+      "sha256": "4ef473382cf51c1b1d5deaf8ca2a7ff7f40ed43338e4e42d3a25aaf0cefe67f2",
+      "status": "frozen upstream; not modified"
+    },
+    {
+      "path_relative_to_research_work": "round29/route2/ratios_round29.md",
+      "sha256": "e0f8c8a31f92186f4328942b7a4d1536f360e6918d89dcc06cfa7783328b44da",
+      "status": "frozen upstream; not modified"
+    },
+    {
+      "path_relative_to_research_work": "round28/route2/ratios_round28.md",
+      "sha256": "25d4105d31cd2540d81228ea014fe92f749e4bee603281978245615d74906536",
+      "status": "frozen upstream; not modified"
+    },
+    {
+      "path_relative_to_research_work": "round27/route2/ratios_round27.md",
+      "sha256": "b777895106e83dfc0180064a6d05c8d7af9e5fd132f1ce58ddbd036d0a522a97",
+      "status": "frozen upstream; not modified"
+    }
+  ],
+  "remote_actions": "none; no GitHub or Lean changes",
+  "global_OpenAI_RH_refresh": "handled by parent; directory entries are not arithmetic inputs",
+  "primary_sources": [
+    {
+      "id": "S1",
+      "authors": [
+        "Peter G. Doyle",
+        "J. Laurie Snell"
+      ],
+      "title": "Random Walks and Electric Networks",
+      "version": "author PDF version 2006-07-05, derived from 1984 book",
+      "url": "https://math.dartmouth.edu/~doyle/docs/walks/walks.pdf",
+      "refs": [
+        "turn786220274view0",
+        "turn647279051view1",
+        "turn728145026view1"
+      ],
+      "actually_read": "finite-network energy and Thomson principle with orthogonality proof, PDF pp.49-50; not all 118 pages",
+      "admission": "finite electrical variational principle only; actual multi-source formula reproved in manuscript",
+      "not_supplied": "arithmetic connectivity, original signed demand balance, effective-resistance estimates uniform in N"
+    },
+    {
+      "id": "S2",
+      "authors": [
+        "L. R. Ford Jr.",
+        "D. R. Fulkerson"
+      ],
+      "title": "Maximal Flow Through a Network",
+      "year": 1956,
+      "journal": "Canadian Journal of Mathematics",
+      "pages": "399-404",
+      "doi": "10.4153/CJM-1956-045-5",
+      "url": "https://www.cambridge.org/core/journals/canadian-journal-of-mathematics/article/maximal-flow-through-a-network/5D6E55D3B06C4F7B1043BC1D82D40764",
+      "refs": [
+        "turn644837725search36",
+        "turn644837725search38",
+        "turn350594779search7",
+        "turn728145026view0",
+        "turn350594779view0"
+      ],
+      "actually_read": "publisher metadata and retrieved original-text excerpts of section 1 and max-flow/min-cut theorem; direct Yale PDF access failed, not recorded as full-paper reading",
+      "admission": "finite weighted Hall and cut criterion with manuscript reduction",
+      "not_supplied": "original-weight graph cuts or a polynomial algorithm on arbitrary exact logarithmic weights"
+    },
+    {
+      "id": "S3",
+      "authors": [
+        "Antonin Chambolle",
+        "Jerome Darbon"
+      ],
+      "title": "On Total Variation Minimization and Surface Evolution Using Parametric Maximum Flows",
+      "year": 2009,
+      "journal": "International Journal of Computer Vision",
+      "volume": 84,
+      "pages": "288-307",
+      "doi": "10.1007/s11263-009-0238-9",
+      "url": "https://escholarship.org/content/qt5sd211v1/qt5sd211v1_noSplash_f6744c5facc9c3810fcc6734e284e4f6.pdf",
+      "refs": [
+        "turn786220274view2",
+        "turn728145026view2",
+        "turn359356800view0",
+        "turn113422222view0"
+      ],
+      "actually_read": "section 3 discrete TV and submodularity; section 4.1 exact source/sink cut representation and max-flow discussion; appendix discussion of coarea and convex extension",
+      "admission": "graph-TV mechanism; weighted original-source quadratic dual reproved directly",
+      "not_supplied": "small arithmetic residual or removal of the constant test mode"
+    },
+    {
+      "id": "S4",
+      "authors": [
+        "Uri Zwick"
+      ],
+      "title": "The smallest networks on which the Ford-Fulkerson maximum flow procedure may fail to terminate",
+      "year": 1995,
+      "journal": "Theoretical Computer Science",
+      "volume": 148,
+      "issue": 1,
+      "pages": "165-170",
+      "doi": "10.1016/0304-3975(95)00022-O",
+      "url": "https://cris.tau.ac.il/en/publications/the-smallest-networks-on-which-the-ford-fulkerson-maximum-flow-pr/",
+      "author_index_url": "https://www.math.tau.ac.il/~zwick/my-online-papers.html",
+      "refs": [
+        "turn113422222search0",
+        "turn113422222search2",
+        "turn152964333view0",
+        "turn152964333view1"
+      ],
+      "actually_read": "author-university official record and abstract, cross-checked author publication list; not the full six-page proof",
+      "admission": "warning about termination of arbitrary augmenting-path choices with irrational capacities; finite optimal-flow existence unaffected",
+      "not_supplied": "any claim that the particular original arithmetic capacities cause algorithmic nontermination"
+    }
+  ],
+  "negative_or_correction_searches": [
+    {
+      "query": "\"Random walks and electric networks\" \"errata\" Thomson",
+      "refs": [
+        "turn350594779search0",
+        "turn350594779search1"
+      ],
+      "result_scope": "Lyons-Peres errata are a different book; not assigned to Doyle-Snell"
+    },
+    {
+      "query": "\"Maximal Flow Through a Network\" \"correction\" Ford Fulkerson",
+      "refs": [
+        "turn350594779search2",
+        "turn350594779search7"
+      ],
+      "result_scope": "original publisher/excerpts returned; no retrieved correction changing the finite theorem"
+    },
+    {
+      "query": "\"On Total Variation Minimization and Surface Evolution\" \"erratum\" OR \"correction\"",
+      "refs": [
+        "turn350594779search3"
+      ],
+      "result_scope": "publisher record returned; absence of a retrieved erratum is not certification that none exists"
+    },
+    {
+      "query": "Zwick \"smallest networks\" Ford Fulkerson \"fail to terminate\" 1995",
+      "refs": [
+        "turn113422222search0",
+        "turn113422222search2",
+        "turn152964333view0"
+      ],
+      "result_scope": "confirmed real-capacity algorithmic limitation from primary author-university abstract"
+    }
+  ],
+  "failed_reads": [
+    {
+      "url": "https://www.cs.yale.edu/homes/lans/readings/routing/ford-max_flow-1956.pdf",
+      "ref": "turn786220274view1",
+      "result": "direct PDF unavailable"
+    },
+    {
+      "url": "https://cs.yale.edu/homes/lans/readings/routing/ford-max_flow-1956.pdf",
+      "ref": "turn647279051view0",
+      "result": "direct PDF unavailable"
+    },
+    {
+      "description": "combined source opening before context compaction",
+      "result": "output truncated; not counted as read; relevant sections reread successfully in turn359356800view0 and turn113422222view0"
+    }
+  ],
+  "certificate_limits": {
+    "actual_finite_arithmetic_support": true,
+    "uniform_or_rational_probabilities_are_diagnostic": true,
+    "diagnostic_y_equals_asymptotic_y_N": false,
+    "original_w_kappa_chi_identified_with_diagnostic_marks": false,
+    "finite_pass_implies_asymptotic_signed_input": false
+  },
+  "unpaid_nodes": [
+    "original component signed means",
+    "original weighted all-cut/Hall estimates",
+    "uniform effective witness energy",
+    "original D_pi(F)=o(lambda_N)",
+    "strong Goldbach"
+  ]
+}

@@ -1,0 +1,291 @@
+{
+  "round": 31,
+  "status": "PASS",
+  "manuscript_sha256": "3abdaeb8d97a4ea1c13602c96f73b10b1df1b5428388267ab8b5f5fbe5d20b67",
+  "prior_sha256": "77d561acf4295908341d4edd36f00ae1fbc61f4d49a681e715dd48ced4c7dc64",
+  "positive_aggregation": {
+    "configurations": [
+      {
+        "k": 1,
+        "kappa": 1,
+        "D0": 1,
+        "levels": [
+          15,
+          35,
+          95,
+          101
+        ],
+        "nonzero_walks": 36,
+        "mass": 144,
+        "weighted_mass": "277/5",
+        "D_mass": "121/5"
+      },
+      {
+        "k": 1,
+        "kappa": 1,
+        "D0": 7,
+        "levels": [
+          15,
+          95,
+          101
+        ],
+        "nonzero_walks": 36,
+        "mass": 108,
+        "weighted_mass": "211/5",
+        "D_mass": "118/5"
+      },
+      {
+        "k": 1,
+        "kappa": -2,
+        "D0": 1,
+        "levels": [
+          15,
+          35,
+          95,
+          101
+        ],
+        "nonzero_walks": 36,
+        "mass": 144,
+        "weighted_mass": "277/5",
+        "D_mass": "121/5"
+      },
+      {
+        "k": 1,
+        "kappa": -2,
+        "D0": 7,
+        "levels": [
+          15,
+          95,
+          101
+        ],
+        "nonzero_walks": 36,
+        "mass": 108,
+        "weighted_mass": "211/5",
+        "D_mass": "118/5"
+      },
+      {
+        "k": 1,
+        "kappa": -10,
+        "D0": 1,
+        "levels": [
+          15,
+          35,
+          95,
+          101
+        ],
+        "nonzero_walks": 36,
+        "mass": 144,
+        "weighted_mass": "277/5",
+        "D_mass": "121/5"
+      },
+      {
+        "k": 1,
+        "kappa": -10,
+        "D0": 7,
+        "levels": [
+          15,
+          95,
+          101
+        ],
+        "nonzero_walks": 36,
+        "mass": 108,
+        "weighted_mass": "211/5",
+        "D_mass": "118/5"
+      },
+      {
+        "k": 2,
+        "kappa": 1,
+        "D0": 1,
+        "levels": [
+          15,
+          35,
+          95,
+          101
+        ],
+        "nonzero_walks": 1260,
+        "mass": 5040,
+        "weighted_mass": "277/5",
+        "D_mass": "121/5"
+      },
+      {
+        "k": 2,
+        "kappa": 1,
+        "D0": 7,
+        "levels": [
+          15,
+          95,
+          101
+        ],
+        "nonzero_walks": 1260,
+        "mass": 3780,
+        "weighted_mass": "211/5",
+        "D_mass": "118/5"
+      },
+      {
+        "k": 2,
+        "kappa": -2,
+        "D0": 1,
+        "levels": [
+          15,
+          35,
+          95,
+          101
+        ],
+        "nonzero_walks": 1260,
+        "mass": 5040,
+        "weighted_mass": "277/5",
+        "D_mass": "121/5"
+      },
+      {
+        "k": 2,
+        "kappa": -2,
+        "D0": 7,
+        "levels": [
+          15,
+          95,
+          101
+        ],
+        "nonzero_walks": 1260,
+        "mass": 3780,
+        "weighted_mass": "211/5",
+        "D_mass": "118/5"
+      },
+      {
+        "k": 2,
+        "kappa": -10,
+        "D0": 1,
+        "levels": [
+          15,
+          35,
+          95,
+          101
+        ],
+        "nonzero_walks": 1260,
+        "mass": 5040,
+        "weighted_mass": "277/5",
+        "D_mass": "121/5"
+      },
+      {
+        "k": 2,
+        "kappa": -10,
+        "D0": 7,
+        "levels": [
+          15,
+          95,
+          101
+        ],
+        "nonzero_walks": 1260,
+        "mass": 3780,
+        "weighted_mass": "211/5",
+        "D_mass": "118/5"
+      }
+    ],
+    "modular_phase_checks": 27216,
+    "collision_cells": 1223,
+    "weighted_concentration_tests": 1200,
+    "modular_divisor_implications": 1034
+  },
+  "unbalanced_optimization": {
+    "amplifier_exponent": "159/1600",
+    "square_factor_exponent": "1697/1600",
+    "total_exponent": "701/640",
+    "line_values": {
+      "numerator": "1",
+      "M2/L": "1697/1600",
+      "M3/2A/sqrtL": "105/128",
+      "MN/L3/2": "3139/3200",
+      "K00": "819/800",
+      "K01": "104209/102400",
+      "K10": "1697/1600",
+      "K11": "21597/20480"
+    },
+    "lower_boundary_constant_floor": "26/25",
+    "note": "Strictly greater than 26/25 inside the open lower corner; displayed bound, not actual-sum lower bound."
+  },
+  "exact_completion": {
+    "records": [
+      {
+        "modulus": 5,
+        "numerators": [
+          0,
+          1,
+          2,
+          4
+        ],
+        "entries_checked": 100
+      },
+      {
+        "modulus": 7,
+        "numerators": [
+          0,
+          1,
+          2,
+          6
+        ],
+        "entries_checked": 196
+      },
+      {
+        "modulus": 9,
+        "numerators": [
+          0,
+          1,
+          2,
+          3,
+          8
+        ],
+        "entries_checked": 405
+      },
+      {
+        "modulus": 15,
+        "numerators": [
+          0,
+          1,
+          2,
+          5,
+          14
+        ],
+        "entries_checked": 1125
+      },
+      {
+        "modulus": 21,
+        "numerators": [
+          0,
+          1,
+          2,
+          7,
+          20
+        ],
+        "entries_checked": 2205
+      },
+      {
+        "modulus": 35,
+        "numerators": [
+          0,
+          1,
+          2,
+          11,
+          34
+        ],
+        "entries_checked": 6125
+      }
+    ],
+    "entry_identities": 10156,
+    "nonunit_row_checks": 3578,
+    "nonunit_numerator_checks": 2793,
+    "arithmetic": "integer coefficients reduced modulo the exact cyclotomic polynomial"
+  },
+  "leakage_and_W_stop": {
+    "single_atom_leakage_tests": 165,
+    "W_only_tests": 2159,
+    "W_only_hits": 44,
+    "W_only_first_coefficient": 25,
+    "W_only_mass": 25,
+    "all_blocks_exponent": "11/12",
+    "one_left_block_exponent": "2/3",
+    "scope": "The t=0 concentration countermodel is not an original large-denominator closed-walk family."
+  },
+  "goldbach_proved": false,
+  "asymptotic_claims_proved_by_finite_tests": false,
+  "external_theorems_reproved": false,
+  "lean_kernel_run": false
+}
