@@ -1,0 +1,60 @@
+{
+  "round": 56,
+  "status": "NOT_PROVED",
+  "parent": "f7c1c0855c8256937640fc85f20f2174562e144b",
+  "resource_priority": {
+    "spectral": 60,
+    "ratios": 40,
+    "meaning": "research emphasis; not measured compute"
+  },
+  "subrounds": [
+    {
+      "id": "56.1",
+      "route": "spectrum",
+      "results": [
+        "dense generic Jacobi matrix norm between p-2 and p; at least p-3 singular values >=p-2",
+        "common p-independent real envelope sequence yields even-N fourth moment >=c X/log^4 X under recovered prime weights; not actual Lambda mu source",
+        "NEW_PAID_ACTUAL_GENERAL_SECTOR=0"
+      ],
+      "scope": "R41 fixed p-independent complete canonical physical block, R42 recovered weight, Q correction separate; historical binding OPEN",
+      "open": [
+        "general natural frequency short-content and signed nonzero source",
+        "historical SOURCE and original external conditions"
+      ],
+      "stop": "retain R45–55; stop uniform sublinear dense Jacobi norm and generic common-sequence envelope argument; actual arithmetic needed",
+      "restart": "actual remaining signed nonzero physical estimates or verified historical mapping with remaining consumers"
+    },
+    {
+      "id": "56.2",
+      "route": "Ratios",
+      "results": [
+        "rough reference signed mean O(log^(-3/10) N) uniformly in reduced classes Q<=sqrt(log N); original clipped energy representation and local mean variance subtraction valid",
+        "far centered actual reflected correlation OPEN"
+      ],
+      "new_paid_original_ABS_obligations": 0,
+      "open": [
+        "original ABS, true B coverage, T4^sep/V^-",
+        "signed fiber energy"
+      ],
+      "stop": "retain R42–55; no repeat mean, near pair or modulus cutoff tuning; actual far arithmetic variance required",
+      "restart": "unchanged original fixed-N weighted arithmetic supply paying ABS or original deficit/correlation"
+    }
+  ],
+  "frozen": [
+    {
+      "id": "37.3",
+      "route": "conductor"
+    },
+    {
+      "id": "37.4",
+      "route": "P5/P7"
+    },
+    {
+      "id": "37.5",
+      "route": "quaternion/actual prime graph"
+    }
+  ],
+  "frozen_restart_file": "../round_37/stopping_signals_round37_3_5.json",
+  "verification": "Finite floating-point algebra diagnostics only; no Lean or independent review.",
+  "old_rounds_37_50": "cancelled history not inherited"
+}
