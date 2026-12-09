@@ -1,0 +1,59 @@
+{
+  "round": 47,
+  "status": "NOT_PROVED",
+  "parent": "8b5592f12a7270d0d8a1fb9bab4b508a26ab8c3d",
+  "resource_priority": {
+    "spectral": 60,
+    "ratios": 40,
+    "meaning": "research emphasis; not measured compute"
+  },
+  "subrounds": [
+    {
+      "id": "47.1",
+      "route": "spectrum",
+      "results": [
+        "double primitive determinant s log-sized, one long content: physical fourth arbitrary log saving, includes positive-power t=k2 s",
+        "double-long nonzero source lies in payable Schwartz tail",
+        "prime-power near nonzero fourth X^(-1/80+eps); true repeated-prime near nonzero fourth X^(-1/40+eps)"
+      ],
+      "scope": "fixed separable canonical windows, recovered R42 weight and original full-row Q; historical binding open",
+      "open": [
+        "positive-power primitive determinant s and remaining short-content nonzero source",
+        "historical SOURCE and all original conditions"
+      ],
+      "stop": "retain R45–46; no repeat of paid zero or fixed-log primitive domains; no extrapolation to arbitrary masks or all nonzero sources",
+      "restart": "actual remaining signed nonzero physical estimates or verified historical mapping with remaining consumers"
+    },
+    {
+      "id": "47.2",
+      "route": "Ratios",
+      "results": [
+        "high-rank polynomial prime solution and random coefficient admission failed"
+      ],
+      "new_paid_original_ABS_obligations": 0,
+      "open": [
+        "original ABS, true B coverage, T4^sep or V^-",
+        "signed fiber energy"
+      ],
+      "stop": "retain R42–46; no new substitute goals or necessary conditions; stop high-rank direct invocation",
+      "restart": "unchanged true fixed-N original weighted arithmetic supply paying ABS or original deficit/correlation"
+    }
+  ],
+  "frozen": [
+    {
+      "id": "37.3",
+      "route": "conductor"
+    },
+    {
+      "id": "37.4",
+      "route": "P5/P7"
+    },
+    {
+      "id": "37.5",
+      "route": "quaternion/actual prime graph"
+    }
+  ],
+  "frozen_restart_file": "../round_37/stopping_signals_round37_3_5.json",
+  "verification": "Executed finite spectral diagnostics; Ratios admission audit only. No Lean, independent review or global proof.",
+  "old_rounds_37_50": "cancelled history not inherited"
+}

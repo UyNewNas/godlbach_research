@@ -1,0 +1,22 @@
+{
+  "status": "PASS_FINITE_DIAGNOSTICS_ONLY",
+  "primitive_determinants": 28362,
+  "progression_counts": 5136,
+  "double_content_products": 1815168,
+  "repeated_divisibility": 382,
+  "exponents": {
+    "prime_power": {
+      "point": -20,
+      "l2": 30,
+      "fourth": -10,
+      "denominator": 800
+    },
+    "repeated_prime": {
+      "point": -40,
+      "l2": 60,
+      "fourth": -20,
+      "denominator": 800
+    }
+  },
+  "note": "finite integer checks only; not analytic proof verification"
+}
