@@ -1,0 +1,5 @@
+{
+  "status": "PASS_FINITE_CRT_INVERSE_ONLY",
+  "cases": 1944,
+  "limitations": "No analytic tail or actual prime correlation independently verified."
+}
