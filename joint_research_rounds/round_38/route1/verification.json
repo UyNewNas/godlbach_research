@@ -1,0 +1,14 @@
+{
+  "status": "PASS_FINITE_DIAGNOSTICS_ONLY",
+  "lattice_boxes": 690,
+  "power_group_rows": 180,
+  "multi_exception_rows": 10,
+  "low_row_rectangles": 8704,
+  "label_divisibility_cases": 3000,
+  "exponent_checks": 99,
+  "raw_row_saving": "1/200",
+  "stated_row_saving": "1/250",
+  "canonical_U_exponent": "27/10",
+  "low_row_price": "3/2",
+  "counting_measure_hypothetical_exponent": "139/240"
+}

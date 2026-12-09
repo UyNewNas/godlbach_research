@@ -6,7 +6,7 @@
 
 ## 最新归档
 
-当前可恢复的联合轮次为 **24—37**。第 37 轮子轮次：[37.1 谱线（原稿不变）](round_37/Goldbach_Round37_20261209.md) · [37.2 Ratios（原稿不变）](round_37/route2/ratios_round37_2.md) · [37.3 导子冻结审查](round_37/conductor_round37_3.md) · [37.4 P5/P7 冻结审查](round_37/route3/p7_round37_4.md) · [37.5 四元数/实际素数图冻结审查](round_37/route3/quaternion_round37_5.md)。[子轮次清单](round_37/SUBROUNDS.json) · [37.3–37.5 停止与重开信号](round_37/stopping_signals_round37_3_5.json)。旧 37–50 已取消，不继承。保留 37.1、37.2 研究成果；37.3–37.5 暂停，待原算术供应触发重启。37.3 有理费用复算：`python3 joint_research_rounds/round_37/exponent_audit_37_3.py`。
+当前可恢复的联合轮次为 **24—38**。最新：[第 38 轮](round_38/Goldbach_Round38_20261209.md) · [38.1 谱线](round_38/route1/spectral_round38_1.md) · [38.2 Ratios](round_38/route2/ratios_round38_2.md) · [停止与重开](round_38/stopping_signals_round38.json)。[第 37 轮子轮次清单](round_37/SUBROUNDS.json) 原样保留；37.3–37.5 按其原条件冻结。[第 38 轮复现说明](round_38/Goldbach_Round38_20261209.md)。被取消旧 37–50 不继承。
 
 ## 编号与旧分支的关系
 

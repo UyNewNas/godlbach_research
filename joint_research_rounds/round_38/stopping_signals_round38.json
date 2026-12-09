@@ -1,0 +1,66 @@
+{
+  "round": 38,
+  "status": "NOT_PROVED",
+  "parent": "48ff0b0e05a9684243a56b69e55ad499096dcf1a",
+  "resource_priority": {
+    "spectral": 60,
+    "ratios": 40,
+    "meaning": "research emphasis, not measured compute allocation"
+  },
+  "subrounds": [
+    {
+      "id": "38.1",
+      "route": "spectrum",
+      "results": [
+        "uniform true prime-power row cap",
+        "canonical U two-sided exponent 27/10",
+        "original low-row hard rectangles price 3/2",
+        "near-delta true repeated prime tail with full Lambda in other columns price 763/480"
+      ],
+      "scope": "canonical matching, frozen ND, actual fixed windows, original F/Q/Z/nu and admitted physical mode class",
+      "open": [
+        "historical SOURCE and actual U/nu",
+        "pure prime-power tail mother",
+        "other delta",
+        "true signed primitive-basis covariance",
+        "global counting fourth-moment normalization and conditional analytic inputs"
+      ],
+      "stop": "do not repeat paid row/cap/low-mode; do not substitute canonical U for historical U; do not confuse averaged with counting fourth moment",
+      "restart": "actual historical atom map or proved pure-prime-power mother/true signed estimate; global consumer must pay actual U and all analytic hypotheses"
+    },
+    {
+      "id": "38.2",
+      "route": "Ratios",
+      "results": [
+        "uniform B_c upper envelope",
+        "four-distinct truncation error O(Z/sqrt ell)",
+        "short-factor one-sided loss reduction"
+      ],
+      "open": [
+        "matched T4^S upper or direct one-sided loss",
+        "smaller core T1",
+        "stronger 1/t rate",
+        "signed fiber energy"
+      ],
+      "stop": "no repeated overlap or double-large region; cannot truncate to y^O(1) using same estimate",
+      "restart": "prove actual fixed-N short/long four-distinct correlation or sufficient original one-sided deficit"
+    }
+  ],
+  "frozen": [
+    {
+      "id": "37.3",
+      "route": "conductor"
+    },
+    {
+      "id": "37.4",
+      "route": "P5/P7"
+    },
+    {
+      "id": "37.5",
+      "route": "quaternion/actual prime graph"
+    }
+  ],
+  "frozen_restart_file": "../round_37/stopping_signals_round37_3_5.json",
+  "verification": "Executed finite JS diagnostic functions; no Lean or independent review. No global proof.",
+  "old_rounds_37_50": "cancelled history not inherited"
+}

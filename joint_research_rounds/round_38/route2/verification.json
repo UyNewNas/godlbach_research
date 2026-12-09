@@ -1,0 +1,9 @@
+{
+  "status": "PASS_FINITE_DIAGNOSTICS_ONLY",
+  "real_reflection_core_cases": 179,
+  "nonempty_core_cases": 38,
+  "cutoff_cases": 895,
+  "positive_part_cases": 3580,
+  "local_root_cases": 3759,
+  "weights": "finite positive integer stand-ins; not asymptotic f_delta"
+}
