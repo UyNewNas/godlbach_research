@@ -1,0 +1,61 @@
+{
+  "round": 42,
+  "status": "NOT_PROVED",
+  "parent": "c32b8495fde89ff8247ecb130b050c038dcbf93e",
+  "resource_priority": {
+    "spectral": 60,
+    "ratios": 40,
+    "meaning": "research emphasis; not measured compute"
+  },
+  "subrounds": [
+    {
+      "id": "42.1",
+      "route": "spectrum",
+      "results": [
+        "historical nu_H formula recovered from prior message excerpt; full historical binding OPEN",
+        "explicit smooth canonical physical corrections paid with recovered smooth weight",
+        "exact physical V_a/V_sp conversion",
+        "abstract focusing obstruction for any local power b>13/10"
+      ],
+      "open": [
+        "complete historical same-source proof and masks",
+        "far delta and actual signed matching",
+        "actual negative-part consumer and all external hypotheses"
+      ],
+      "stop": "no repeat of paid smooth correction estimates or abstract norm reordering; no transfer to unknown masks; focusing example is not arithmetic counterexample",
+      "restart": "verified historical same-source mapping or actual signed phase/negative-part estimates with original weights and counting norm"
+    },
+    {
+      "id": "42.2",
+      "route": "Ratios",
+      "results": [
+        "conditional rough-parity minority necessary gate for direct original ABS"
+      ],
+      "new_paid_original_ABS_obligations": 0,
+      "open": [
+        "actual conditional minority mass and true B coverage",
+        "T4^sep or one-sided loss",
+        "signed fiber energy"
+      ],
+      "stop": "no repeated first moments/truncations or necessary conditions as positive payment; marginal parity or X TV is insufficient",
+      "restart": "true fixed-N conditional arithmetic supply that pays original ABS or direct original deficit/correlation bound"
+    }
+  ],
+  "frozen": [
+    {
+      "id": "37.3",
+      "route": "conductor"
+    },
+    {
+      "id": "37.4",
+      "route": "P5/P7"
+    },
+    {
+      "id": "37.5",
+      "route": "quaternion/actual prime graph"
+    }
+  ],
+  "frozen_restart_file": "../round_37/stopping_signals_round37_3_5.json",
+  "verification": "Finite diagnostics executed; no Lean, independent review or global proof.",
+  "old_rounds_37_50": "cancelled history not inherited"
+}

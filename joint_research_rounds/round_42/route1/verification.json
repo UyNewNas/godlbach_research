@@ -1,0 +1,10 @@
+{
+  "status": "PASS_FINITE_DIAGNOSTICS_ONLY",
+  "normalized_positive_weight_examples": 5,
+  "rank_one_exact_projection_cases": 108,
+  "nonzero_residue_cases": 108,
+  "focused_envelope_energy_exponent": "7/5",
+  "focused_value_exponent": "1/20",
+  "sharp_threshold_in_abstract_class": "13/10",
+  "note": "finite rational stand-in weight, not recovered smooth window; exact exponent audit, no claim of arithmetic counterexample"
+}
