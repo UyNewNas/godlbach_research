@@ -1,0 +1,6 @@
+{
+  "status": "PASS_FINITE_REAL_INTEGER_IDENTITIES_ONLY",
+  "ordered_exclusion_cases": 2500,
+  "two_point_transport_cases": 900,
+  "limitations": "No complex-conjugate finite test, no actual prime estimate or asymptotic certification."
+}
