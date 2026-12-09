@@ -1,0 +1,10 @@
+{
+  "status": "NO_NEW_ARITHMETIC_PAYMENT",
+  "method": "source/parameter admission audit",
+  "sources": [
+    "arXiv:2611.29075",
+    "arXiv:2612.04863",
+    "arXiv:2609.24347"
+  ],
+  "original_ABS": "OPEN"
+}

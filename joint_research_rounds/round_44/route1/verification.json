@@ -1,0 +1,16 @@
+{
+  "status": "PASS_FINITE_DIAGNOSTICS_ONLY",
+  "reciprocity_cases": 20928,
+  "reduced_modulus_cases": 19008,
+  "exceptional_divisor_count_cases": 4500,
+  "primitive_row_boxes": 288,
+  "exponents": {
+    "K": "9/50",
+    "gcd_cutoff": "1/160",
+    "minimum_reduced_modulus": "391/800",
+    "pointwise": "-1/160",
+    "counting_L2_squared": "1/100",
+    "counting_fourth": "-1/400"
+  },
+  "note": "finite exact integer identities and exponent checks; not a verification of the analytic theorem or of historical full SOURCE"
+}
