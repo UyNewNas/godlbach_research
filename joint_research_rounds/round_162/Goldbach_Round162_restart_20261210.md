@@ -1,0 +1,18 @@
+# Round 162 — determinant asymptotic transfer audit and five-route status
+Parent 4b253b2b384643a6ecc902ca077026b76ed63958 (R161). NOT_PROVED. All original fixed-N arithmetic goals, masks, weights, rates and R37 restart gates unchanged.
+## 162.1 Spectrum — Corollary 1.5 exact shape
+Read Pascadi arXiv:2611.34917 full Corollary 1.5 and proof. It states for nonzero Delta with |Delta|<<N^(4/3):
+S_Delta(N) equals an explicit gcd main term
+sum_{n1,n2~N,(n1,n2)|Delta} (n1,n2)/(n1 n2) alpha_n1 beta_n2 * integral f((x+Delta)/(N n2)) g(x/(N n1)) dx
+plus O_{f,g}(||alpha|| ||beta|| N^(11/12+o(1))).
+This is not a pure saving: main term must be evaluated/subtracted. Map m1=j, n2=a', m2=j', n1=a to determinant j a'-j'a=Delta. Smooth numerator weights f,g and arbitrary denominator coefficients alpha_a,beta_a' match in principle. However theorem's displayed normalization and dyadic supports must be respected. Primitive conditions (j,a)=1 and (j',a')=1 are not automatically compatible with a smooth/arbitrary split. Möbius expansion introduces d|j,a and d'|j',a'; after scaling determinant becomes dd' Delta1 and smooth weights become f(d j1 / scale), g(d' j'1 / scale). For each fixed d,d' these remain smooth with derivative norms growing polynomially in d,d'; summing d,d'|Delta needs exact uniform seminorm bounds and divisibility dd'|Delta. More importantly actual row windows and all remaining prime-label/mask dependencies must factor into allowed alpha,beta or smooth functions; if coefficients depend jointly on j and a this fails. Main term gcd(n1,n2)|Delta is not automatically negligible; must compare with original target and sum over Delta. Thus a genuine candidate route, but no theorem applied to original sum yet. The error N^(11/12+o) is potentially useful only after all dyadic, divisor, Delta and coefficient costs. Source: https://arxiv.org/abs/2611.34917; formula verified at https://borowiecki.dev/pdf/2611.34917#page=4 and proof details #page=50. STOP calling this a saving before main term and all masks are paid.
+## 162.2 Ratios — exact large-g no-go and remaining target
+For N/y²<=g<N/y, off-diagonal terms reduce to a,b=1 or primes >y. Prime-prime terms have mu(a)mu(b)=+1; singleton-prime terms have sign -1. This is an exact decomposition but gives no comparison between positive prime-pair mass and singleton mass. For g>=N/y off-diagonal terms vanish. The remaining hard region g<N/y² still contains general rough squarefree a,b and original prime pair weights. No unconditional bound for M_pp-2M_1p or full M2 obtained. R148 source transfer retains GRH dependence.
+## 162.3 Conductor
+Try determinant asymptotic as a possible cross-domain tool for four-distinct conductor sum. No matching decomposition of all variables into two smooth numerator and arbitrary denominator sequences; no evaluation of gcd main term; no E_F bound meeting R37 gate E_F<=x^(2-Gamma-2omega-eta), nor strict actual o(x) consumer with full recombination. FROZEN_NO_ADMITTED_RESTART.
+## 162.4 P5/P7
+No actual weighted return lower bound, source lower plus singleton upper with original losses, or fixed-N prime supply under full masks. Positive local densities cannot bridge parity. FROZEN_NO_ADMITTED_RESTART.
+## 162.5 Quaternion
+No arithmetic pseudorandomness theorem supplies actual prime-edge mass or paid degree/common-neighbor estimates. Generic expander mixing cannot be assumed. FROZEN_NO_ADMITTED_RESTART.
+## R163
+First map exact original spectral sum into Cor 1.5, quantify smooth seminorms after primitive-mask Möbius expansion, evaluate gcd main term, sum over Delta; independently attack M_pp vs 2M_1p. No new original obligation paid, no Lean/numerical verification or independent certificate audit. Strong Goldbach NOT_PROVED.
