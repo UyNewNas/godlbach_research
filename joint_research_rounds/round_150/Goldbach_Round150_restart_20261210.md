@@ -1,0 +1,20 @@
+# Round 150 — union-center occupancy audit and exact dyadic conductor aliasing
+2026-12-10. Parent b623d81d1d76ce5829463388b97940bc4749fa6f. NOT_PROVED. Original fixed even N>=4 target and all masks unchanged.
+
+## 150.1 Spectrum
+For actual d=p~T prime, h=p, a~Q, each a has O(1) distinct prime divisors comparable to T (Q<=B=X^.675, T=X^.175). Therefore count the union of reduced centers rather than separate p-lattices. Ordinary Farey spacing gives weighted occupancy O_D(1+Q²/X) for D>1, uniformly in row, including Q>P, by summing Schwartz shells. Under inherited R146 RH fixed-label ray cap X^eps X/sqrt(T M Q) (R148 formula with h=T), the absolute row envelope is X^eps X/sqrt(T M Q)(1+Q²/X). For q>.5 exponent is 3q/2-27/80, hence strictly <.5 for q<67/120. This recovers the previously recorded R147 shared threshold, not a new paid region. At q=27/40 the exponent is .675; this envelope is insufficient. No inference of a lower bound for actual signed row. To go beyond 67/120 with this consumer requires aggregate signed saving X^(3q/2-67/80+eta). No actual signed cross-prime estimate established. Literature: https://doi.org/10.1112/mtk.12140 (sparse large sieve via additive energy), https://arxiv.org/abs/2611.34917 (Kloosterman fractions). Abstract-level leads, no theorem matched. STOP re-deriving paid occupancy ranges. RH dependency retained.
+
+## 150.2 Ratios
+Actual R148 unselected H_i(a)=sum_{b in I_i:C_i b=a mod N} H0(b) on G=(Z/NZ)^*. Take the actual subsequence N=2^k only. K0=exp(10(log log N)^2). For sufficiently large k, d=largest power of 2 <=N/K0 is >=2; L=N/d. The low-conductor character subspace is exactly the pullback of characters modulo d. Its counting-l2 orthogonal projector is E_d F(a)=L^-1 sum_{j=0}^{L-1}F(a+jd), since all these residues are units. High projector is I-E_d. Since C_i is odd and I_i has length O(N/C_i) with C_i>=alpha N^(1/3) (R148), for sufficiently large N its diameter <d (L<2K0=N^o(1)). Thus no two distinct b in I_i map to same residue modulo d. Consequently each H_i has at most one nonzero value per fiber. Exact ||E_d H_i||_2²=L^-1||H_i||_2² and ||(I-E_d)H_i||_2²=(1-L^-1)||H_i||_2². Unconditional elementary projection geometry, no GRH used here. It shows high projector retains nearly all individual column energy even on this simple modulus subsequence. Exact actual coupling is sum_{b in I_i} H0(b) conjugate[P(C_i b)-L^-1 sum_j P(C_i b+jd)] (up to inner product convention). This is an alias-subtraction identity, not an estimate of prime cancellation. R148 transfer of original tilted/masked sources still depends on inherited GRH; selected ABS etc untouched. Cross-domain analogy: multichannel common-mode rejection. STOP inferring small directional coupling from small low-projection energy; need actual prime contrast against rough Mobius. No general-N claim.
+
+## 150.3 Conductor
+R37 original gate: admitted E_F <= x^(2-Gamma-2omega-eta) or strict actual o(x) consumer with all costs. Search arXiv:2611.34917 abstract; no verified full bound matching actual masks, common multiplier and recombination. FROZEN_NO_ADMITTED_RESTART.
+
+## 150.4 P5/P7
+R37 gate unchanged: actual weighted return lower bound or source lower and singleton upper with original losses, or valid new fixed-N prime supply with full masks. Dyadic aliasing gives no positive supply. FROZEN_NO_ADMITTED_RESTART.
+
+## 150.5 Quaternion
+R37 gate unchanged: direct quantitative original prime-edge mass lower bound or sufficient core plus true degree and common-neighbor estimates. Sparse candidate occupancy and projection energy do not imply prime-edge mass. FROZEN_NO_ADMITTED_RESTART.
+
+## R151
+Target signed cross-prime actual row and original signed high-conductor prime contrast. No new paid original obligation; no independent inherited audit, external proof rerun, Lean verification or effective threshold. Literature search also checked https://arxiv.org/abs/2607.24311 and https://doi.org/10.1007/s00039-026-00746-0; no external theorem admitted. No numerical test performed. Strong Goldbach NOT_PROVED.
