@@ -1,0 +1,48 @@
+# 147.2 Ratios — actual core dualization and interval-tree Parseval: near-full-conductor residual
+Date 2026-12-10. Parent cebf8fd39793915fff89bdf2015de5f11e0cf176. NOT_PROVED.
+Preserve fixed even N and original R28–29/R36/R53–146 Omega_N,omega_m,Z_N,A_c,B_c,A_c^kappa,D<=N^2/3,J_c,rho_c,w,chi,eta,histories,ABS,V^-,T4^sep,D_pi(F)=o(lambda_N), stronger rates. R146.2,R89.2,R126.2,R123.2 directly read. Work ONLY on original direct UNSELECTED R89/R124 label family C=A r q<=N^9/20, A small squarefree history (primes <=y), r,q distinct true primes>y, q>=alpha N^1/3, (C,N)=1, at most two labels per C. Actual b interval given by original central/core endpoints, rough squarefree coprime CN, true reflected P=N-Cb prime. All these actual masks unchanged. For varying endpoints retain label index i even if C repeats. Original selected weights are NOT relaxed or estimated here. L=log N,t=16 log L,delta=t/L,y=exp(4log t/delta),T_N=delta N N/phi(N).
+External input status: R146 pinned lsernau/grh-lean commit 72fead102f663d5c7a407964a13dc0cf9d977207. Re-read independent verification report https://mrubinst.github.io/grh-lean-compact-check/ (794 compiled and replayed, zero rejected, comparator accepted on six kernels; run Nov 25–26) and corroborating original reports https://www.math.uwaterloo.ca/~mrubinst/alpoge_claude_grh/ , https://github.com/mrubinst/grh-lean-verification , https://github.com/aapolipponen/rh-lean-check-lumi . Nov 21 joint RH certification by Lean FRO and Mathlib Initiative search result also checked. Dirichlet GRH is the stated scope, not general automorphic GRH. External theorem reuse below is conditional on admission of these publicly verified results and recorded inherited analytic caps; we did not rerun external builds or independently audit the whole proofs. No claim this project proved RH/GRH or Goldbach. Preserve R146 historical dependency record.
+
+## 1. Exact dualization across actual labels, not termwise Cauchy
+For each label i with C_i=A_i r_i q_i, define actual common sequence
+ H(b)=mu(b)f_delta(b)1_(P^-(b)>y,(b,N)=1).
+Then original M_i(chi)=sum_(b in I_i) H(b) chi(b)1_(b,r_i q_i)=1,
+where I_i is exact integer interval (possibly empty), includes all original b/core interval masks. A_i factors<=y are automatically coprime to rough b. Exact squarefree coprime mask is not replaced by an error or independence:
+ 1_(b,r_i q_i)=1 = sum_(d|r_i q_i) mu(d)1_(d|b).
+R124/R146 direct unmarked spectral projection for any set of actual conductors Fset is
+ S_(i,Fset)=f_delta(C_i)/phi(N) sum_(cond chi in Fset) chi(-C_i) P_w(chi) M_i(chi).
+Here P_w is genuine reflected prime spectrum with auxiliary fixed smooth window equal 1 on actual prime windows, NOT original selected w_N. Under external Dirichlet GRH, R146 uniform |P_w(chi)|<<N^.5 L² for all nonprincipal induced primitive chars f|N. 
+To estimate sum_i |S_(i,Fset)|, take exact complex dual signs xi_i, |xi_i|<=1, such that sum xi_i S_i=sum|S_i|. All subsequent estimates uniform in these independent label signs. Thus no issue of cancellation across ABS terms. This is a bound on original unselected projection, not a different aggregate signed target.
+
+## 2. Exact interval tree, common sequence and per-conductor orthogonality
+Partition C_i into dyadic bands C_i~C0. Since q>=alpha N^1/3, all nonempty bands C0>>N^1/3; C0<<N^.45 and all b<=B0 with B0 comparable to N/C0<<N^2/3, choosing power-of-two padded upper integer range if useful. C_i and b both <f for every actual f|N with f>N^(.7), for large N; injectivity modulo f is crucial. Consider one such f, one band, and one d in exact inclusion-exclusion. Retain labels with d|r_i q_i (in particular d|C_i); d fixed and mu(d) constant. Each I_i is disjoint union of maximal aligned dyadic intervals J in common padded integer range; at most two intervals per length level (standard binary interval decomposition, proof by sibling merging; any interior triple of consecutive same-size maximal blocks would contain siblings). Empty interval contributes zero. This is exact at integer endpoints, no smoothing or Fourier phase introduced.
+At a fixed level define for each J
+ A_J(chi)=sum_(i: d|r_i q_i, J in decomposition of I_i) xi_i f_delta(C_i) chi(-C_i),
+ B_J(chi)=sum_(b in J, d|b) H(b) chi(b).
+Thus the exact dualized contribution for this band/d/level is
+ mu(d)/phi(N) sum_J sum_(cond chi=f) P_w(chi) A_J(chi) B_J(chi).
+Each induced char corresponds to a primitive char modulo f; all actual units agree. On whole finite unit group modulo f, by injectivity of both C_i and b ranges, Parseval gives
+ sum_(cond=f)|A_J|² <= 2 phi(f) n_(C,J),
+ sum_(cond=f)|B_J|² <= phi(f) n_(b,J),
+where n_(C,J) counts actual label memberships with specified d,J, n_(b,J) counts b in J divisible d (dropping other masks only in this positive upper bound). Factor 2 handles at most two labels per C with arbitrary signs and f_delta(C)<=1. Primitive subset bound follows by positivity; arbitrary subset of those primitive chars likewise. Intervals J at one level disjoint, each label appears at most twice; hence sum_J n_(C,J)<<C0/d (labels per C bounded; d|C_i and d<=2C0), sum_J n_(b,J)<<B0/d (if d>B0 then zero). Cauchy in chars and then J yields
+ |dual band,d,level| << N^.5 L² * phi(f)/phi(N) * sqrt(C0 B0)/d
+ << (N/phi(N)) phi(f) L²/d.
+All original masks preserved by exact expansion and interval decomposition; no dropping squarefree conditions or arbitrary projected error. The powers of N arise from dualizing all cores FIRST, not taking individual |M_i| estimates. 
+Sum O(L) levels, all d with 1<=d<=2C0 using harmonic sum O(L), and O(L) dyadic C bands. Sum actual conductors by triangle, with the same original dual signs. Thus for any actual conductor set Fset subset of (N^.7,N],
+ BOX sum_i |S_(i,Fset)| << (N/phi(N)) L^5 sum_(f in Fset, f|N) phi(f).
+No approximation, no averaging N, no new selected weight regularity. If Fset contains all high conductors, RHS can be O(N L^5 N/phi(N)), which is not o(T_N); this removes polynomial deficit but does not prove high-spectrum closure.
+
+## 3. Strict power range and a stronger uniform divisor-tail cutoff
+For f<=N^(1-delta0), fixed delta0>0, sum_(f|N,f<=F)phi(f)<=F tau(N)=N^(1-delta0+o(1)); hence high projection through that F is o(T_N). Low 1<f<=N^.7 is already paid by R146 with fixed margin (or use R146 for smaller F). This gives entire specified original direct nonprincipal projection through N^(1-delta0), any fixed delta0>0, not only previous exponent 31/40.
+NEW stronger near-full cutoff: let K0=exp(10(log L)^2), eventually N/K0>N^.7. Put k=N/f, so phi(f)<=f=N/k. For s=1/log L (eventually s<1/4), Rankin yields
+ sum_(k|N,k>=K0) 1/k <= K0^-s prod_(p|N)(1-p^(-1+s))^-1.
+Elementary uniform estimate for product: for p<=L², p^s<=e², log factors <=constant times p^(-1+s) for sufficiently large N (p>=2,s<=1/4). By prime Mertens sum_(p<=L²)1/p=log log(L²)+O(1), contribution to log product O(log log L). For p>L², at most O(L) distinct factors of N, each p^(-1+s)<=e²/L², total O(1/L). Thus product <=(log L)^O(1), uniformly N, and K0^-s=L^-10. Therefore
+ sum_(f|N, f<=N/K0) phi(f) << N L^-10 (log L)^O(1).
+The high estimate normalized by T_N costs O(L^6/t * L^-10 (log L)^O(1))=o(1). Combine R146 low range (and R126 original principal payment if considering total). Consequently
+ BOX original direct unselected nonprincipal projection with 1<f<= N exp(-10(log log N)^2) is o(T_N).
+Residual conductors f|N satisfy 1<=N/f<exp(10(log log N)^2), i.e. near-full actual conductors (including f=N when present). No claim number of such chars small, no claim any individual large conductor paid. Exact endpoint may be assigned to paid side. The constant 10 is a convenient explicit choice absorbing L^5 consumer; no optimized cutoff claimed. This is a strict improvement over any fixed power cutoff, with original arithmetic labels preserved.
+
+## 4. Core obstacle and stop
+The remaining actual high f can have aggregate phi(f) comparable to N, so mere character orthogonality and pointwise GRH on P_w gives no o(T_N). Need true signed coupling of the prime Fourier multipliers with the interval/core vectors (or a sharper consumer). STOP increasing F by ordinary conductor counting or treating arbitrary original selected w_N,chi_N as interval masks. This argument uses exactly R89 unselected intervals and the two-prime coprime mask, not original selected ABS,V^-,T4^sep or full regression energy. No original positivity, arbitrary strong error rates, or Goldbach solution. Prior R146 exclusion of ultra-close exceptional branch remains conditional on external theorem admission. 
+Cross-domain: segment-tree interval cover (range-query data structure) and block operator duality, akin to Rademacher–Menshov dyadic decomposition (Tao Fourier notes HTML https://terrytao.wordpress.com/2020/05/14/247b-notes-4-almost-everywhere-convergence-of-fourier-series/comment-page-1/). The estimates above are directly proved, no new maximal theorem imported. Executed 8256 exact integer interval-cover checks for intervals inside 0..127, at most two maximal blocks per level; 4800 exact coprime inclusion-exclusion checks; 476 finite residue injectivity checks (prime/composite f); all passed. These are elementary diagnostics, not actual analytic/prime distribution or external proof certification. No PDF analyzed, own Lean acceptance, independent full inherited audit, peer review, effective threshold or full proof.
+NEW_CORE_DUAL_INTERVAL_PARSEVAL=1; NEW_DIRECT_UNSELECTED_NONPRINCIPAL_NEAR_FULL_CUTOFF=1 (external GRH and inherited spectrum); NEW_HIGH_CONDUCTOR_RESIDUAL_NEAR_FULL=1; NEW_ORIGINAL_ABS_PAID=0; NEW_FULL_SIGNED_CORRELATION=0. Strong Goldbach NOT_PROVED.
