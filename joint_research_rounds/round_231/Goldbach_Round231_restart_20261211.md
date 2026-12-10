@@ -1,0 +1,9 @@
+# R231 — centered resonance discrepancy and paid long-factor smooth component
+Parent R230 1afb28d332b9bc6cb8f5a8c91692cc76ea5f74ae. Original unconditional strong Goldbach every even N>=4 unchanged. NOT_PROVED.
+- [231.1 spectrum](spectral_round231_1.md): sufficient actual signed near-resonance cumulative discrepancy o(X^-1) for zero-mean smooth output kernel, both coefficient and derivative; no actual discrepancy bound, not a new paid arithmetic sector.
+- [231.2 Ratios](ratios_round231_2.md): actual smooth baseline of B(l) paid in R228 Gram row norm at x²/(M log^A N), on 2M<=x^(1/2-sigma), using R221 BV and endpoint grid. Remaining centered signed kernel and larger M boxes open. No arbitrary square expansion commutation.
+- [231.3 conductor](conductor_round231_3.md): actual HTML Theorem 1.6 direct fixed-h favorable bound cost 259/240 at upper corner, >1 even before joint costs. No original restart.
+- [231.4 P5/P7](p5p7_round231_4.md), [231.5 quaternion](quaternion_round231_5.md): new short-interval uniformity abstract checked; no original fixed-N true positive supply.
+R37 original gate JSON read at parent, unchanged, .3-.5 FROZEN_NO_ADMITTED_RESTART. Original SOURCE/Q/P4, physical/selected ABS,V^-,T4^sep, complementary high projection, effective threshold and finite-range bridge remain open.
+Actual Python execution: 400 exact rational signed-measure integration-by-parts checks, 84 exact box centering identities, 34 nonempty row reconstruction checks, two rational conductor exponents; all passed. No Lean, no complete independent historical audit or novelty check, earlier finite test claims not re-executed. Actual web searches and HTML Theorem 1.6 read, no PDF analyzed or new conjectural theorem admitted. 
+R232 entry: actual signed discrepancy or F4, centered true B1 off-diagonal or direct S and larger M boxes; stop auxiliary criterion proliferation absent actual signed cancellation. Original R37 gates unchanged. Strong Goldbach NOT_PROVED.
