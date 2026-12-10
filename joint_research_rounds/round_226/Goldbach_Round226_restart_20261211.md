@@ -1,0 +1,9 @@
+# R226 — four-distinct reduction and divisor-gap zero sector
+Parent R225 d942cafa757086112876c4c126e6d2954935b8c5. Original unconditional strong Goldbach for each even N>=4 unchanged. NOT_PROVED.
+- [226.1 spectrum](spectral_round226_1.md): actual dense M4<=2|F4|+126E with E<<X^-1/4 logs, hence equivalent to actual four-distinct signed aggregate o(1). No bound on F4; CRT denominator H^4 too long for complete-period orthogonality.
+- [226.2 Ratios](ratios_round226_2.md): exact pointwise zero residual on separated-factor squarefree n=s b with 1<s<=U=V and P^-(b)>max(U,V,sqrt Q); no density or complementary signed bound.
+- [226.3 conductor](conductor_round226_3.md): exact common small residue coverage diagnostic, full rectangle only; no actual gate payment.
+- [226.4 P5/P7](p5p7_round226_4.md) and [226.5 quaternion](quaternion_round226_5.md): dependent random choice requires actual density; no new source or edge supply.
+R37 original gate JSON read, unmodified. .3-.5 FROZEN_NO_ADMITTED_RESTART. Original SOURCE/Q/P4, physical and selected ABS, V^-,T4^sep, complementary high projection, effective threshold and finite range bridge remain open.
+Actual local Python execution: 900 exact Gaussian integer partition identities, 3379 divisor-gap identities (3322 nonempty large part), 769 full residual cases, all passed; exact rational exponent -1/8 check. No Lean or independent historical analytic certification, no exhaustive novelty check across previous rounds. Current web abstracts/publisher excerpts read; no PDF analyzed, no new external parity theorem admitted. 
+R227 entry: F4 actual signed four-prime short-interval correlation; genuine fixed-N mu(z) correlation on residual complementary to gap-zero class or unrestricted R222 residual; avoid further diagonal/unsigned refinements as proxy. Original R37 restart conditions unchanged. Strong Goldbach NOT_PROVED.
