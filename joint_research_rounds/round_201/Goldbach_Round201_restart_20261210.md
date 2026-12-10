@@ -10,9 +10,9 @@ Cross-domain candidate: the new reflected-square/class-lattice construction in A
 ## .2 Ratios — exact reduction to prime-complement Möbius progression and new forcing scale
 Read R148.2 exact actual support: C_i=A_i r_i q_i is squarefree, (C_i,N)=1; A_i has only primes <=y; b is y-rough and explicitly coprime to r_i q_i, so gcd(C_i,b)=1. Put p=N-C_i b. On the actual prime support p prime, Lambda(p)=log p and
 mu(N-p)=mu(C_i b)=mu(C_i)mu(b).
-Hence the original source identity is EXACT:
+Thus the exact identity is
 mu(b) log p = mu(C_i) mu(N-p) Lambda(p).
-Thus each actual label is a reflected Möbius-prime-complement sum on the squarefree progression p≡N (mod C_i), with its original interval, y-rough complement and label weights. Prime powers are not in P_i; replacing the prime indicator by Lambda requires a separate negligible prime-power removal, as in the cited preprint's §9.2, not silently identified.
+For the original tilted source, multiply both sides by the retained f_delta(b); for the simplified H0 source, use the displayed identity without that factor. All original intervals, y-roughness and label weights remain in place. Thus each source is a reflected Möbius-prime-complement sum on the squarefree progression p≡N (mod C_i), not the unrestricted k=1 sum. Prime powers are not in P_i; replacing the prime indicator by Lambda requires a separate negligible prime-power removal, as in the cited preprint's §9.2, not silently identified.
 New preprint Wren Aquila, “Möbius and Liouville on prime complements in arithmetic progressions” (10 Dec 2026), Theorem A, gives for squarefree k<=N^theta coprime N and small residue q_k<=L^C:
 sum_{k in D} max_y |sum_{p<=y, k|N-p, p=a_k(q_k)} f(N-p) log p|
 <= N L^(-c) sum_{k in D} epsilon_k/phi([k,q_k]) + N L^-A,
