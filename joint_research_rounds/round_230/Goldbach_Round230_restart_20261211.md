@@ -1,0 +1,9 @@
+# R230 — large common divisor payment and full-window excess criterion diagnostic
+Parent R229 6389586d599ca4a998d841ebd28f97d89b698d3b. Original unconditional strong Goldbach each even N>=4 unchanged, NOT_PROVED.
+- [230.1 spectrum](spectral_round230_1.md): exact artificial envelope-compatible prime-row model hard fourth norm o(1), full R229 sliding-window normalized energy not o(1). Not an arithmetic counterexample; no new actual signed sector paid. Prioritize original F4 or target-localized majorant.
+- [230.2 Ratios](ratios_round230_2.md): actual large-common-gcd off-diagonal sector O_eps(x²/M N^(-eta+eps)); remaining genuine signed small-gcd correlation unproved.
+- [230.3 conductor](conductor_round230_3.md): exact order sqrt(c) normalized full Fourier completion l1 norm on unit subcase; no original gate payment.
+- [230.4 P5/P7](p5p7_round230_4.md) and [230.5 quaternion](quaternion_round230_5.md): audit Bienvenu polylog-coefficient linear pattern extension; no fixed-N positive supply or true edge mass.
+R37 gate JSON read at parent, unmodified; .3-.5 FROZEN_NO_ADMITTED_RESTART. Original SOURCE/Q/P4, physical/selected ABS,V^-,T4^sep, complementary high projection, effective threshold and finite verification bridge remain open. No new external conjectural theorem admitted.
+Actual Python execution this turn: 302 artificial spectral profile cases, 1516 reflected gcd pair identities (14 nontrivial), 5546 fixed-row gcd counting bounds, all assertions passed. Actual current web searches/abstracts and Bienvenu publisher HTML read; no PDF analyzed. No Lean, exhaustive novelty audit or independent full historical analytic certification. Historical test claims not re-executed this turn. 
+R231 entry: real signed four-distinct original interval correlation or compact majorant with no free leakage; genuine signed small-gcd reflected off-diagonal or direct original S, not more gcd counts. .3-.5 reopen only original gates. Strong Goldbach NOT_PROVED.
