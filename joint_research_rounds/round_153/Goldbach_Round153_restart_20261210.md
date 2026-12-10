@@ -1,0 +1,14 @@
+# Round 153 — determinant fibers and exact physical sign conjugation
+Date 2026-12-10. Parent 363f57f3e246d2a614ec504c716d363cd052c062. NOT_PROVED. All original goals/masks/rates/gates unchanged.
+## 153.1 Spectrum
+For reduced centers with a=gu,a'=gv,g=gcd(a,a'), determinant Delta requires g|Delta. Solutions jv-j'u=Delta/g differ by (u,v)t, so at most g pairs in 0<=j<a,0<=j'<a'. For coprime a,a' at most one, given j=Delta*(a')^-1 mod a. Actual masks only reduce counts. This is elementary geometry, potentially overlapping older work, not signed cancellation or a paid fourth norm. Pascadi arXiv:2611.34917 and DOI 10.1007/s00039-026-00746-0 searched; no matching theorem. STOP determinant counting alone without actual weighted inverse-residue cancellation.
+## 153.2 Ratios
+For R148 actual simplified unselected columns H_i, m=C_i b in (0,N), C_i=A_i r_i q_i. Let B_i(m)=|H_i(m)|, s(m)=(-1)^Omega(m), t_i=(-1)^Omega(C_i). Since b squarefree on nonzero support, H_i(m)=s(m)t_i B_i(m) exactly even on the enlarged support where m can have squares. Thus H=D_s B D_t with unitary diagonal signs. In particular physical singular values identical to nonnegative incidence B; H*H=D_t B*B D_t. Overlapping columns have identical complete small parts A_i, so t_i=t_j. For actual prime vector P, full ABS equals sum_i w_i |sum_m B_i(m)s(m) conjugate(P(m))|, not an arbitrary independent-sign model. High projector conjugates to D_s Pi_high D_s, so no positivity assertion after projection. The sign decomposition identifies precise parity-weighted prime direction; removing signs would lose target. Under R148 inherited complementary low payments the full simplified ABS and high simplified ABS differ by o(T_N); GRH dependency explicit. No unconditional transfer to original tilted masks or selected ABS. Literature Lichtman/Teravainen arXiv:2009.08969 and Tao/Teravainen arXiv:1809.02518 searched; averaged shift results cannot be applied to fixed N without actual uniform transfer. STOP generic SVD improvement based on sign pattern alone.
+## 153.3 Conductor
+R37 gate E_F<=x^(2-Gamma-2omega-eta) or actual strict o(x) consumer with all costs. No matched four-distinct estimate or recombination. FROZEN_NO_ADMITTED_RESTART.
+## 153.4 P5/P7
+R37 original actual weighted return lower bound or source lower plus singleton upper with original losses or fixed-N prime supply with full masks. No such bound. FROZEN_NO_ADMITTED_RESTART.
+## 153.5 Quaternion
+R37 original quantitative actual prime-edge mass lower bound or sufficient core plus true degrees/common neighbors. No such input. FROZEN_NO_ADMITTED_RESTART.
+## R154
+Actual weighted inverse residues and fixed-N parity prime direction. No newly paid original obligations, no numerical tests, Lean acceptance, independent inherited audit, effective threshold or full proof. Literature search performed, no external theorem admitted.
