@@ -1,0 +1,10 @@
+# R229 — actual sliding-window criterion and paid Mobius-to-Liouville conversion
+Parent R228 9e14d766c72375827ece4b44ffe8ea5e762d1cee. Original strong Goldbach each even N>=4 unchanged. NOT_PROVED.
+- [229.1 spectrum](spectral_round229_1.md): actual modulated circular sliding-window sufficient criterion for original hard-interval distinct-modulus square; diagonal O(X^-9/10 logs), signed local interference unproved.
+- [229.2 Ratios](ratios_round229_2.md): paid squarefree truncation of original z in actual opened-square consumer, error <=x²/M N^(-eta+eps); exact Liouville CRT forms with growing coefficients. No actual signed off-diagonal estimate.
+- [229.3 conductor](conductor_round229_3.md): fixed-N gate prevents free transfer of output mean square.
+- [229.4 P5/P7](p5p7_round229_4.md): recent bounded-gap almost-all supply not original weighted paired return.
+- [229.5 quaternion](quaternion_round229_5.md): mixed-polynomial prime representation not original actual edge supply.
+R37 original gate JSON and reports read, unchanged; .3-.5 FROZEN_NO_ADMITTED_RESTART. Original SOURCE/Q/P4, physical and selected ABS,V^-,T4^sep, complementary high projection, effective threshold and finite range bridge remain open.
+Actual Python execution this turn: 180 circular window overlap identities (signed integer arrays, Fraction, including wraparound; unmodulated test), 8000 square cutoff cases (570 differences all supported on square divisor > cutoff), 8517 affine pair assertions, 10 nontrivial common-square checks. All passed. No historical test counts re-executed, no Lean or independent full historical analytic/novelty audit. Actual web abstracts/landing pages read, no PDF analyzed, no external preprint theorem admitted.
+R230 entry: original actual signed local pair-sum window interference or direct F4; original weighted growing-affine Liouville correlations with full square and label costs or direct bilinear S. No more diagonal or cutoff optimization as substitute for real signed cancellation. Original R37 gates unchanged. Strong Goldbach NOT_PROVED.
