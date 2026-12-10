@@ -1,0 +1,10 @@
+# R224 — actual two restricted sector payments and recovered conductor theorem audit
+Base R223 3f557939b49056284883987828264e2ccd008b0d. NOT_PROVED. Original unconditional strong Goldbach for every even N>=4 unchanged. Individual files:
+- [224.1 Spectrum](spectral_round224_1.md): actual narrow first b/short determinant sector fourth budget X^(-4(delta-gamma)) logs, gamma<delta.
+- [224.2 Ratios](ratios_round224_2.md): actual near-symmetric d,c>V subset o(T_N) with polynomial saving.
+- [224.3 Conductor](conductor_round224_3.md): retrieved actual Pascadi Theorem 3.10 full RHS; direct common multiplier term has exponent zero, normalized price x^(b+Gamma), fails strict o(x) via this upper-bound formula. Pending formula retrieval resolved, no restart.
+- [224.4 P5/P7](p5p7_round224_4.md): no actual fixed-N weighted return supply.
+- [224.5 Quaternion](quaternion_round224_5.md): no actual prime-edge lower bound or degree/common-neighbor input.
+Original R37 JSON and reports unchanged. .3-.5 FROZEN_NO_ADMITTED_RESTART. No new external conjectural theorem used. Original SOURCE/Q/P4, selected ABS/V^-/T4^sep, full signed correlations, effective threshold and finite verification bridge remain open. No independent full historical audit, Lean, or novelty check across all earlier rounds. 
+Verification correction: R223's recorded finite test counts (26452,3784,748) were not supported by an actual execution receipt in that turn; withdraw those execution claims and do not inherit them as evidence. R224 actually executed local Python checks: 2780 spectral pair cases, 60 near-diagonal parameter combinations counting 108118 triples, all assertions passed. These check local integer identities/bounds only. Read actual HTML of Pascadi theorem and search abstracts, no PDF analyzed. 
+R225 entry: actual signed dense spectral residual outside paid subsets, actual reflected signed residual outside paid near-diagonal/Type-I subsets. No further positive sector optimization as substitute for dense signed estimates. Conductor: joint multiplier decomposition with full mask costs or unchanged gate; other two gates unchanged. Strong Goldbach NOT_PROVED.
