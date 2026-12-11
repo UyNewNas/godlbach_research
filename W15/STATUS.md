@@ -19,3 +19,10 @@ References for technique comparison: https://www.sciencedirect.com/science/artic
 
 ## Archive convention
 Use W15/STATUS.md as latest entry point. Store verified round reports separately under W15/rounds/ with original IDs; update STATUS.md only after corresponding report is committed. Keep full-Goldbach routes separate. This first checkpoint is intentionally partial; missing full round sources must be recovered, not reconstructed as if original.
+
+## Latest continuation: positive-kernel obstruction (2026-12-12 China time)
+Report: [positive-kernel-obstruction.md](rounds/positive-kernel-obstruction.md), commit 218aa75cd0165a240530fb380b6a009ccbdb1bca.
+- PROVED (analytic budget only): U(u,v)=1/[uv(theta-u-v)] is positive semidefinite on [beta,h], h<theta/2. For every separable w in [0,1], the inherited first/pair-moment Bonferroni objective is globally maximized by w=1_[beta,theta/3], yielding ~2.241106479. Do not repeat separable parameter scans under unchanged envelopes.
+- COMPUTED (floating point): 18 nonseparable finite LP instances also failed to exceed the seed; this does not establish a global nonseparable impossibility theorem.
+- NEW RESTART: for cross overlap between [beta,t] and (t,.2], a uniform improvement >12.25% is needed for any positive additional budget; 37.37% for positive full-weight increment. Even complete elimination of that cross overlap gives at most ~.887887 H_N in this restricted family. Next seek genuinely improved arithmetic inputs, e.g. conditional two-divisor dispersion or joint switching, not another weight scan. R09 requires ~3.62 H_N beyond the classical seed; do not count local model gains as actual arithmetic mass.
+- Remaining: audit inherited distribution providers, prove actual uniform overlap/first-moment gains or higher-order estimates, close R09/R12. No Lean acceptance. Overall DESIGN_INCOMPLETE. Historical numbering remains unresolved.
