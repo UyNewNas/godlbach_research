@@ -1,0 +1,21 @@
+# W15 — (1+1.5) research checkpoint
+
+Status: DESIGN_INCOMPLETE. This is a recovery/index checkpoint, not a full historical archive or proof. Created on 2026-12-12 (China time). The W15 branch is separate from the complete Goldbach five-route research branches.
+
+## Locked arithmetic target
+For every sufficiently large even N, N=p+rq with p,q prime, r=1 or prime, r^2<=q. Do not substitute an almost-all or averaged result. No unproved input may be counted as unconditional closure.
+
+## Recovered historical checkpoints
+- W15.019 (full text recovered from conversation library): R07 C_BB-C_UU >= -0.002 H_N; R08 B_2<=1.95 H_N; R09 C_bad>=5.86 H_N for beta=0.1. Conditional budget 1.9728-7.798+5.86=0.0348. Analytic providers of the inherited numerical bounds still require audit.
+- W15.025 (partial conversation recovery): safe classical seed J0=2.24; required additional G>=3.62 H_N. W15-D125 rules out the indicated fixed-a,p,r sieve window; D126/127 seed and overlap identities reported proved; D129 two-variable switching candidate only. W1/W2 and R12 open.
+- W15.026 (partial conversation recovery, not full text): T_I>=M_I^2/(M_I+2M_II); pointwise 1_{x>0} >= (2jx-x(x-1))/(j(j+1)), j>=1; T_new/H_N>=max_j [2j(L-V+delta)-2U]/[j(j+1)]; b_j=2/(j+1). D130-D134 reported proved. Latest recoverable numbered checkpoint in this specific December thread, not a claim that no later rounds exist. Historical numbering collisions possible; restore original reports before assigning a new number.
+- Independent current-chat audit: for fixed total sieve level theta and fixed real source, U(u)=K F(theta/u)/u, K=2 exp(-gamma) log 2. Standard differential equation (sF(s))'=f(s-1) gives U(u)-U(v)=K integral_u^v f((theta-w)/w)/w^2 dw. Buchstab identity gives E(v)=E(u)+Delta(u,v), where E=U-S/H_N, Delta=C(u,v)/H_N-(U(u)-U(v)). This is a budget identity, not an analytic saving.
+
+## New unnumbered checkpoint: local incidence-moment bound
+Let X be the actual finite candidate family with nonnegative weights w, E_i the real mark events, k(x)=sum_i 1_Ei(x), T=sum_{k>0} w. Put m_i=sum_{E_i} w, d_i=sum_{E_i} w k. Then exactly T=sum_i sum_{E_i} w/k. Cauchy-Schwarz gives T>=sum_{i:d_i>0} m_i^2/d_i. Grouping indices into bins B yields T>=sum_B M_B^2/D_B, where M_B=sum_{i in B}m_i and D_B=sum_{i in B}d_i (zero bins omitted). This dominates the globally pooled M^2/D by Cauchy-Schwarz. The exact gain is sum_B D_B (M_B/D_B-M/D)^2. The improvement requires genuine nonuniformity in the real incidence ratios, not merely a heuristic model. d_i includes all other marks, even outside its bin; omitting cross-bin overlap is invalid.
+For integer k, the inherited two-moment certificate has optimum j=max(1,ceil(2M_II/M_I)) when M_I>0 (ties at integral 2M_II/M_I); adjacent bound difference 2(2M_II-j M_I)/(j(j+1)(j+2)). Thus more parameter scans alone cannot improve the same two-moment certificate.
+Analytic next gate: lower bounds on actual binwise first moments and upper bounds on actual full overlap denominators, uniform in each even N; prove enough aggregate gain to meet the inherited R09 or R12 budget. Do not use model moments as actual estimates. No new analytic theorem established, no Lean acceptance, no proof of the target.
+References for technique comparison: https://www.sciencedirect.com/science/article/pii/S0012365X99002460 (union bounds); https://arxiv.org/abs/2405.19063 (weighted sieves with switching, does not establish the needed W15 estimate).
+
+## Archive convention
+Use W15/STATUS.md as latest entry point. Store verified round reports separately under W15/rounds/ with original IDs; update STATUS.md only after corresponding report is committed. Keep full-Goldbach routes separate. This first checkpoint is intentionally partial; missing full round sources must be recovered, not reconstructed as if original.
