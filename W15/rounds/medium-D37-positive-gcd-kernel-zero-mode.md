@@ -74,3 +74,9 @@ The next target is now exclusively the balanced long nonzero frequency sum (6), 
 
 ## 8. Exact checks / limits
 Python Fraction/SymPy verified (1) for all 40,000 pairs 1<=a,b<=200 and verified the expansion identity for T_{l,h} coefficient-by-coefficient for 36 tuples (X,U,V,h). These validate algebra only. The analytic Mertens lemma is proved from the classical PNT zero-free-region estimate; the weighted BV extension requires the stated uniform smooth-partition norms. No Lean, no actual prime-correlation numerical experiment, no proof of nonzero modes or final positivity. DESIGN_INCOMPLETE.
+
+
+## 9. Audit correction: domain of reciprocity formula (6)
+Formula (6) requires not only (a,b)=1 but also (rs,ab)=1. The original CRT only guarantees (r,a)=(s,b)=1. Cross-divisibility r|b or s|a is possible in C(J,J), because p_s or p_r is no longer required to be prime after Vaughan centering. These terms must be removed separately before applying (6).
+If r|b then r|p_s=X-sq, hence q is in one residue class modulo r (since r!=s and r∤X). For each pair r,s there are O(M/R+1) q in J. The number of r,s pairs is O(R²), and all divisor/Vaughan/Selberg coefficient sums at fixed p_r,p_s are X^o(1). Thus the total cross-divisibility contribution is O((RM+R²)X^o(1))=o(R² M L^-A) for any fixed A after retaining the power saving; similarly s|a. Hence (6) is valid on the remaining coprime core.
+For (a,b)>1, after the D36 tail g>L^D is removed, g is polylogarithmic. The shared prime-power conductor must be split locally before applying reciprocity to coprime quotient moduli. This finite-conductor completion is not yet written out; do not claim (6) for all small-gcd terms until that local phase calculation is supplied.
