@@ -1,0 +1,56 @@
+# W15 — polynomial-scale prime-mark Gram calibration and residual lattice
+2026-12-13. Parent STATUS blob ff99c58f8b4ee5ec78d11e8d29d1600bfb225c77, commit d13ea6ef1cdf1087595fdc776234a37b09a7cd71. DESIGN_INCOMPLETE. Keep user's primary V_X four/five-prime criterion and every sufficiently large even X=p+rq, p,q prime, r=1 or prime, r²<=q. Read actual STATUS and vx-gram-singular-series-mixed-kernel-calibration.md. This round extends that round's calibration to polynomial-size individual prime marks, on short-variable dyads N<=X^.16 only. It proves local comparison and a factor-level residual identity, NOT a bound for the double-true covariance. Original bridge root/tail inputs still require independent review. No new actual positive count.
+
+## 1. Actual mass-matched marked proxy
+Use actual B (bad squarefree semiprime with a<b<a² and all ordered distinct-prime triples, factors >=X^.17, central I=[X/4,3X/4]). Write B^circ for restriction gcd(m,X)=1; as previously, removal in original signed sum costs o(H), since any common prime >=X^.17 divides X. H=S(X)|I|/log²X. In actual Gram block Q~M,s,t~N, MN~X, Q>X^.497 and s,t>T=floor(X^.001), keep all fixed endpoint restrictions, (st,X)=1, (Q,st)=1, Qs,Qt in I. Let J(s,t) be intersection of Q intervals, ell its length. This restriction to (st,X)=1 is justified for the double true B^circ, and we impose it on proxies as well.
+
+Take P=prod_{p<=loglog X}p, v(P)=phi(P)/P, D_P(m)=1_(m,P)=1/v(P) meaning D_P(m)=1_{gcd(m,P)=1}/v(P) (only used on I). P and 1/v(P) are polylogarithmic. Mark set L_X={primes p: X^.17<=p<=X^.337, p not dividing X}. For p in L_X define actual B_p(m)=B^circ(m)1_{P^-(m)=p}. Set omega_p=p|B_p|/|I|, 0<=omega_p<=2 for large X by integer multiple count. Let
+ C(m)=D_P(m) sum_{p in L_X} omega_p 1_{p|m},
+ eta0=sum_p omega_p/p, eta2=sum_p omega_p²/p², eta_plus=sum_p omega_p/(p-1).
+Then eta0=|union B_p|/|I| exactly. Each labelled channel matches its OWN ordinary mass, up to O(P/v(P)) lattice error per mark; total sum_I C=|union B_p|+O(X^.337 log^C X). This is not a claim C's p-divisibility marginal equals |B_p|, as different labelled channels can overlap. All actual T_{3,.17} in B^circ have smallest prime <=X^(1/3)<X^.337. Also a portion of B2 included; B2 above mark upper remains unchanged. C(m)<<1/v(P) because m<X has at most five distinct primes >=X^.17 and weights<=2. Coefficients fixed for X before s,t,Q sums, may use actual |B_p|, no unproved independence. In fact the estimates below apply to any fixed |omega_p|<=2.
+
+For N<=X^.16 and s,t~N, all marks p>2N for large X. Thus p coprime to s,t,st,P and X; if s!=t, p does not divide s-t.
+
+## 2. Double-mark kernel: CRT yields exact offdiagonal main with power-small aggregate error
+For s!=t, and chosen p1,p2 in L_X, p1|X-Qs,p2|X-Qt. If p1=p2 there is NO solution: p1 divides Q(s-t) and Qs=X mod p1 makes Q a unit. If distinct, they force independent residues Q=X inv(s) mod p1, Q=X inv(t) mod p2. Meanwhile the density for (Q,st)=1 and both m1,m2 coprime P is, after division by v(P)^2,
+ L_pp(s,t;P)=prod_{p|P} [p(p-nu_p)/(p-1)^2] * prod_{p|st,p not dividing P}(1-1/p),
+ nu_p=1 if p|X(s-t), else 2 (proved previous round). Use exact gcd inclusion-exclusion sum_{g|st,g|Q}mu(g), and enumerate k mod P with both forms nonzero on each prime of P. For each compatible g,k,p1,p2 count Q in one CRT progression mod lcm(g,P)*p1*p2. Count=ell/[lcm(g,P)p1p2]+O(1), independently of modulus size; all g|st allowed, no truncation necessary for this integer lattice count. Multiplying by omega_p1 omega_p2 and 1/v(P)^2 gives for offdiagonal
+ K_CC(s,t)=ell(s,t) L_pp(s,t;P) (eta0²-eta2)
+             +O(tau(st) X^.674 log^C X).
+Number of mark pairs <=X^.674; P, v(P)^-1 polylog. Sum error with |gamma(s)gamma(t)|<=tau(s)tau(t) gives O(N² X^.674 log^C X), power-small relative to MN² since M>>X^.84. Similarly K_DD(s,t)=ell L_pp+O(tau(st)log^C X), by same CRT without marks. Hence offdiagonal K_CC=(eta0²-eta2)K_DD plus aggregate absolute error of arbitrary log precision. Diagonal for both costs O(MN log^C X) by bounded proxy and divisor-square moment, also power-small because N>>X^.001. Eta0²,eta2 bounded by fixed log powers (in fact eta2<<X^-.17).
+
+Inherit actual gamma auxiliary-coprimality SW from vx-type-ii-short-factor-uniformity-gram-degeneracy.md; gamma(s)=mu²(s)sum_{b|s,b>T}mu(b), derived by long b SW with auxiliary k and smooth-divisor convolution. Define T_F(Q)=sum_{s~N,Qs in I,(s,QX)=1} gamma(s) F(X-Qs). For fixed Q, D_P(X-Qs) is P-periodic and s range is one interval. Gamma SW with k=QX<=X², modulus P<=log^C X implies T_D(Q)<<_A N/log^A X uniformly. From CRT comparison and diagonal bound,
+ sum_Q |T_C(Q)|² <<_A MN²/log^A X
+for every fixed A. This is an aggregate estimate; do NOT claim T_C(Q) small for every Q. It treats polynomial-size p well beyond previous direct SW periodic moduli. By Cauchy and trivial sum_Q |T_Bcirc|²<<MN² log^C X,
+ sum_Q |T_Bcirc(Q)|² = sum_Q |T_{Bcirc-C}(Q)|² + O_A(MN²/log^A X).
+This is genuine harmless polynomial-mark centering in the actual gamma direction, not a cancellation estimate for the remaining centered energy. The equality does not remove the arithmetic mass of B_p from the target.
+
+## 3. One true B, one polynomial-mark proxy: entrywise aggregate calibration
+Stronger comparison of mixed kernel, offdiagonal, same N<=X^.16. Let A_B(J_m) be actual count of B^circ in interval J_m=X-sJ(s,t), and
+ L_mix(s,t;P)=prod_{p|P} p(p-nu_p)/(p-1)^2 *
+             prod_{p|t,p not dividing sP}(p-2)/(p-1).
+Then
+ K_BC(s,t)= (A_B(J_m)/s) * L_mix(s,t;P) * eta_plus + E(s,t),
+ sum_{s,t~N,s!=t,(st,X)=1} tau(s)tau(t)|E(s,t)| <<_A MN²/log^A X.
+
+Proof: expand gcd(Q,st) as before. Truncate g<=X^.0002. If discarded g>X^.0002 divides Q and st, factor into g1|s,g2|t, one >X^.0001. Count triples by N*sum_{h>X^.0001}^{O(min(M,N))}(M/h+1)(N/h+1), twice, yielding O(MN² X^-.0001+N(M+N)log X+N min(M,N)); divisor multiplicity and weights cost X^epsilon for arbitrarily small epsilon, so power-small. This is an ABSOLUTE error, not cancellation.
+
+For each mark p on proxy side, impose Q=X inv(t) mod p, Q=0 mod g, Q=k mod P where gcd(X-tk,P)=1, retain compatibility. CRT Q=r mod l=lcm(g,P)p, hence m1=X-sQ lies in a progression mod q=s*l. Since N<=X^.16, p<=X^.337, g<=X^.0002, q<=2 X^.4972 P<X^.499 for sufficiently large X. The p factor is primitive for m1: X-sr=X(1-s/t) mod p nonzero since p>2N,s!=t,p not dividing X. A prime dividing s cannot violate primitiveness because (s,X)=1. Other nonprimitive primes divide gP below X^.17, so actual B is zero. In reduced classes apply ordinary weighted maximal convolution BV on actual B, retaining actual interval mass. Reference actually searched: Liu–Park–Song, Theorem 3.2, https://link.springer.com/article/10.1007/s40993-017-0089-3 (restricted products of distinct primes; fixed power margin). As prior reports, handle order/angular boundaries by multiplicative boxes and divisor moments, endpoints via fine grid, not an assumption for arbitrary curved supports. For fixed t each q has divisor-bounded many (s,g,p), at most P choices k; omega_p<=2. Thus errors summed with tau(s) per t are O_A(X/log^A X), then sum tau(t)<<N log X, gives required XN~MN² scale. B^circ rather than B costs only power-small in this weighted max-BV transfer: for removed m divisible by any prime l|X, l>=X^.17, if (l,q)=1, reduced progressions have <=X/(lq)+1 counts; if l|q they contain none. Sum over polynomially bounded q<=X^.499 with divisor weights and the bounded number of such l, power-small. Coprime principal difference from A_B(J_m) is <=X^.83 tau(q); weighted reciprocal-totient sum polylog. All these errors handled per t before summation.
+
+Restore all g|st in PRINCIPAL ONLY; phi(q)^-1<<log^C X/(s g p), sum_p omega_p/p<<log X, tail sum_{g|st,g>X^.0002}1/g<=X^-.0002 tau(st). Thus absolute power-small weighted tail. For fixed mark p, the new CRT factor in the principal compared to previous unmarked mixed formula is EXACTLY 1/(p-1), since p does not divide s,g,P, X(s-t). Summing weights gives eta_plus. Local factors at p|P and p|t outside sP remain those of previous mixed proof. This proves the new comparison; no BV beyond half or two-true-B distribution asserted. Although cross term small in the actual gamma direction already by Cauchy from section 2, this stronger entrywise comparison validates the polynomial-mark model on the actual arithmetic pair. Diagonal can be handled separately at O(MN log^C X).
+
+## 4. Factor-level centered residual and a quantitative switching obstruction
+Define for p in mark set A_p(k)=B_p(pk), retaining actual least prime condition and actual source rank. Since p coprime P, D_P(pk)=D_P(k). Exact:
+ B^circ(m)-C(m) = B_unmarked(m)+sum_{p in L_X,p|m}[A_p(m/p)-omega_p D_P(m/p)].
+On triple channels A_p(k) means k=b c with p<b<c true primes, central pk; on bad semiprime channel k is a prime >p with k<p². No replacement of remaining true factors by generic rough counts.
+
+For two distinct marked p1,p2 offdiagonal rows s,t, CRT yields Q=Q0+p1p2 h, where Q0 is determined by the two inverse residues. Then k1=(X-sQ)/p1=A1-s p2 h, k2=(X-tQ)/p2=A2-t p1 h, A_i=(X-s_i Q0)/p_i integer. Exact determinant
+ t p1 k1 - s p2 k2 = X(t-s).
+The enclosing h interval has scale M/(p1p2), at least a constant times X^.166 under current maximum exponents; actual window intersection may shorten it or be empty, do not assert all h intervals have that length. Need estimate of centered true residual factors [A_p-omega_p D_P] jointly on these affine forms. One or both factors can be genuine two-prime products; the unmarked branch and dyads N>X^.16 remain unresolved.
+
+If attempting ordinary half-level BV after this switch while fixing p1 and varying s,p2, the k1 length is X/p1 and modulus s p2. Writing nu=log_X N, a_i=log_X p_i, a sufficient strict exponent condition is
+ 2nu+2a2+a1<1.
+Reverse orientation similarly 2nu+2a1+a2<1. In the balanced triple corner a1,a2 near 1/3 (with fixed nu>0) BOTH fail. This is a precise limitation of this one-side BV switch, not a universal obstruction to all bilinear/spectral estimates. Even where the inequalities hold, a true pair still needs more than marginal BV. Thus the next joint task is the affine determinant correlation with actual factor coefficients, not another unmarked local-density calculation. The new polynomial-mark calibration is partial: no reduction of unknown energy magnitude has been proved.
+
+## 5. Actual execution and boundaries
+Created /mnt/data/w15/gram_polynomial_mark_checks.py and actually ran it successfully. Exact Fraction checks: 1392 mixed CRT/local-factor comparisons, 1980 distinct-mark double CRT comparisons, 1392 same-mark exclusion checks, 7920 affine lattice identities, and 54 brute complete-period counts. All passed. Test program includes small integer analogues with p>max(s,t), p not dividing X/P, gcd(st,X)=1, s!=t; not an asymptotic numerical experiment. Literature actually searched Liu–Park–Song Theorem 3.2 (HTML), Friedlander–Iwaniec Asymptotic sieve for primes https://arxiv.org/abs/math/9811186 (additional bilinear axiom). Neither supplies the new double-true determinant covariance. Main V_X and alternative S_clean>=-.12H remain open; original bridge analytic audit not completed, no Lean, no sibling edits, no new unconditional positive count. DESIGN_INCOMPLETE.
