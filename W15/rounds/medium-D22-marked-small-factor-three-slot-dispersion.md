@@ -82,11 +82,37 @@ All four margins are strictly positive for every 0<sigma<=10^-10. The remaining 
 - QRS=N^nu0 and nu0<2/3-103sigma.
 This is an exact exponent-level H3 packing solution, not yet an exact labelled-atom packing proof. In particular, one must show that the actual Iwaniec/W1/W2 coefficient can be partitioned into these three slots with the marked r assigned to the R slot, including small-atom, repeated-factor and selector cases.
 
-## 5. How this restores the user's same-Q W1/W2 feedback
-Keep one common total level Q=N^nu0=N^(249/448-1/10000); all remaining buffers are chosen before N tends to infinity. For every marked state, use the same Q for parent and all Buchstab children. The residual parameter remains s=(nu0-t)/alpha in [2.0247,2.0535].
-The sibling's certified finite seed recurrence
-J -> 0.020249 + 0.13 J
-on permitted states 1<=s<=11/5, and its one-step Wu correction J0=1/250 on the distinct t=[31/200,4/25] block, are useful method templates. Their numerical gains are NOT transplanted into this new band. To reuse the finite seed here, first prove the marked-small-factor carrier above and recheck every full/selected square, physical cutoff and source boundary. The local exclusion of ell=r fixes the Euler factor but not the three-slot coefficient identity.
+## 5. One-Buchstab entry bridge into the sibling stable W1/W2 states
+A direct application of the sibling finite seed to the root is NOT allowed: its source-shape invariant is
+\[
+\mathfrak a_{\rm src}=\frac{1-t}{\nu_0-t}\ge2,
+\]
+whereas on this finite-rank/positive-sieve window it is strictly below 2. Exact endpoint values are
+\[
+\frac{256648}{132245}=1.9407009\ldots
+\le \mathfrak a_{\rm src}(t)\le
+\frac{254800}{130397}=1.9540327\ldots<2.
+\]
+The source-shape condition \mathfrak a_src>=2 is part of the sibling feedback proof; do not silently import its seed at the root.
+
+There is, however, a possible one-child bridge. In the sibling notation a Buchstab child with relative prime exponent u changes
+\[
+\mathfrak a'_{\rm src}
+=1+\frac{\mathfrak a_{\rm src}-1}{1-u}.
+\]
+The first child support begins at u0=1/s0=50/227, where s0=227/50 is the certified seed cutoff. Since the displayed alpha_src interval is increasing in t, exact rational arithmetic gives
+\[
+\mathfrak a'_{\rm src}\ge
+1+\frac{256648/132245-1}{1-50/227}
+=\frac{51646846}{23407365}
+=2.2064357\ldots>2.
+\]
+Thus every child in the retained first-prime window enters the sibling's stable source-shape domain, even though the root does not. Its Buchstab argument v lies in [s-1,11/5], and s-1>1.0247, so the child also remains in the finite seed's argument interval [1,11/5].
+
+The sibling proof's physical-cutoff calculation can then be reused at the child level: for v in [s-1,11/5], its new prime exponent is L/(v+1), while the seed comparison cutoff exponent is Lv/( (11/5)(v+1) ), which is no larger. Hence the child comparison cutoff is below the newly selected prime. This is the precise reason to attempt a one-child bridge rather than applying the seed directly to the small marked root.
+
+The root still needs a new entry calculation. On the part where the relevant Buchstab argument lies in [1,2], use the exact identity omega(w)=1/w, not the sibling's omega(w)<=3/5 bound (which is only invoked for w>=2). Integrate this root entry kernel with the child seed contribution, preserve the same total Q=N^nu0, and certify that the resulting root defect remains positive. That mixed-kernel calculation has NOT yet been done. The sibling recurrence J -> 0.020249+0.13J and its numerical gains are not transplanted until this entry inequality and the marked coefficient carrier are proved.
+
 The intended feedback remains the user's exact paired mechanism: same true marked family and same Q=N^nu0; a child lower bound reduces its parent upper, and a child upper raises its parent lower. No cross-level gain is added.
 
 ## 6. Exact remaining gates and stop signals
@@ -94,7 +120,8 @@ A. Complete H1 from formula (W): verify the added marked prime r preserves the e
 B. Prove the forced marked-tail H2 partition: split all labelled tail factors into three groups with |gamma_i|<=1; r must lie in the R slot, whose exponent capacity has exact reserve 1991/840000. The smooth divisor stays in Q with capacity >=30sigma. Prove small-atom and empty-slot cases, not just total exponent feasibility.
 C. H4/H5: verify moving frequency a=N, (m,2N)=1, selected-window conditions, and the exact source interval [N/4,N/2] after dyadic smoothing.
 D. H6/H7: bound endpoint, squareful, r|N, q=1, box-family and logarithmic-freezing errors after summing the r-labels and all W1/W2 states.
-E. Only after A–D, apply the source-independent dispersion theorem to obtain the actual signed AP discrepancy at level Q. Then re-run the same-Q Buchstab feedback and its finite rational certificate.
+E. Prove the one-child entry inequality: integrate the root Buchstab kernel on [1,2] using omega(w)=1/w, attach only child states with source shape >=2, and obtain a strictly positive root defect at the same Q. Do not import the sibling seed at the root.
+F. Only after A–E, apply the source-independent dispersion theorem to obtain the actual signed AP discrepancy at level Q. Then re-run the same-Q Buchstab feedback and its finite rational certificate.
 If A or B fails, do not claim the abstract dispersion theorem applies. If the only available estimate is the special small-u Theorem 1.2, do not use it at alpha=0.23. The BFI/Fiorilli fixed-residue theorem is not a substitute for uniform moving N with this coefficient family.
 
 ## 7. Reproducible exact arithmetic
