@@ -60,11 +60,11 @@ The signed component is not a zero-mean Liouville sum:
  lambda(q)=lambda(d)lambda(q/d), so it requires a coupled estimate for lambda(m) against primes N-rd m, with moving coefficient rd and moving intercept N. The signed model main term may be nonzero; it must be evaluated, not assumed to cancel.
 
 A precise missing input is a *uniform moving reflected-prime transfer* for
- E_N(J,D)=sum_(r in R) sum_(j<=J) (-1)^j
+ E_N(J,D)=sum_(r in R) sum_(j<=J)
    sum_(d squarefree, omega(d)=j, P^+(d)<=z_r, rd<=D)
      mu(d)lambda(d)
      sum_(m: rdm in I_r} Lambda_P(N-rd m)lambda(m),
-where Lambda_P(x)=log(x)1_{x prime}. Need compare E_N with an explicitly evaluated Cramer/presieved model main term, uniformly for every even N, and control omitted d>D/r terms with divisor-square means and exponential moments. A zero-main-term cancellation assertion is not justified. A successful proof needs the combined ordinary-minus-signed main to be strictly positive.
+where Lambda_P(x)=log(x)1_{x prime}. The coefficient mu(d)=(-1)^j is the Bonferroni sign; do not insert a second (-1)^j. Need compare E_N with an explicitly evaluated Cramer/presieved model main term, uniformly for every even N, and control omitted d>D/r terms with divisor-square means and exponential moments. A zero-main-term cancellation assertion is not justified. A successful proof needs the combined ordinary-minus-signed main to be strictly positive.
 
 ## 6. Transfer audit: relevant recent methods, no direct theorem import
 - Hughes, *Two-point Chowla and multiplicative functions at shifted primes*, arXiv:2612.15815 (2026-12-09), Theorem 3 and Corollary 10: for each fixed nonzero shift nu, prime sums of f(p+nu) are compared to a Cramer presieved model, and lambda(p+nu) has cancellation; rough shifted values split by Mobius sign. This is highly relevant methodology. It does NOT directly cover N-rq: the prime is N-rq, the multiplicative argument q has reflected slope, r grows like X^u, the modulus rd grows with X, and the desired estimate is uniform for every moving even N. The paper explicitly treats fixed nu; its Theorem 12 is an almost-all cofactor result, not a fixed-every-N theorem. Do not substitute it for E_N.
