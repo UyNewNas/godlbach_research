@@ -83,7 +83,7 @@ All four margins are strictly positive for every 0<sigma<=10^-10. The remaining 
 This is an exact exponent-level H3 packing solution, not yet an exact labelled-atom packing proof. In particular, one must show that the actual Iwaniec/W1/W2 coefficient can be partitioned into these three slots with the marked r assigned to the R slot, including small-atom, repeated-factor and selector cases.
 
 ## 5. How this restores the user's same-Q W1/W2 feedback
-Keep one common total level Q=N^nu0=N^(249/448-1/10000), with fixed small delta and all buffers chosen before N tends to infinity. For every marked state, use the same Q for parent and all Buchstab children. The residual parameter remains s=(nu0-t)/alpha in [2.0247,2.0535].
+Keep one common total level Q=N^nu0=N^(249/448-1/10000); all remaining buffers are chosen before N tends to infinity. For every marked state, use the same Q for parent and all Buchstab children. The residual parameter remains s=(nu0-t)/alpha in [2.0247,2.0535].
 The sibling's certified finite seed recurrence
 J -> 0.020249 + 0.13 J
 on permitted states 1<=s<=11/5, and its one-step Wu correction J0=1/250 on the distinct t=[31/200,4/25] block, are useful method templates. Their numerical gains are NOT transplanted into this new band. To reuse the finite seed here, first prove the marked-small-factor carrier above and recheck every full/selected square, physical cutoff and source boundary. The local exclusion of ell=r fixes the Euler factor but not the three-slot coefficient identity.
@@ -101,7 +101,7 @@ If A or B fails, do not claim the abstract dispersion theorem applies. If the on
 The packing identities above reduce to Fraction calculations:
 ```python
 from fractions import Fraction as F
-nu=F(249,448); S=F(13,100); t1=F(9,100); theta=F(7,32)
+nu=F(249,448)-F(1,10000); S=F(13,100); t1=F(9,100); theta=F(7,32)
 rmin=nu-S-F(1,3)
 assert rmin-t1 == F(1991,840000)
 assert F(2,3)-nu == F(149,1344)+F(1,10000)
