@@ -8,18 +8,18 @@ External method audit: Ruiyi Zhang, “Shifted primes in arithmetic progressions
 
 ## 1. Parameter window where finite rank and positive linear sieve coexist
 Set
-nu=249/448, t0=417/5000=0.0834, t1=9/100=0.09, alpha=23/100=0.23, z=N^alpha, total level Q=N^nu.
+nu0=249/448-1/10000=155597/280000, t0=417/5000=0.0834, t1=9/100=0.09, alpha=23/100=0.23, z=N^alpha, common total level Q=N^nu0.
 Let r be a marked prime with N^t0<=r<=N^t1, p in [N/4,N/2], q=(N-p)/r and P^-(q)>z. Since
 4 alpha=23/25=0.92 > 1-t0=4583/5000=0.9166,
 q< N^(1-t0)<z^4. Hence Omega(q)<=3. Also r²<=q since 2t1=0.18<1-t1=0.91. This is a valid subregion of the original r²<=q target.
 Residual sieve ratio
 s(t)=(nu-t)/alpha
 satisfies exactly
-5217/2576 <= s(t) <= 5751/2800,
-i.e. 2.0252329... <= s <= 2.0539286... . Thus s>2 and the finite sibling seed domain 1<=s<=11/5 is respected.
+130397/64400 <= s(t) <= 26449/12880,
+i.e. 2.0247981... <= s <= 2.0534938... . Thus s>2 and the finite sibling seed domain 1<=s<=11/5 is respected. The Iwaniec lower-sieve condition z<=D_r^(1/2), D_r=N^(nu0-t), has strict exponent reserve nu0-t1-2alpha=1597/280000>0.
 The two inequalities
-alpha>(1-t)/4 and alpha<(nu-t)/2
-are simultaneously feasible exactly when t<2nu-1=25/224=0.111607... . The chosen [0.0834,0.09] lies strictly inside. The D21 high-mark branch t≈0.27 with alpha=2/9 instead has s=(nu-0.27)/(2/9)=28809/22400=1.286116...<2, so cannot use a positive lower linear sieve there.
+alpha>(1-t)/4 and alpha<(nu0-t)/2
+are simultaneously feasible exactly when t<2nu0-1=25/224-1/5000=0.111407... . The chosen [0.0834,0.09] lies strictly inside. The D21 high-mark branch t≈0.27 with alpha=2/9 instead has s=(nu-0.27)/(2/9)=28809/22400=1.286116...<2, so cannot use a positive lower linear sieve there.
 
 ## 2. Exact local density when the sieve cutoff exceeds the marked prime
 Here z=N^0.23 is larger than r=N^t. This violates the old sibling prefix interface's comparison-cutoff condition z<=smallest specified prime, so its prefix theorem cannot be copied verbatim. But it is not a local-density obstruction.
@@ -37,11 +37,11 @@ where V_N includes the r factor. Since r>=N^0.0834, this is a uniform power-smal
 The relevant external abstract engine is not the special Theorem 1.2 application with sieve exponent u<=1/500. That application has a different cutoff regime and cannot be imported at alpha=0.23.
 The potentially reusable input is the source-independent Theorem 3.2 in the cited Zhang page. It assumes H1–H5: exact labelled modulus coefficient; three-slot convolution; geometric/spectral packing; moving frequency a=N; selected Type-II window. It yields a per-box error
 X(log X)^(-A') + X^(1-c_sigma)(log X)^C
-for support up to X^0.6. H6/H7 are separately needed for source-wide boundary and box-family aggregation.
-For the present source, define the intended coefficient schematically by
-C_{B,r}(m)=sum_{d, (p_j)} lambda_d 1_{m=r d prod_j p_j},
-where r is a designated marked prime in [N^t0,N^t1], d is the smooth-divisor part, and the remaining labelled prime factors are split among three convolution slots. The prime source is p in a fixed subinterval of [N/4,N/2], with moving frequency a=N and modulus m divisible by r. Every supported modulus must be coprime to 2N; r|N contributes no actual prime p and is excluded.
-This exact coefficient identity, its three-slot factorization with the mark assigned to a rough slot, and its W1/W2 selector masks are still to be proved. The old sibling prefix interface cannot certify them merely because the exponent allocation works.
+for support up to X^0.6. H6/H7 are separately needed for source-wide boundary and box-family aggregation. Importantly, Appendix A of that page states that Iwaniec's lower inequality permits 2<=z<=D^(1/2), while the special Theorem 1.2 application imposes u<=1/500 only for its own packing. Our D_r=N^(nu0-t), z=N^alpha satisfies the actual lower-sieve condition with the strict reserve above.
+For each marked r, instantiate the complete Iwaniec remainder coefficient w_{D_r,z}^{±}(d) and form the full modulus m=r d. Formula (W) in Section 5.1 has a smooth-only term d<D_r^sigma and prime-tuple terms d p_1...p_k, with p_i in labelled intervals above Y=D_r^(sigma^2). The marked r is appended as one additional labelled tail prime, so the intended coefficient has the exact shape
+C_{B,r}(m)=sum_{d,(p_j)} lambda_d K(p_j) 1_{m=r d prod_j p_j}.
+The mark is automatically a tail prime because t>=t0 while log_N Y=(nu0-t)sigma^2 is tiny. The smooth divisor exponent is <sigma(nu0-t)<0.473sigma, well below the Q-slot capacity >=30sigma. The source is p in a fixed subinterval of [N/4,N/2], with moving frequency a=N and modulus m divisible by r. Every supported modulus must be coprime to 2N; r|N contributes no actual prime p and is excluded.
+Thus H1 is structurally reduced to the exact formula (W), and H2 to a forced marked-tail partition: the mark r must be placed in the R slot, while d remains in the Q slot. The full three-slot identity with this forced label, all selector masks and repeated-prime cases is not yet proved. The old sibling prefix interface cannot certify it merely because the exponent allocation works.
 
 ## 4. Exact three-slot exponent packing for H3
 Let sigma>0 be the fixed dispersion parameter and let T be the selected Type-II scale exponent, with
@@ -53,28 +53,28 @@ R=nu-S-Q_slot.
 Then:
 - Q_slot>=30 sigma>0 and Q_slot=T-30 sigma<T-29 sigma, so Q<T X^(-29 sigma).
 - R=nu-13/100-T+30 sigma. Its minimum is at T=1/3+14 sigma:
-  R_min=3107/33600+16 sigma > 9/100.
-  Hence the whole marked-prime interval t<=0.09 fits inside the R slot with exact exponent reserve 83/33600.
-- Q_slot+R+S=nu=249/448, so the full modulus support is exactly the desired total level.
+  R_min=77591/840000+16 sigma > 9/100.
+  Hence the whole marked-prime interval t<=0.09 fits inside the R slot with exact exponent reserve 1991/840000.
+- Q_slot+R+S=nu0=249/448-1/10000. The actual Iwaniec support is at most r D_r^(1+sigma+tau), whose exponent is nu0+(sigma+tau)(nu0-t); with sigma<=1e-10 and tau=sigma^9 this remains strictly below 249/448.
 
 The four spectral packing inequalities (the notation is that of H3, with theta_sp=7/32 and A0=X^(1+sigma/20)) reduce to the following exact exponent margins.
 
 (a) QRS<M_I X^(-89 sigma), with M_I exponent 1-T:
-margin >= 149/1344 - 103 sigma.
+margin >= 149/1344 + 1/10000 - 103 sigma.
 
 (b) T² R² S<X^(1-8 sigma):
 left exponent is 2nu-S+60 sigma; margin is
-103/5600 - 68 sigma.
+103/5600 + 1/5000 - 68 sigma.
 
 (c) A0^(7/32) T Q R² S^5<X^(2-15 sigma):
 left exponent is
 7/32 + 2nu + 3S + (30+7/640)sigma;
-constant margin is 783/2800 and sigma coefficient on the right-minus-left margin is 28807/640.
+constant margin is 783/2800 + 1/5000 and sigma coefficient on the right-minus-left margin is 28807/640.
 
 (d) (TR/S)^(7/16) T Q R² S^5<X^(2-15 sigma):
 left exponent is
 (7/16)(nu-2S+30 sigma)+2nu+3S+30 sigma;
-constant margin is 66121/179200 and sigma coefficient on the right-minus-left margin is 465/8.
+constant margin is 66121/179200 + 39/160000 and sigma coefficient on the right-minus-left margin is 465/8.
 
 All four margins are strictly positive for every 0<sigma<=10^-10. The remaining H3 conditions also hold:
 - N_I exponent T exceeds Q_slot by 30 sigma, hence N_I>=Q X^(sigma/3);
@@ -90,8 +90,8 @@ on permitted states 1<=s<=11/5, and its one-step Wu correction J0=1/250 on the d
 The intended feedback remains the user's exact paired mechanism: same true marked family and same Q; a child lower bound reduces its parent upper, and a child upper raises its parent lower. No cross-level gain is added.
 
 ## 6. Exact remaining gates and stop signals
-A. Coefficient identity H1: write the actual marked Iwaniec remainder coefficient as C_{B,r}(m)=sum lambda_d 1_{m=r d prod p_j}, preserving all signs, smooth-divisor factors, distinctness masks and repeated-prime multiplicities.
-B. Three-slot identity H2: split all labelled tail factors into three groups with |gamma_i|<=1; the marked r must lie in the R slot, whose exponent capacity has the exact reserve 83/33600. Prove the small-atom cases, not just total exponent feasibility.
+A. Complete H1 from formula (W): verify the added marked prime r preserves the exact coefficient bound, prime-tuple weights K, smooth-only term, distinctness masks and repeated-prime multiplicities for every r-box.
+B. Prove the forced marked-tail H2 partition: split all labelled tail factors into three groups with |gamma_i|<=1; r must lie in the R slot, whose exponent capacity has exact reserve 1991/840000. The smooth divisor stays in Q with capacity >=30sigma. Prove small-atom and empty-slot cases, not just total exponent feasibility.
 C. H4/H5: verify moving frequency a=N, (m,2N)=1, selected-window conditions, and the exact source interval [N/4,N/2] after dyadic smoothing.
 D. H6/H7: bound endpoint, squareful, r|N, q=1, box-family and logarithmic-freezing errors after summing the r-labels and all W1/W2 states.
 E. Only after A–D, apply the source-independent dispersion theorem to obtain the actual signed AP discrepancy at level Q. Then re-run the same-Q Buchstab feedback and its finite rational certificate.
@@ -103,10 +103,10 @@ The packing identities above reduce to Fraction calculations:
 from fractions import Fraction as F
 nu=F(249,448); S=F(13,100); t1=F(9,100); theta=F(7,32)
 rmin=nu-S-F(1,3)
-assert rmin-t1 == F(83,33600)
-assert F(2,3)-nu == F(149,1344)
-assert 1-2*nu+S == F(103,5600)
-assert 2-theta-2*nu-3*S == F(783,2800)
-assert 2-F(7,16)*(nu-2*S)-2*nu-3*S == F(66121,179200)
+assert rmin-t1 == F(1991,840000)
+assert F(2,3)-nu == F(149,1344)+F(1,10000)
+assert 1-2*nu+S == F(103,5600)+F(1,5000)
+assert 2-theta-2*nu-3*S == F(783,2800)+F(1,5000)
+assert 2-F(7,16)*(nu-2*S)-2*nu-3*S == F(66121,179200)+F(39,160000)
 ```
 The inequalities are strict with sigma<=1e-10. No numerical prime data, analytic correlation estimate, Lean proof, or final positivity has been added. DESIGN_INCOMPLETE.
