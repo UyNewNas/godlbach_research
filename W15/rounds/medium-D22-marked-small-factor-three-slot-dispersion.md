@@ -13,13 +13,13 @@ Let r be a marked prime with N^t0<=r<=N^t1, p in [N/4,N/2], q=(N-p)/r and P^-(q)
 4 alpha=23/25=0.92 > 1-t0=4583/5000=0.9166,
 q< N^(1-t0)<z^4. Hence Omega(q)<=3. Also r²<=q since 2t1=0.18<1-t1=0.91. This is a valid subregion of the original r²<=q target.
 Residual sieve ratio
-s(t)=(nu-t)/alpha
+s(t)=(nu0-t)/alpha
 satisfies exactly
 130397/64400 <= s(t) <= 26449/12880,
 i.e. 2.0247981... <= s <= 2.0534938... . Thus s>2 and the finite sibling seed domain 1<=s<=11/5 is respected. The Iwaniec lower-sieve condition z<=D_r^(1/2), D_r=N^(nu0-t), has strict exponent reserve nu0-t1-2alpha=1597/280000>0.
 The two inequalities
 alpha>(1-t)/4 and alpha<(nu0-t)/2
-are simultaneously feasible exactly when t<2nu0-1=25/224-1/5000=0.111407... . The chosen [0.0834,0.09] lies strictly inside. The D21 high-mark branch t≈0.27 with alpha=2/9 instead has s=(nu-0.27)/(2/9)=28809/22400=1.286116...<2, so cannot use a positive lower linear sieve there.
+are simultaneously feasible exactly when t<2nu0-1=25/224-1/5000=0.111407... . The chosen [0.0834,0.09] lies strictly inside. The D21 high-mark branch t≈0.27 with alpha=2/9 instead has s=(nu0-0.27)/(2/9)<1.286<2, so cannot use a positive lower linear sieve there.
 
 ## 2. Exact local density when the sieve cutoff exceeds the marked prime
 Here z=N^0.23 is larger than r=N^t. This violates the old sibling prefix interface's comparison-cutoff condition z<=smallest specified prime, so its prefix theorem cannot be copied verbatim. But it is not a local-density obstruction.
@@ -49,10 +49,10 @@ Let sigma>0 be the fixed dispersion parameter and let T be the selected Type-II 
 Use three slot exponents
 S=13/100,
 Q_slot=T-30 sigma,
-R=nu-S-Q_slot.
+R=nu0-S-Q_slot.
 Then:
 - Q_slot>=30 sigma>0 and Q_slot=T-30 sigma<T-29 sigma, so Q<T X^(-29 sigma).
-- R=nu-13/100-T+30 sigma. Its minimum is at T=1/3+14 sigma:
+- R=nu0-13/100-T+30 sigma. Its minimum is at T=1/3+14 sigma:
   R_min=77591/840000+16 sigma > 9/100.
   Hence the whole marked-prime interval t<=0.09 fits inside the R slot with exact exponent reserve 1991/840000.
 - Q_slot+R+S=nu0=249/448-1/10000. The actual Iwaniec support is at most r D_r^(1+sigma+tau), whose exponent is nu0+(sigma+tau)(nu0-t); with sigma<=1e-10 and tau=sigma^9 this remains strictly below 249/448.
@@ -63,31 +63,31 @@ The four spectral packing inequalities (the notation is that of H3, with theta_s
 margin >= 149/1344 + 1/10000 - 103 sigma.
 
 (b) T² R² S<X^(1-8 sigma):
-left exponent is 2nu-S+60 sigma; margin is
+left exponent is 2nu0-S+60 sigma; margin is
 103/5600 + 1/5000 - 68 sigma.
 
 (c) A0^(7/32) T Q R² S^5<X^(2-15 sigma):
 left exponent is
-7/32 + 2nu + 3S + (30+7/640)sigma;
+7/32 + 2nu0 + 3S + (30+7/640)sigma;
 constant margin is 783/2800 + 1/5000 and sigma coefficient on the right-minus-left margin is 28807/640.
 
 (d) (TR/S)^(7/16) T Q R² S^5<X^(2-15 sigma):
 left exponent is
-(7/16)(nu-2S+30 sigma)+2nu+3S+30 sigma;
+(7/16)(nu0-2S+30 sigma)+2nu0+3S+30 sigma;
 constant margin is 66121/179200 + 39/160000 and sigma coefficient on the right-minus-left margin is 465/8.
 
 All four margins are strictly positive for every 0<sigma<=10^-10. The remaining H3 conditions also hold:
 - N_I exponent T exceeds Q_slot by 30 sigma, hence N_I>=Q X^(sigma/3);
 - M_I exponent 1-T>=2/3-14sigma>1/2;
-- QRS=N^nu and nu<2/3-103sigma.
+- QRS=N^nu0 and nu0<2/3-103sigma.
 This is an exact exponent-level H3 packing solution, not yet an exact labelled-atom packing proof. In particular, one must show that the actual Iwaniec/W1/W2 coefficient can be partitioned into these three slots with the marked r assigned to the R slot, including small-atom, repeated-factor and selector cases.
 
 ## 5. How this restores the user's same-Q W1/W2 feedback
-Keep one common total level Q=N^(249/448-delta), with fixed small delta and all buffers chosen before N tends to infinity. For every marked state, use the same Q for parent and all Buchstab children. The residual parameter remains s=(nu-t)/alpha in [2.0252,2.0539].
+Keep one common total level Q=N^nu0=N^(249/448-1/10000), with fixed small delta and all buffers chosen before N tends to infinity. For every marked state, use the same Q for parent and all Buchstab children. The residual parameter remains s=(nu0-t)/alpha in [2.0247,2.0535].
 The sibling's certified finite seed recurrence
 J -> 0.020249 + 0.13 J
 on permitted states 1<=s<=11/5, and its one-step Wu correction J0=1/250 on the distinct t=[31/200,4/25] block, are useful method templates. Their numerical gains are NOT transplanted into this new band. To reuse the finite seed here, first prove the marked-small-factor carrier above and recheck every full/selected square, physical cutoff and source boundary. The local exclusion of ell=r fixes the Euler factor but not the three-slot coefficient identity.
-The intended feedback remains the user's exact paired mechanism: same true marked family and same Q; a child lower bound reduces its parent upper, and a child upper raises its parent lower. No cross-level gain is added.
+The intended feedback remains the user's exact paired mechanism: same true marked family and same Q=N^nu0; a child lower bound reduces its parent upper, and a child upper raises its parent lower. No cross-level gain is added.
 
 ## 6. Exact remaining gates and stop signals
 A. Complete H1 from formula (W): verify the added marked prime r preserves the exact coefficient bound, prime-tuple weights K, smooth-only term, distinctness masks and repeated-prime multiplicities for every r-box.
